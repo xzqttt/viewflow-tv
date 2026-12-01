@@ -3,6 +3,32 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "plan",
+      "title": {
+        "zh": "核对旧版解析包的法律文件来源",
+        "en": "Identify the legal document source in the parsed package"
+      },
+      "detail": {
+        "zh": "已定位法律页标签和服务端协议链接结构。解析包的演示链接是占位，原服务此次未能返回正文。正式条款和隐私文本仍需确认适用主体及原文。",
+        "en": "Located the legal labels and server agreement link contract. The demo links are placeholders, and the original endpoint did not return the documents in this check. Production terms and the privacy policy still need an applicable operator and an approved source."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "签名候选完成安装与电视专项",
+        "en": "Verify installation and TV checks on the signed candidate"
+      },
+      "detail": {
+        "zh": "官网渠道签名候选 20261201163252 已关闭调试，四种 ABI 通过 16 KiB 对齐，独立电视模拟器安装及 16 项专项通过。全量回归继续，官网仍提供原体验版。",
+        "en": "Website candidate 20261201163252 has debugging disabled. Four ABIs passed the 16 KiB alignment check. The exact signed APK installed and passed 16 targeted tests on an independent TV emulator. Full regression is ongoing; the public preview remains available."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "隐私浏览和 PIN 按键显示无障碍名称",
