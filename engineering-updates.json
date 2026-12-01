@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "补测 Android 12 兼容性与低内存场景",
+        "en": "Check Android 12 compatibility and low-memory behavior"
+      },
+      "detail": {
+        "zh": "修正旧系统读取测试素材的兼容问题，翻译和反馈入口测试通过。1 GB 电视模拟器测到视频场景低内存回收，原记录已恢复。全屏退出后的软键盘仍在复验。",
+        "en": "Fixture loading now works on the older system, and the translation and feedback tests pass. A 1 GB TV emulator reclaimed a process during the video scenario. Records were restored, and the post-fullscreen keyboard is still under verification."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复验应用内官网首屏与功能进度",
         "en": "Reverify the official homepage inside the TV app"
       },

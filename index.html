@@ -68,13 +68,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-01">2026-12-01</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="复验应用内官网首屏与功能进度">Reverify the official homepage inside the TV app</h3>
-          <p id="engineering-latest" data-zh="电视应用内已通过实际 HTTPS 验证，可读取首页更新、极速下载信息和功能进度。专项以可操作的首屏为准，继续记录加载异常。">The TV app verified the live HTTPS homepage, update history, fast download information and roadmap. The check measures the usable page controls and records load failures.</p>
+          <h3 id="engineering-latest-title" data-zh="补测 Android 12 兼容性与低内存场景">Check Android 12 compatibility and low-memory behavior</h3>
+          <p id="engineering-latest" data-zh="修正旧系统读取测试素材的兼容问题，翻译和反馈入口测试通过。1 GB 电视模拟器测到视频场景低内存回收，原记录已恢复。全屏退出后的软键盘仍在复验。">Fixture loading now works on the older system, and the translation and feedback tests pass. A 1 GB TV emulator reclaimed a process during the video scenario. Records were restored, and the post-fullscreen keyboard is still under verification.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="补测 Android 12 兼容性与低内存场景">Check Android 12 compatibility and low-memory behavior</h3><p data-zh="修正旧系统读取测试素材的兼容问题，翻译和反馈入口测试通过。1 GB 电视模拟器测到视频场景低内存回收，原记录已恢复。全屏退出后的软键盘仍在复验。">Fixture loading now works on the older system, and the translation and feedback tests pass. A 1 GB TV emulator reclaimed a process during the video scenario. Records were restored, and the post-fullscreen keyboard is still under verification.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="复验应用内官网首屏与功能进度">Reverify the official homepage inside the TV app</h3><p data-zh="电视应用内已通过实际 HTTPS 验证，可读取首页更新、极速下载信息和功能进度。专项以可操作的首屏为准，继续记录加载异常。">The TV app verified the live HTTPS homepage, update history, fast download information and roadmap. The check measures the usable page controls and records load failures.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="缩小官网首屏电视预览图">Reduce the homepage TV preview download size</h3><p data-zh="支持 WebP 的浏览器下载的首屏预览图从约 613 KiB 降到 211 KiB，画面逐像素一致。继续提供 PNG 适配旧浏览器。">The homepage preview transfer drops from about 613 KiB to 211 KiB in WebP-capable browsers with identical decoded pixels. Older browsers can use PNG.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="复验电视缓存与站点数据清理">Reverify TV cache and site-data clearing</h3><p data-zh="同一签名候选在 Android TV 模拟器验证了取消、主动清理缓存、保留 Cookie，以及清除六类站点存储。重启后原书签、PIN 和应用设置均保留。">The same signed candidate verified cancellation, explicit cache clearing, cookie preservation and removal of six website storage types. Bookmarks, PIN and app settings survived restart in the Android TV emulator.</p></article>
