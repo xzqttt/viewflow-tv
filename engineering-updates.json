@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "修正电视错误页的方向键焦点",
+        "en": "Fix direction-key focus on the TV error page"
+      },
+      "detail": {
+        "zh": "签名候选从软键盘提交无效地址后先聚焦「重试」，第一次按下即到「返回首页」，焦点留在错误页。原版和候选已做同用例对照，整包回归正在进行。",
+        "en": "After an invalid address is entered with the keyboard, the signed candidate focuses Retry. The first Down reaches Return to home and focus stays on the error page. The same test was run against the public build and the candidate. Full regression is running."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "title": {
         "zh": "复现错误页焦点并核对连续返回",
