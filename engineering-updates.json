@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "新签名候选通过真实 YouTube 搜索和双端回归",
+        "en": "Verify live YouTube search and the signed candidate on both devices"
+      },
+      "detail": {
+        "zh": "电视模拟器用方向键打开实际 YouTube 搜索框和系统键盘。新签名包的手机、电视完整回归零失败，720p 专项及 16 KiB 启动复测通过。",
+        "en": "The TV emulator reached the real YouTube search field and opened the system keyboard using the D-pad. The exact signed candidate recorded zero failures in phone and TV regression runs and passed the 720p and 16 KiB checks."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "网页打开后读屏焦点留在前景",
         "en": "Keep screen reader focus on the active webpage"
       },
