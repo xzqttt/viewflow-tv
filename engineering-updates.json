@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "官网签名包通过 4K 播客在线专项",
+        "en": "Verify live podcasts at 4K on the public signed build"
+      },
+      "detail": {
+        "zh": "官网签名包在 4K 电视模拟器打开美国榜单和 The Daily，显示封面与单集，并通过媒体键暂停和恢复播放。",
+        "en": "The public signed build opened the U.S. chart and The Daily on a 4K TV emulator. Artwork and episodes appeared, and the media key paused and resumed playback."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "加入 Android TV 4K 原生回归",
         "en": "Add native Android TV 4K regression tests"
       },
