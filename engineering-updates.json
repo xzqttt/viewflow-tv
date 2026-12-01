@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "修正键盘与地区政策回归用例",
+        "en": "Correct keyboard and regional policy regression checks"
+      },
+      "detail": {
+        "zh": "同一签名候选的电视和手机均已通过 3 项重测，覆盖播客卡片、俄语离线政策和广告偏好。整包确认回归正在进行。",
+        "en": "The same signed candidate passed three rechecks on TV and phone, covering podcast cards, offline Russian policy text and ad preferences. The full confirmation run is in progress."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "Android 12 正式接口与版本检查通过",
         "en": "Verify production APIs and updates on Android 12"
       },
