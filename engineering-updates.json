@@ -5,6 +5,32 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "在 Android 12 电视上验证连续返回",
+        "en": "Verify repeated Back on Android 12 TV"
+      },
+      "detail": {
+        "zh": "兼容旧系统的测试证书容器后，在 Android TV API 31 上通过网页、首页和 PIN 返回的 3 项测试。API 36 同一测试证书复核另通过 4 项。",
+        "en": "After adapting the test certificate container for older systems, Android TV API 31 passed all three Back checks for webpages, Home and PIN. The same fixture also passed four checks on API 36."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "复测最近访问列表的左右焦点",
+        "en": "Verify row-local focus for recent browsing results"
+      },
+      "detail": {
+        "zh": "以不同长度标题复测。右键进入同一条目的删除按钮，再按右仍留在该行，上下才换行。最近访问删除确认、搜索和首页焦点共 4 项电视用例通过。",
+        "en": "Verified with short and long titles that Right moves to the same row’s delete button, another Right stays there, and Up or Down moves between rows. Four TV cases for deletion, search and Home focus passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "工具栏重开显示完整地址与初始操作",
         "en": "Restore the full address and start of both toolbar rows"
       },
