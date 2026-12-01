@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "同步官网和安装包发布手册",
+        "en": "Align the website and APK publishing guide"
+      },
+      "detail": {
+        "zh": "发布手册已指向 GitHub Pages 和火山 TOS，记录首屏更新、下载文件校验、旧安装包清理顺序和覆盖安装前的签名核对。",
+        "en": "The publishing guide now points to GitHub Pages and Volcengine TOS and records homepage updates, download verification, old-package cleanup and the signature check before an in-place upgrade."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测证书拦截和八种反馈语言",
         "en": "Recheck certificate blocking and eight feedback languages"
       },
