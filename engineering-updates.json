@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "核验签名候选的 188 项双端回归",
+        "en": "Verify 188 regression entries on both devices"
+      },
+      "detail": {
+        "zh": "含电视启动器修复的同一签名候选，电视 147 项通过，手机 126 项通过，双端均零失败。每个分片都核对了原记录恢复。",
+        "en": "The exact signed candidate with the TV launcher fix passed 147 TV tests and 126 phone tests, with zero failures. Original records were verified after every group."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "同步发布清单中的官网体验基线",
         "en": "Sync the public release baseline in the launch checklist"
       },
