@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测 DuckDuckGo 搜索与 PIN 更换",
+        "en": "Recheck DuckDuckGo search and PIN changes"
+      },
+      "detail": {
+        "zh": "当前官网签名包在电视模拟器通过 DuckDuckGo 真实搜索、打开结果与返回首页。PIN 更换后重启会拒绝旧 PIN，新 PIN 可解锁。取消停用保留 PIN，确认停用后重启直接进入首页。",
+        "en": "The current signed build opened real DuckDuckGo results on a TV emulator, followed a result and returned home. After changing the PIN and restarting, the old PIN was rejected and the new one unlocked the app. Cancelling disable kept the PIN, and confirming disable removed the prompt on the next launch."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "补齐当前 Play 候选的电视截图",
         "en": "Capture the current Play candidate on TV"
       },
