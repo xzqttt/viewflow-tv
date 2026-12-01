@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "用电视浏览器复核 GitHub Pages 官网",
+        "en": "Verify GitHub Pages in the TV browser"
+      },
+      "detail": {
+        "zh": "用最新签名候选在 Android TV 模拟器打开官网，首页样式、更新日志及路线图正常加载。另在移动和桌面宽度复核首屏极速下载，实际下载的公开 APK 与发布校验值一致。",
+        "en": "The signed candidate loaded the homepage, updates and roadmap on an Android TV emulator. Chrome confirmed the first-screen fast download on mobile and desktop widths, and the downloaded public APK matched its published checksum."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "通过 Android 系统文件备份与导入验证",
         "en": "Verify backup and import with Android Files"
       },
