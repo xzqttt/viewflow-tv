@@ -2,6 +2,19 @@
   "schemaVersion": 1,
   "entries": [
     {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "补齐电视网页全屏的独立媒体键",
+        "en": "Support dedicated media buttons in TV fullscreen video"
+      },
+      "detail": {
+        "zh": "Android 12 和 16 模拟器实测播放暂停、独立播放和独立暂停键。Android 16 同时通过跨域原生全屏专项。",
+        "en": "Android 12 and 16 verified Play/Pause, Play and Pause input for native fullscreen video. Android 16 also passed the cross-origin fullscreen fixture."
+      },
+      "releasedApk": false
+    },
+    {
       "date": "2026-12-01",
       "status": "released",
       "title": {
