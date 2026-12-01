@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测连续返回与最近访问删除",
+        "en": "Recheck repeated Back and recent-item deletion"
+      },
+      "detail": {
+        "zh": "当前官网签名包从首页连续按返回可退出到系统桌面，明确取消可留在应用。三条测试最近访问中，连按右维持本行删除焦点，取消保留三条，主动确认只删目标。PIN 与返回专项同包通过。",
+        "en": "The current signed build returned to the system launcher with repeated Back, and explicit Cancel kept the app open. Right stayed on the same recent item. Cancel retained all three test records, and explicit confirmation removed only the selected one. The same package passed the PIN and Back checks."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测电视 TalkBack 实际播报",
         "en": "Recheck spoken TV TalkBack feedback"
       },
