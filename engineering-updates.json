@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复电视遥控器的网页全屏视频控制",
+        "en": "Fix remote controls for TV fullscreen web video"
+      },
+      "detail": {
+        "zh": "确认键可暂停或继续，左右键各跳转 10 秒。Android 12 与 16 通过主页面原生全屏和自定义全屏回归。Android 16 同时通过跨域视频用例。",
+        "en": "Select pauses or resumes and Left or Right seeks by 10 seconds. Native and custom fullscreen paths passed on Android 12 and 16. Cross-origin fullscreen passed on Android 16."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "核验签名候选的 188 项双端回归",
         "en": "Verify 188 regression entries on both devices"
       },
