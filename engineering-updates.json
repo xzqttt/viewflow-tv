@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "备份修复签名包完成手机与电视回归",
+        "en": "Complete phone and TV regression for the signed backup fixes"
+      },
+      "detail": {
+        "zh": "同一签名候选在电视通过 141 项、手机通过 126 项，均零失败，各自的条件跳过项目已记录。16 KiB 启动和网线模式下的备份也已复核。",
+        "en": "The same signed candidate passed 141 TV tests and 126 phone tests with zero failures. Conditional skips are documented. The 16 KiB startup and Ethernet-only backup paths also passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复电视同时连网线和 Wi-Fi 时的备份链接",
         "en": "Fix backup links when the TV is on Ethernet and Wi-Fi"
       },
