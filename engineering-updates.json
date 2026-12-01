@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "隐私浏览和 PIN 按键显示无障碍名称",
+        "en": "Give privacy and PIN controls accessible names"
+      },
+      "detail": {
+        "zh": "隐私浏览图标有本地化名称和开启状态。启用电视 TalkBack 后验证节点焦点、开关状态及 PIN 删除与清空名称，3 项原生用例通过。语音输出仍需在有声设备复核。",
+        "en": "Private browsing exposes a localized name and toggle state. Checked TV TalkBack focus, toggle state and PIN delete and clear names. Three native tests passed; audible output remains to be checked."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "电视媒体键可暂停和继续播客",
         "en": "Use TV media keys to pause and resume podcasts"
       },
