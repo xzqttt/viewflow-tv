@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "新签名包完成电视与手机核心回归",
+        "en": "Complete TV and phone regression on the new signed APK"
+      },
+      "detail": {
+        "zh": "候选 20261201170758 在电视和手机各覆盖 180 个入口。电视 140 项通过、40 项条件跳过，手机 125 项通过、55 项条件跳过，均零失败。正式法律文件和真机待验。",
+        "en": "Candidate 20261201170758 covered 180 core test entries on each device. TV passed 140 and skipped 40 conditionally. Phone passed 125 and skipped 55 conditionally. Both had zero failures. Legal text and physical TV checks remain pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "用遥控确认复测手机遥控配对",
         "en": "Recheck pairing using TV remote confirmation"
       },
