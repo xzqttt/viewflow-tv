@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "收起网页工具栏时释放推荐卡片与封面",
+        "en": "Release recommendation cards and artwork when browser controls close"
+      },
+      "detail": {
+        "zh": "候选版改为打开工具栏时创建推荐内容，收起时释放卡片和封面缓存。签名候选在电视通过 6 项、手机通过 4 项专项，整包回归正在进行。",
+        "en": "The candidate creates recommendations when the browser controls open and releases the cards and artwork cache when they close. The signed candidate passed six TV and four phone checks. Full regression is in progress."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "title": {
         "zh": "外部测试页复核低内存电视的全屏和 Home",
