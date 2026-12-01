@@ -3,14 +3,14 @@
   "entries": [
     {
       "date": "2026-12-02",
-      "status": "implemented",
+      "status": "verified",
       "title": {
         "zh": "加入 Android TV 4K 原生回归",
         "en": "Add native Android TV 4K regression tests"
       },
       "detail": {
-        "zh": "启动器资源和播客封面回退测试已编译。第三轮开机前仅余 7.9 GiB，启动检查中止。下轮将在编译后腾出空间，继续使用 Android 默认分区。",
-        "en": "The launcher artwork and podcast fallback tests compile. The third run stopped before boot with 7.9 GiB free. The next run reserves space after the build and uses Android's default partition."
+        "zh": "Android 16 电视模拟器在 3840×2160 下通过 4 项原生测试，覆盖启动器图标和横幅以及三种播客封面场景。测试使用调试包。",
+        "en": "Four native tests passed on an Android 16 TV emulator at 3840×2160. They covered launcher icons and banners and three podcast artwork scenarios, using the debug build."
       },
       "releasedApk": false
     },
