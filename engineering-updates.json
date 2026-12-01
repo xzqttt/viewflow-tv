@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "通过 Android 系统文件备份与导入验证",
+        "en": "Verify backup and import with Android Files"
+      },
+      "detail": {
+        "zh": "在两台 Android 手机模拟器上，用系统文件选择器从当前公开版导出书签、续播、播客进度、浏览历史和搜索历史，再导入最新签名候选。保留已有记录，重复导入新增零，重启后可继续使用。",
+        "en": "Android Files exported bookmarks, Continue Listening, podcast progress, browsing history and search history from the public build on one phone emulator. The signed candidate imported the file on a second emulator, kept existing records, added nothing on reimport, and retained records after restart."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "新签名候选通过真实 YouTube 搜索和双端回归",
         "en": "Verify live YouTube search and the signed candidate on both devices"
       },
