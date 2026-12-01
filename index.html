@@ -68,13 +68,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-01">2026-12-01</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="补齐电视网页视频退出应用回归">Verify TV webpage video when leaving the app</h3>
-          <p id="engineering-latest" data-zh="官网包 20261201225404 在 Android 12 和 16 验证了网页视频离开应用时暂停，返回后仍可用遥控器控制。顶层网页和跨域内嵌视频均纳入回归。">Website build 20261201225404 paused webpage video while out of the app and retained remote playback controls after returning on Android 12 and 16. Top-level and cross-origin video are covered.</p>
+          <h3 id="engineering-latest-title" data-zh="重跑官网包 187 项入口回归">Rerun 187 regression entries on the published APK</h3>
+          <p id="engineering-latest" data-zh="在现有官网包加入两项网页视频退出用例后复跑。电视 146 项通过，手机 126 项通过，两端均零失败。每组都核对了原记录恢复。">After adding two background-video tests, the exact public APK passed 146 TV and 126 phone tests with zero failures. Original records were verified after every group.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="重跑官网包 187 项入口回归">Rerun 187 regression entries on the published APK</h3><p data-zh="在现有官网包加入两项网页视频退出用例后复跑。电视 146 项通过，手机 126 项通过，两端均零失败。每组都核对了原记录恢复。">After adding two background-video tests, the exact public APK passed 146 TV and 126 phone tests with zero failures. Original records were verified after every group.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="补齐电视网页视频退出应用回归">Verify TV webpage video when leaving the app</h3><p data-zh="官网包 20261201225404 在 Android 12 和 16 验证了网页视频离开应用时暂停，返回后仍可用遥控器控制。顶层网页和跨域内嵌视频均纳入回归。">Website build 20261201225404 paused webpage video while out of the app and retained remote playback controls after returning on Android 12 and 16. Top-level and cross-origin video are covered.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已发布">2026-12-01 · Released</small><h3 data-zh="发布电视网页视频与环境模式体验版">Publish the TV video and Ambient Mode preview</h3><p data-zh="体验版 20261201225404 已开放极速下载。电视网页跨域内嵌视频复验通过，暂停或关闭后释放亮屏。自前一官网版本覆盖安装保留五类测试记录。">Preview 20261201225404 is available via fast download. Embedded TV video checks passed and the display is released after pause or close. The upgrade from the preceding website build preserved five test record categories.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已发布">2026-12-01 · Released</small><h3 data-zh="核验新版极速下载和火山保留策略">Verify the current fast download and latest-only Volcengine storage</h3><p data-zh="实点下载确认 20261201225404 的 APK 校验值。电视应用读取到最新在线版本。火山存储只保留本版的 APK、说明及 ZIP，旧版可通过历史入口下载。">A real homepage download matched the APK for 20261201225404. The TV app read the latest live build. Volcengine holds the current APK, guide, and ZIP. Historical downloads remain in the archive.</p></article>

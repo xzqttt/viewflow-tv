@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "重跑官网包 187 项入口回归",
+        "en": "Rerun 187 regression entries on the published APK"
+      },
+      "detail": {
+        "zh": "在现有官网包加入两项网页视频退出用例后复跑。电视 146 项通过，手机 126 项通过，两端均零失败。每组都核对了原记录恢复。",
+        "en": "After adding two background-video tests, the exact public APK passed 146 TV and 126 phone tests with zero failures. Original records were verified after every group."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "补齐电视网页视频退出应用回归",
         "en": "Verify TV webpage video when leaving the app"
       },
