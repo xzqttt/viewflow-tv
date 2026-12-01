@@ -10,8 +10,8 @@
         "en": "TV website and update focus fix"
       },
       "detail": {
-        "zh": "体验版 20261202071235 修复电视检查更新后失焦和同排左键跳出。签名回归两端各覆盖 197 项，零失败。首页提供火山极速下载。",
-        "en": "Preview 20261202071235 fixes TV focus after checking for updates and Left navigation in About. Signed regression covered 197 entries on each device with zero failures. Volcengine fast download is available on the homepage."
+        "zh": "体验版 20261202071235 修复电视检查更新后失焦和同排左键跳出。签名回归两端各覆盖 197 项，零失败。首页提供火山极速下载。从官网实下载的 APK 已通过 SHA-256 校验，火山仅保留本版安装包、验收说明及 ZIP。",
+        "en": "Preview 20261202071235 fixes TV focus after checking for updates and Left navigation in About. Signed regression covered 197 entries on each device with zero failures. Volcengine fast download is available on the homepage. The downloaded APK matched its SHA-256. Volcengine retains this build’s APK, acceptance notes and ZIP."
       },
       "releasedApk": true
     },
