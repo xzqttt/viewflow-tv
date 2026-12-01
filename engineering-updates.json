@@ -4,6 +4,20 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "commit": "0912a82",
+      "title": {
+        "zh": "验收官网极速下载与旧版升级",
+        "en": "Verify official fast download and previous-version updates"
+      },
+      "detail": {
+        "zh": "官网通过移动和桌面尺寸的浏览器复核。移动尺寸下实际下载的 APK 与签名回归包一致，上一版本能从应用内发现更新。火山只保留最新安装包、说明和 ZIP。 Vercel 后备目录待部署，兼容安装文件已验证。",
+        "en": "The official website passed at mobile and desktop browser widths. The downloaded APK matched the signed test build, and the previous app found the update. TOS now retains only the latest APK, notes, and ZIP. Vercel fallback catalogs are awaiting deployment and their compatibility artifacts were verified."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "commit": "33cea57",
       "title": {
         "zh": "发布电视错误页焦点修复",
