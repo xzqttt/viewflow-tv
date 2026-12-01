@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "新签名候选通过两代电视覆盖升级",
+        "en": "Verify in-place upgrade on two Android TV generations"
+      },
+      "detail": {
+        "zh": "同一签名候选从当前官网版覆盖安装到 Android 12 和 16 电视模拟器，两端均保留应用身份及五类记录。",
+        "en": "The same signed candidate upgraded the current public build on Android 12 and 16 TV emulators, preserving the app identity and five categories of records on both."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "官网签名包通过 4K 播客在线专项",
         "en": "Verify live podcasts at 4K on the public signed build"
       },
