@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "播客节目高清封面已上线",
+        "en": "High-resolution podcast covers are live"
+      },
+      "detail": {
+        "zh": "两个正式接口的美国榜单均返回 25 张高清封面。签名包的节目详情页面已用正式数据复验 600×600 图片和单集列表。",
+        "en": "Both production endpoints returned high-resolution covers for all 25 shows in the US chart. The signed APK's show-details page displayed 600×600 artwork and loaded the episode list with production data."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测 4K 网页视频解码与遥控",
         "en": "Verify 4K web video decoding and remote controls"
       },
@@ -16,15 +29,15 @@
     },
     {
       "date": "2026-12-02",
-      "status": "deployment-pending",
+      "status": "released",
       "commit": "d0c576b",
       "title": {
         "zh": "为播客节目详情补齐高清封面",
         "en": "Add high-resolution covers to podcast show details"
       },
       "detail": {
-        "zh": "按节目 ID 补充 600×600 封面，查询失败时保留原图。官网签名包已在 4K 模拟器使用真实样本显示高清图。线上服务待部署。",
-        "en": "The service adds 600×600 covers by show ID and retains the originals when lookup fails. The signed APK displayed a real sample on a 4K emulator. API deployment is pending."
+        "zh": "按节目 ID 补充 600×600 封面，查询失败时保留原图。官网签名包已在 4K 模拟器使用真实样本显示高清图。",
+        "en": "The service adds 600×600 covers by show ID and retains the originals when lookup fails. The signed APK displayed a real sample on a 4K emulator."
       },
       "releasedApk": false
     },
