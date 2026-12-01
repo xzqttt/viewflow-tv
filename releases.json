@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261202032815",
+      "downloadId": "0ad1db4870d4241d5832f5c240402ebfd3479ff6",
+      "sha256": "9392fbbab358bb587d1d81c8860cf845fa3518c1e7986ce5038b352f7e4e2c82",
+      "publishedAt": "2026-12-01T20:06:19.172Z",
+      "title": {
+        "zh": "播客封面回退与 Android TV 验证",
+        "en": "Podcast artwork fallback and Android TV validation"
+      },
+      "changes": {
+        "zh": [
+          "播客高清封面加载失败时尝试原封面。单集资料更新时保留已有封面。",
+          "Android 12 和 16 电视模拟器已核对覆盖升级，书签、续播、播客进度、浏览历史与搜索历史均保留。",
+          "同一签名包通过 4K 电视、16 KiB 实际运行及正式接口专项。实体电视现场验收待完成。"
+        ],
+        "en": [
+          "Podcast pages fall back to the original cover when HD artwork fails and retain available artwork as episode details load.",
+          "In-place upgrades retained bookmarks, continue listening, podcast progress, browsing history and search history on Android 12 and 16 TV emulators.",
+          "The same signed APK passed 4K TV, 16 KiB runtime and production API checks. Physical TV acceptance is pending."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202032815/ViewFlow-TV-20261202032815.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261202010754",
       "downloadId": "d7646cfa6c4c58bbc6d5e5725788e92dd8c95e33",
       "sha256": "5b0ebba7ef93c504098c2d7697eadba701cf3af29d8a32261f2d9554c1db5697",
@@ -21,11 +48,6 @@
           "Native fullscreen webpages support Play, Pause, and Play/Pause buttons. Cross-origin embedded video passed on Android 16 and on Android 12 with WebView 143. The test page did not respond to those remote buttons with WebView 91.",
           "The same signed APK covered 192 cases on both TV and phone with zero failures. An Android 12 TV emulator preserved five test record categories during an in-place update from the prior public build."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202010754/ViewFlow-TV-20261202010754.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {

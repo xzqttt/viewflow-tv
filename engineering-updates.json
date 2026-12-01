@@ -3,14 +3,28 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "commit": "0078291",
+      "title": {
+        "zh": "发布播客封面回退与电视兼容更新",
+        "en": "Release podcast artwork fallback and TV compatibility update"
+      },
+      "detail": {
+        "zh": "官网体验版 20261202032815 已发布。高清封面失败时尝试原封面。双端各 195 项入口均覆盖，零失败。",
+        "en": "Website preview 20261202032815 falls back to original podcast artwork. The same signed build covered all 195 regression entries on both devices with zero failures."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "修正键盘与地区政策回归用例",
         "en": "Correct keyboard and regional policy regression checks"
       },
       "detail": {
-        "zh": "同一签名候选的电视和手机均已通过 3 项重测，覆盖播客卡片、俄语离线政策和广告偏好。整包确认回归正在进行。",
-        "en": "The same signed candidate passed three rechecks on TV and phone, covering podcast cards, offline Russian policy text and ad preferences. The full confirmation run is in progress."
+        "zh": "播客卡片、俄语离线政策和广告偏好在电视和手机均重测通过。随后完成两端各 195 项整包确认，零失败。",
+        "en": "Podcast cards, offline Russian policy text and ad preferences passed their rechecks on TV and phone. The follow-up full run covered 195 cases on each device with zero failures."
       },
       "releasedApk": false
     },
