@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "签名包通过 16 KiB 环境运行检查",
+        "en": "Verify the signed APK at runtime with 16 KiB pages"
+      },
+      "detail": {
+        "zh": "候选 20261201170758 在 Android 16 ARM64 官方手机模拟器关闭页大小兼容模式后安装成功，首页启动和原生库加载通过。实体电视待验。",
+        "en": "Candidate 20261201170758 installed on the official Android 16 ARM64 phone emulator with page-size compatibility disabled. The home screen started and the application native library loaded. Physical TV checks remain pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "验证旧公开版到新签名包的记录迁移",
         "en": "Verify data migration from the public preview to the new signed APK"
       },
