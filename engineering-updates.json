@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复电视收起软键盘后地址栏卡住焦点",
+        "en": "Restore TV address-bar navigation after the on-screen keyboard closes"
+      },
+      "detail": {
+        "zh": "电视软键盘收起后，地址栏恢复方向键导航并保留输入内容。已验证真实键盘退出、右键移动焦点、硬件 Enter 和键盘前往动作。",
+        "en": "The TV address bar returns to D-pad navigation and keeps the typed draft after the on-screen keyboard closes. The keyboard dismissal, Right navigation, hardware Enter and keyboard Go action were verified."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复隐私浏览开关的 TalkBack 状态播报",
         "en": "Restore TalkBack state announcements for private browsing"
       },
