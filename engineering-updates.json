@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "电视媒体键暂停并恢复真实播客",
+        "en": "TV media key pauses and resumes a live podcast"
+      },
+      "detail": {
+        "zh": "电视模拟器播放报告指定单集，两次 Android 媒体键让进度停止和恢复，按钮状态同步，失败提示保持隐藏。",
+        "en": "On the TV emulator, two Android media-key presses paused and resumed the reported episode. Playback progress and the on-screen button stayed in sync, and the error prompt stayed hidden."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复核条款提示后的播客续播",
         "en": "Recheck podcast resume after the terms notice"
       },
