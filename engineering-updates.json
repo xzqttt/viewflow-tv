@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复验电视缓存与站点数据清理",
+        "en": "Reverify TV cache and site-data clearing"
+      },
+      "detail": {
+        "zh": "同一签名候选在 Android TV 模拟器验证了取消、主动清理缓存、保留 Cookie，以及清除六类站点存储。重启后原书签、PIN 和应用设置均保留。",
+        "en": "The same signed candidate verified cancellation, explicit cache clearing, cookie preservation and removal of six website storage types. Bookmarks, PIN and app settings survived restart in the Android TV emulator."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "把完整更新日志直接写入官网首页",
         "en": "Publish the full update log in the homepage"
       },
