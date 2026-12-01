@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复现错误页焦点并核对连续返回",
+        "en": "Reproduce error-page focus loss and verify repeated Back"
+      },
+      "detail": {
+        "zh": "官网版从软键盘打开指定无效网址时，第一次方向键会落到背景。正在修正焦点交接。首页连续按返回已验证回到电视系统首页。",
+        "en": "After entering the reported invalid address with the keyboard, the first direction key on the website build reached background content. The focus handoff is being fixed. Repeated Back reached the TV launcher."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测 YouTube 搜索框与工具栏返回",
         "en": "Retest YouTube search and browser toolbar focus"
       },
