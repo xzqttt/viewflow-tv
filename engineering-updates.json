@@ -3,6 +3,20 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "deployment-pending",
+      "commit": "d0c576b",
+      "title": {
+        "zh": "为播客节目详情补齐高清封面",
+        "en": "Add high-resolution covers to podcast show details"
+      },
+      "detail": {
+        "zh": "按节目 ID 补充 600×600 封面，查询失败时保留原图。官网签名包已在 4K 模拟器使用真实样本显示高清图。线上服务待部署。",
+        "en": "The service adds 600×600 covers by show ID and retains the originals when lookup fails. The signed APK displayed a real sample on a 4K emulator. API deployment is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "commit": "608a2c7",
       "title": {

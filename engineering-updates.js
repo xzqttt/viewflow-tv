@@ -3,7 +3,7 @@
  if(!latest||!entries)return;
  const latestTitle=document.getElementById('engineering-latest-title'),latestDate=document.getElementById('engineering-latest-date');
  let records=[];
- const statuses={plan:['计划已建立','Planned'],implemented:['已实现，待验证','Implemented, verification pending'],verified:['已验证，尚未发包','Verified, APK not yet published'],released:['已发布','Released']};
+ const statuses={plan:['计划已建立','Planned'],implemented:['已实现，待验证','Implemented, verification pending'],verified:['已验证，尚未发包','Verified, APK not yet published'],'deployment-pending':['已验证，待部署','Verified, deployment pending'],released:['已发布','Released']};
  function render(){
   if(!records.length)return;
   const zh=/^zh/i.test(document.documentElement.lang),lang=zh?'zh':'en',index=zh?0:1;
