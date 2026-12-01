@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "连续返回从网页退回电视首页",
+        "en": "Repeated Back leaves webpages and reaches the TV home screen"
+      },
+      "detail": {
+        "zh": "电视上首次 Back 仍打开浏览器工具栏。连续按可回到站内上一页，再回应用首页和系统首页。使用工具栏后 Back 先收起工具栏。候选 20261201160954 的 16 项电视模拟器专项通过。",
+        "en": "On TV, the first Back still opens browser controls. Repeated Back moves through webpage history, then the app home and system launcher. After using the controls, Back dismisses them first. Candidate 20261201160954 passed 16 targeted TV emulator cases."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "官网地址切换至 GitHub Pages",
         "en": "Point official website links to GitHub Pages"
       },
