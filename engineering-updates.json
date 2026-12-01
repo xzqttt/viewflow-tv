@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "验证 Play 签名包的电视分包安装",
+        "en": "Verify TV split APK installation from the signed Play bundle"
+      },
+      "detail": {
+        "zh": "签名 AAB 的四种 ABI 均通过 16 KiB 对齐检查。Android 16 电视模拟器安装本地分包后通过启动器、全屏媒体键和商店更新路由四项。",
+        "en": "All four ABIs in the signed bundle passed 16 KiB alignment checks. Local splits passed four checks on Android 16 TV for the launcher, fullscreen media buttons and store update routing."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "复查跨域视频自动播放与亮屏",
         "en": "Recheck embedded autoplay and the screen hold"
       },
