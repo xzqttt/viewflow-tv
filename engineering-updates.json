@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "核对 Play 候选包的电视兼容性",
+        "en": "Verify TV compatibility of the Play bundle candidate"
+      },
+      "detail": {
+        "zh": "AAB 的上传签名和四种架构 16 KiB 对齐通过。本地电视分包通过五项测试，包含错误页遥控焦点，Google Play 测试轨道待验。",
+        "en": "The AAB upload certificate and 16 KiB alignment passed for all four architectures. Local TV splits passed five checks including error-page remote focus. Play test-track verification is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "title": {
         "zh": "补测手机与电视遥控配对",

@@ -46,7 +46,7 @@
       "owner": "研发/账号负责人",
       "stage": "内测前",
       "category": "工程",
-      "action": "Play AAB 20261202001310 已通过上传证书和四种 ABI 的 ELF、ZIP 16 KiB 核验。Android 16 电视模拟器使用本地拆包验证启动器、全屏媒体键和更新入口。Play App Signing、测试轨道和组织账号权限待核对。",
+      "action": "Play AAB 20261202055159 已通过上传证书和四种 ABI 的 ELF、ZIP 16 KiB 核验。Android 16 电视模拟器用本地拆包通过五项检查，含启动器、全屏媒体键、错误页焦点和更新入口。Play App Signing、测试轨道和组织账号权限待核对。",
       "acceptance": "用 Play 内部轨道安装并验证将提交的 AAB，核对 Play 分发证书、更新行为及正式包关键流程。"
     },
     {
