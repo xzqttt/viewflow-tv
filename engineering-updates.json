@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "电视遥控可在播客进度条快进和快退",
+        "en": "Use TV direction keys to seek in podcasts"
+      },
+      "detail": {
+        "zh": "在播客进度条上，左右键各跳转 15 秒，确认键暂停或继续，下键回到播放按钮。用真实方向键测试旧包失败，新包播放器与音频焦点、续播两项专项通过。",
+        "en": "On the podcast progress control, Left and Right seek by 15 seconds, OK pauses or resumes, and Down returns to the play button. The old build failed the actual remote key test. The new build passed audio focus and playback recovery checks."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "在关闭调试的签名包上运行验收",
         "en": "Run verification on the signed APK with debugging disabled"
       },
