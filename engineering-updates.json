@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复隐私浏览开关的 TalkBack 状态播报",
+        "en": "Restore TalkBack state announcements for private browsing"
+      },
+      "detail": {
+        "zh": "电视模拟器录音验证，TalkBack 聚焦隐私浏览时会念出开启或关闭，并提示用确认键切换。PIN 删除键也会念出名称和操作提示。",
+        "en": "Android TV emulator audio confirmed that TalkBack says whether private browsing is on or off and how to toggle it. It also announces the PIN backspace action and how to activate it."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "备份修复签名包完成手机与电视回归",
         "en": "Complete phone and TV regression for the signed backup fixes"
       },
