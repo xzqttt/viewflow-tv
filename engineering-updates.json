@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成遥控精确点击签名包回归",
+        "en": "Complete signed regression for precise remote clicks"
+      },
+      "detail": {
+        "zh": "同一签名 APK 在电视通过 142 项、手机通过 126 项，两端均零失败。Android 12 的 1 GB 和 2 GB 场景、Android 16 的 16 KiB 运行及从官网旧版覆盖升级通过。实体设备专项仍待核验。",
+        "en": "The exact signed APK passed 142 TV and 126 phone tests with zero failures. Android 12 checks at 1 GB and 2 GB, Android 16 runtime at 16 KiB and the in-place upgrade from the prior public build passed. Physical checks remain open."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复电视遥控点击输入框时误触旁边链接",
         "en": "Keep TV remote clicks on the selected webpage control"
       },
