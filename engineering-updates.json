@@ -4,6 +4,19 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "title": {
+        "zh": "核验新版极速下载、应用更新与火山保留",
+        "en": "Verify the new fast download, app update and TOS retention"
+      },
+      "detail": {
+        "zh": "手机实点下载、上一官网包的应用内更新和兼容下载均验证通过。火山仅保留 20261202032815 的 APK、详细说明和 ZIP。",
+        "en": "The phone download, in-app update check from the previous public build, and compatibility downloads passed. TOS retains only the APK, guide and ZIP for 20261202032815."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "commit": "0078291",
       "title": {
         "zh": "发布播客封面回退与电视兼容更新",
