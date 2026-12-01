@@ -180,6 +180,8 @@
       url.searchParams.set('lang', language);
       link.href = url.href;
     }
+    const policy = document.querySelector('[data-policy-link]');
+    if (policy) policy.href = 'legal.html#' + language + '-privacy';
     if (download) renderReleases();
   }
 

@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "上线体验版使用条款与隐私政策",
+        "en": "Publish preview Terms and Privacy Policy"
+      },
+      "detail": {
+        "zh": "官网提供中英双语正文，列明运营主体、公开联系邮箱和现有功能如何处理数据。支持独立政策接口的应用可读取同版正文。",
+        "en": "The site publishes Chinese and English documents with the operator, public contact and current data practices. App builds that support the legal policy endpoint can read the same version."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测签名包的手机遥控与电视返回",
         "en": "Verify phone remote controls and TV Back on the signed APK"
       },

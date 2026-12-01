@@ -127,3 +127,13 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+.legal-content { max-width: 760px; padding-block: 48px 72px; overflow-wrap: anywhere; }
+.legal-content h1 { font-size: clamp(28px, 5vw, 42px); line-height: 1.25; }
+.legal-content section { margin-top: 28px; }
+.legal-content section + section { margin-top: 52px; padding-top: 16px; border-top: 1px solid var(--line); }
+.legal-content .legal-date { color: var(--muted); margin-bottom: 10px; }
+.legal-content article { margin-top: 36px; scroll-margin-top: 24px; }
+.legal-content h2 { font-size: clamp(20px, 3.5vw, 26px); line-height: 1.35; }
+.legal-content h3 { margin-top: 18px; font-size: 17px; }
+.legal-content article p { margin-top: 5px; }
