@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "修正电视网页自动播放占用亮屏",
+        "en": "Keep TV Ambient Mode available during unattended webpage video"
+      },
+      "detail": {
+        "zh": "Android 12 和 16 电视模拟器验证了自动播放不占用亮屏、遥控主动播放时常亮、暂停或关闭网页后释放。老 WebView 的跨域嵌入和实体设备仍待验证。",
+        "en": "Android 12 and 16 TV emulator checks verified that unattended video releases the display, explicitly started video keeps it awake, and pause or close releases it. Legacy cross-origin embeds and physical devices still need verification."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "released",
       "title": {
         "zh": "发布电视浏览与输入体验版",
