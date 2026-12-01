@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复验应用内官网首屏与功能进度",
+        "en": "Reverify the official homepage inside the TV app"
+      },
+      "detail": {
+        "zh": "电视应用内已通过实际 HTTPS 验证，可读取首页更新、极速下载信息和功能进度。专项以可操作的首屏为准，继续记录加载异常。",
+        "en": "The TV app verified the live HTTPS homepage, update history, fast download information and roadmap. The check measures the usable page controls and records load failures."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "缩小官网首屏电视预览图",
         "en": "Reduce the homepage TV preview download size"
       },
