@@ -3,6 +3,20 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "commit": "fdd52ea",
+      "title": {
+        "zh": "发布网页工具栏内存优化体验版",
+        "en": "Release the browser toolbar memory update"
+      },
+      "detail": {
+        "zh": "体验版 20261202045631 提供火山极速下载。同一签名包在电视和手机各覆盖 195 项入口，零失败，约 1 GB 环境通过全屏、Home 和浏览收藏复测。",
+        "en": "Website preview 20261202045631 is available through TOS fast download. The same signed build covered 195 entries on both devices with zero failures, and passed fullscreen, Home and bookmark retests in a roughly 1 GB environment."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "签名候选通过低内存视频与 16 KiB 运行复测",

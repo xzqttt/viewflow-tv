@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261202045631",
+      "downloadId": "76d6ed04105f3414677683c2928933008b071a87",
+      "sha256": "a8742918b21556ebf3ad76ea4fe13045c0214b6572b6dba2d546a84cf077da08",
+      "publishedAt": "2026-12-01T21:12:26.529Z",
+      "title": {
+        "zh": "网页工具栏内存与低内存电视复测",
+        "en": "Browser toolbar memory and low-memory TV verification"
+      },
+      "changes": {
+        "zh": [
+          "网页工具栏收起时释放推荐卡片与封面缓存，重新打开时加载当前网页的推荐。",
+          "约 1 GB 电视模拟器通过浏览收藏、窄屏工具栏、静音全屏和顶层视频 Home。Android 16 的 16 KiB 原生库加载通过。",
+          "同一签名包在电视和手机模拟器各覆盖 195 个入口，均零失败。实体电视待验。"
+        ],
+        "en": [
+          "Closing browser controls releases recommendation cards and their artwork cache. Reopening loads recommendations for the current page.",
+          "The roughly 1 GB TV emulator passed browsing and bookmarks, the narrow toolbar, muted fullscreen and top-level video Home. The Android 16 16 KiB native library test passed.",
+          "The signed package covered 195 entries on both TV and phone emulators with zero failures. Physical TV acceptance is pending."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202045631/ViewFlow-TV-20261202045631.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261202032815",
       "downloadId": "0ad1db4870d4241d5832f5c240402ebfd3479ff6",
       "sha256": "9392fbbab358bb587d1d81c8860cf845fa3518c1e7986ce5038b352f7e4e2c82",
@@ -21,11 +48,6 @@
           "In-place upgrades retained bookmarks, continue listening, podcast progress, browsing history and search history on Android 12 and 16 TV emulators.",
           "The same signed APK passed 4K TV, 16 KiB runtime and production API checks. Physical TV acceptance is pending."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202032815/ViewFlow-TV-20261202032815.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {
