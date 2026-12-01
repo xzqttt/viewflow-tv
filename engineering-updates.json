@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "同一签名包复测历史清除和法律正文",
+        "en": "Recheck history controls and live policies on the same signed APK"
+      },
+      "detail": {
+        "zh": "电视模拟器验证清除历史默认聚焦取消，主动确认清除浏览和搜索历史并保留书签。应用内可读取真实条款与隐私正文，阅读保留原确认状态。",
+        "en": "On the TV emulator, Cancel received initial focus. Explicit confirmation cleared browsing and search history and retained bookmarks. Both live policy documents opened and preserved the saved acknowledgement."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "准备 Play 签名候选与电视实截",
         "en": "Prepare the signed Play candidate and TV screenshot"
       },
