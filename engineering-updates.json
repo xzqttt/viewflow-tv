@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "窄屏导航给焦点按钮留出边距",
+        "en": "Keep focused navigation buttons inside narrow TV viewports"
+      },
+      "detail": {
+        "zh": "横向导航滚动时保留边距。720p 电视模拟器的 15 项专项通过，缩窄视口后首尾按钮的焦点均完整可见。",
+        "en": "Horizontal navigation now leaves a margin when scrolling. All 15 focused checks passed on the 720p TV emulator, including the first and last buttons in a narrow viewport."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "上线体验版使用条款与隐私政策",
         "en": "Publish preview Terms and Privacy Policy"
       },
