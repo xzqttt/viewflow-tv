@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "复测 4K 网页视频解码与遥控",
+        "en": "Verify 4K web video decoding and remote controls"
+      },
+      "detail": {
+        "zh": "官网签名包在 Android 16 电视模拟器实际呈现 3840×2160 视频帧。AVC 主页面、跨域内嵌及 HEVC 主页面均通过暂停、进度跳转和全屏返回。",
+        "en": "The signed APK presented 3840×2160 video frames on an Android 16 TV emulator. Pause, seeking and leaving fullscreen passed for AVC on a page and in a cross-origin embed, and for HEVC on a page."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "deployment-pending",
       "commit": "d0c576b",
       "title": {
