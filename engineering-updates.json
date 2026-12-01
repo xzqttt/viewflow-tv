@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "核验新版下载、应用更新与火山保留",
+        "en": "Verify live download, in-app update, and TOS retention"
+      },
+      "detail": {
+        "zh": "官网手机端实点下载与电视应用更新均核对到最新版。火山下载目录仅保留新 APK、说明和 ZIP，前一版仍可从兼容归档访问。",
+        "en": "The mobile homepage download and the TV update check verified the new build. TOS retains the current APK, guide, and ZIP. The previous build remains available in the compatibility archive."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "发布电视浏览安全区与全屏媒体键",
         "en": "Release TV browser safe areas and fullscreen media buttons"
       },
