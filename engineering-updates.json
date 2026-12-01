@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "网页打开后读屏焦点留在前景",
+        "en": "Keep screen reader focus on the active webpage"
+      },
+      "detail": {
+        "zh": "网页打开时，无障碍服务只读当前网页及浏览器控件。关闭网页后恢复首页操作。手机和电视模拟器的无障碍与正常浏览专项均通过。",
+        "en": "Accessibility services can reach the active webpage and browser controls. Closing the webpage restores Home. Targeted accessibility and browsing checks passed on TV and phone emulators."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "安装帮助补充换签名备份步骤",
         "en": "Add backup steps for signing changes to Installation"
       },
