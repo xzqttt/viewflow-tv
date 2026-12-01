@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "播客续播时清理过期播放状态",
+        "en": "Keep podcast status consistent after playback resumes"
+      },
+      "detail": {
+        "zh": "真实音频恢复播放后，迟到的失败或停滞事件不会再覆盖播放器状态。候选 20261201162441 的续播恢复与系统音频焦点两项测试通过。",
+        "en": "Late error or stall events no longer overwrite the player status after audio resumes. Candidate 20261201162441 passed the playback recovery and platform audio-focus tests."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测首页焦点与电视键盘提交",
         "en": "Verify Home focus and TV keyboard submission"
       },
