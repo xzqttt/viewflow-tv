@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "补齐当前 Play 候选的电视截图",
+        "en": "Capture a TV screenshot from the current Play candidate"
+      },
+      "detail": {
+        "zh": "核对四个实际安装的签名分包，在 Android 16 电视模拟器实拍 1920×1080 隐私设置及遥控焦点。截图待上传 Play Console。",
+        "en": "Verified the four installed signed splits and captured the 1920×1080 privacy settings and remote focus on an Android 16 TV emulator. Play Console upload is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "完成独立媒体键候选的双端回归",
         "en": "Complete two-device regression for the dedicated media button candidate"
       },
