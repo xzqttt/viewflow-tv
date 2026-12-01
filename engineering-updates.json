@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测 YouTube 搜索与 NPR 工具栏",
+        "en": "Recheck YouTube search and the NPR toolbar"
+      },
+      "detail": {
+        "zh": "1080p 电视模拟器可用遥控方向键打开 YouTube 网页搜索并输入。NPR 的缩放操作可达，工具栏重开后还原首页焦点与完整地址。同包窄屏夹具确认横向滚动后两排都能复位。",
+        "en": "On a 1080p TV emulator, direction keys reached YouTube’s website search and opened its keyboard. NPR’s zoom controls were reachable, and reopening the toolbar restored Home focus and the complete address. A narrow panel fixture verified both rows reset after horizontal scrolling."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测电视软键盘提交与历史清除",
         "en": "Recheck TV keyboard submission and history clearing"
       },
