@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "签名候选通过 16 KiB 运行与电视专项",
+        "en": "Verify the signed candidate at 16 KiB and on Android TV"
+      },
+      "detail": {
+        "zh": "同一候选在 16 KiB 实际环境启动并加载原生库。两代电视系统各通过 4 项原生用例，4K 电视模拟器可打开正式条款和隐私正文。",
+        "en": "The same candidate started and loaded its native library in a 16 KiB environment. Four native checks passed on each of two TV systems, and the 4K TV emulator opened the published terms and privacy policy."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "新签名候选通过两代电视覆盖升级",
         "en": "Verify in-place upgrade on two Android TV generations"
       },
