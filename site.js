@@ -31,6 +31,11 @@
   let language = stored === 'zh' || stored === 'en' ? stored : /^zh/i.test(navigator.language) ? 'zh' : 'en';
 
   const download = $('fast-download');
+  const embeddedRelease = download?.dataset.apkUrl ? {
+    build: $('latest-build').textContent,
+    sha256: $('latest-sha').textContent,
+    fastDownload: {apk: download.dataset.apkUrl, bytes: Number(download.dataset.apkBytes), transport: 'binary'}
+  } : null;
   let releases = [];
   let releaseStatus = '';
   let downloadStatus = '';
@@ -51,7 +56,7 @@
   }
 
   function currentRelease() {
-    return releases.find(release => fastDownloadUrl(release) || legacyDownloadId(release));
+    return releases.find(release => fastDownloadUrl(release) || legacyDownloadId(release)) || embeddedRelease;
   }
 
   function archiveUrl(url, extension) {
@@ -82,6 +87,7 @@
       download.href = fast ? latest.fastDownload.transport === 'binary' ? archiveUrl(fast, 'zip') : fast.href : legacyUrl(id, 'apk');
       if (fast) $('fast-download-label').textContent = words[language].fast;
       $('zip-download').href = fast ? archiveUrl(fast, 'zip') : legacyUrl(id, 'zip');
+      $('zip-download').hidden = false;
       $('guide-download').href = fast ? archiveUrl(fast, 'md') : legacyUrl(id, 'notes');
       $('latest-build').textContent = latest.build;
       $('latest-sha').textContent = latest.sha256;
@@ -199,7 +205,7 @@
       const data = await response.json();
       if (data.schemaVersion !== 1 || !Array.isArray(data.releases)) throw Error('Invalid release list');
       releases = data.releases.filter(validRelease).sort((a, b) => b.build.localeCompare(a.build));
-      if (!currentRelease()) throw Error('No downloadable release');
+      if (currentRelease() === embeddedRelease) throw Error('No downloadable release');
     } catch (_) {
       releaseStatus = 'fallback';
     }

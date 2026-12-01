@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "官网弱网时保留火山极速下载",
+        "en": "Keep Volcengine downloads available on slow connections"
+      },
+      "detail": {
+        "zh": "发布清单请求失败时，官网用内置校验值从火山下载当前 APK。脚本未加载时，首屏按钮直接提供包含安装包的 ZIP。",
+        "en": "If the release list cannot refresh, the site verifies the current APK against a bundled checksum. If scripts cannot load, the main button links to the Volcengine ZIP containing the APK."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "手机两轮复测指定播客续播",
         "en": "Verify two phone restarts with the reported podcast"
       },
