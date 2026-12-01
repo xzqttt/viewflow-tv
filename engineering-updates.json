@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "同步发布清单中的官网体验基线",
+        "en": "Sync the public release baseline in the launch checklist"
+      },
+      "detail": {
+        "zh": "官网发布清单现与极速下载一致，指向体验版 20261201225404。清单已补齐公开支持邮箱和实体电视待验事项。",
+        "en": "The launch checklist now matches fast download and points to preview 20261201225404. It also records the public support email and pending physical TV checks."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复验 Play 素材导出和支持信息",
         "en": "Verify Play artwork export and support details"
       },
