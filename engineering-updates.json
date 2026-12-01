@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复核条款提示后的播客续播",
+        "en": "Recheck podcast resume after the terms notice"
+      },
+      "detail": {
+        "zh": "电视模拟器关闭条款更新提示后完成真实播客续播，原确认记录未变。手机两次续播请求在取得音频元数据之前停住，已记录外部音源跳转路径。",
+        "en": "The TV emulator resumed a live podcast after dismissing the terms notice, with the saved acknowledgement unchanged. Two phone resume requests stalled before audio metadata arrived. The redirect trace is recorded."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "窄屏导航给焦点按钮留出边距",
         "en": "Keep focused navigation buttons inside narrow TV viewports"
       },
