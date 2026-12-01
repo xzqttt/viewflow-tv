@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261201234556",
+      "downloadId": "e4b498b492c2c8297f19374f5082f356dba1fca4",
+      "sha256": "fb2f40db371713340ab54f72710f90d3054c59127c104865ffaebadc5bec0a8b",
+      "publishedAt": "2026-12-01T15:56:49.224Z",
+      "title": {
+        "zh": "电视网页全屏遥控与启动器优化",
+        "en": "TV fullscreen remote controls and launcher artwork"
+      },
+      "changes": {
+        "zh": [
+          "网页原生全屏视频支持确认键暂停或继续，左右键分别跳转 10 秒。自定义播放器保留其控制方式。Android 16 的跨域内嵌视频通过验证。",
+          "电视系统应用列表使用 320×180 横幅与完整品牌标识。Android 12 和 16 模拟器均验证可打开电视入口。",
+          "同一 APK 在电视和手机各完成 190 项入口回归，双端零失败。已验证从 20261201225404 原位覆盖及五类测试记录保留。"
+        ],
+        "en": [
+          "Select pauses or resumes native fullscreen web video. Left and Right seek by 10 seconds. Custom players retain their controls. Cross-origin fullscreen was verified on Android 16.",
+          "The TV app list uses a 320×180 banner with the full brand name. Android 12 and 16 emulators opened the TV entry.",
+          "The same APK covered 190 cases on TV and on phone with zero failures. The in-place upgrade from 20261201225404 preserved five test record categories."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201234556/ViewFlow-TV-20261201234556.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261201225404",
       "downloadId": "ea68648e316215dfaf18ff1675a2f42df4f67776",
       "sha256": "359a78bcf16acd0dd198cb061f620348814c559d0a866a236c3a1cd92c9051c9",
@@ -21,11 +48,6 @@
           "Older WebViews use a five-second window after viewer activation for aggregate display requests. Embedded playback, fullscreen and pointer checks passed on a roughly 1 GB Android 12 emulator. Ambient Mode still needs physical TV verification.",
           "The release preserves compatibility with 20261201221401. The exact APK preserved five test record categories in the Android TV API 36 in-place update and passed the Android 16 16 KiB runtime check."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201225404/ViewFlow-TV-20261201225404.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {

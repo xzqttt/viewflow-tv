@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "发布电视网页全屏遥控与启动器优化",
+        "en": "Publish TV fullscreen controls and launcher improvements"
+      },
+      "detail": {
+        "zh": "体验版 20261201234556 现已开放极速下载。网页原生全屏可用确认和左右键，电视横幅按规范显示。双端各覆盖 190 项，零失败。",
+        "en": "Preview 20261201234556 is available via fast download. Native fullscreen video responds to Select, Left and Right, and the TV launcher artwork matches its size requirement. TV and phone each covered 190 cases with zero failures."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "简化官网的测试进展说明",
