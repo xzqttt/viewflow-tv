@@ -5,6 +5,32 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "电视网页右上角留给网站操作",
+        "en": "Keep webpage actions clear in the TV top-right corner"
+      },
+      "detail": {
+        "zh": "电视收起工具栏时不再显示覆盖网页的浮动按钮，遥控器 Back 仍能打开工具栏。候选 20261201161530 的 6 项电视专项通过，并用遥控指针点通了受控网页右上角的搜索按钮。YouTube 在线页面单独待复核。",
+        "en": "TV no longer draws a floating button over the webpage when the browser toolbar is closed. Remote Back still opens the toolbar. Candidate 20261201161530 passed 6 targeted TV tests, including using the remote pointer to activate a controlled page’s top-right Search button. The live YouTube page is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "implemented",
+      "title": {
+        "zh": "让早期 Android TV 走同一条返回路径",
+        "en": "Use the same Back route on earlier Android TV versions"
+      },
+      "detail": {
+        "zh": "Android 12L 及更早版本的工具栏曾在键盘处理前直接收起。现交给统一返回处理。Android 编译已通过，旧版 Android TV 实测待补。",
+        "en": "The browser toolbar on Android 12L and earlier previously swallowed Back before the keyboard handler. It now uses the same Back route. Android compilation passed; testing on an older Android TV remains pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "网页错误页保留重试和返回焦点",
         "en": "Keep Retry and Return to home reachable on webpage errors"
       },
