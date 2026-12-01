@@ -4,6 +4,19 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "title": {
+        "zh": "补测电视 Cookie 与缓存清理",
+        "en": "Verify TV cookie and cache clearing"
+      },
+      "detail": {
+        "zh": "现行签名包完成五项电视专项。新 WebView 可清除六类站点数据，旧引擎会提示部分清理。取消缓存清理继续命中缓存，确认才重新下载；书签、PIN 和设置保留。",
+        "en": "The current signed build passed five TV checks. The newer WebView cleared six kinds of site data. The older engine indicated partial clearing. Cancelling kept the cached response, while confirming fetched it again. Bookmarks, PIN, and settings were preserved."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "commit": "e277b36",
       "title": {
         "zh": "应用法律文件与备用版本目录已同步",
