@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "电视媒体键可暂停和继续播客",
+        "en": "Use TV media keys to pause and resume podcasts"
+      },
+      "detail": {
+        "zh": "接入电视 Android MediaSession。候选 20261201162720 实际发送播放/暂停键，进度暂停后可继续，按钮同步切换；音频焦点及续播专项通过。",
+        "en": "Connected Android TV MediaSession. In candidate 20261201162720, the actual media key pauses progress and resumes it on the next press. The button updates in sync, and platform audio-focus and recovery tests passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "播客续播时清理过期播放状态",
         "en": "Keep podcast status consistent after playback resumes"
       },
