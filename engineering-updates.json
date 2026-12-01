@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "电视和手机完成核心回归",
+        "en": "Complete the TV and phone core regression"
+      },
+      "detail": {
+        "zh": "同一内部测试包在电视、手机各覆盖 179 个用例入口。电视 139 项通过、手机 124 项通过，分别有 40、55 项按条件跳过，均零失败。网页与服务端 189 项通过。",
+        "en": "The same internal APK covered 179 core test entries per device. TV passed 139 and skipped 40 conditionally. Phone passed 124 and skipped 55 conditionally. Both had zero failures. All 189 web and server tests passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "同步官网和安装包发布手册",
         "en": "Align the website and APK publishing guide"
       },
