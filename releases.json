@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261202010754",
+      "downloadId": "d7646cfa6c4c58bbc6d5e5725788e92dd8c95e33",
+      "sha256": "5b0ebba7ef93c504098c2d7697eadba701cf3af29d8a32261f2d9554c1db5697",
+      "publishedAt": "2026-12-01T17:20:02.316Z",
+      "title": {
+        "zh": "电视浏览安全区与全屏媒体键",
+        "en": "TV browser safe areas and fullscreen media buttons"
+      },
+      "changes": {
+        "zh": [
+          "电视首页导航、设置和网页工具栏预留 5% 安全区。720p、1080p 验证方向键、返回与最右推荐卡。",
+          "网页原生全屏支持独立播放、独立暂停和播放暂停键。Android 16 验证跨域内嵌视频，旧 WebView 的这一场景仍待验。",
+          "同一签名 APK 在电视和手机各覆盖 192 项，双端零失败。Android 12 电视模拟器从前一公开版覆盖安装，五类测试记录均保留。"
+        ],
+        "en": [
+          "Home navigation, Settings, and website controls reserve a 5% TV safe area. Directional navigation, Back, and the last recommendation card were checked at 720p and 1080p.",
+          "Native fullscreen webpages support Play, Pause, and Play/Pause buttons. Embedded cross-origin playback was verified on Android 16 and remains pending on older WebViews.",
+          "The same signed APK covered 192 cases on both TV and phone with zero failures. An Android 12 TV emulator preserved five test record categories during an in-place update from the prior public build."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202010754/ViewFlow-TV-20261202010754.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261201234556",
       "downloadId": "e4b498b492c2c8297f19374f5082f356dba1fca4",
       "sha256": "fb2f40db371713340ab54f72710f90d3054c59127c104865ffaebadc5bec0a8b",
@@ -21,11 +48,6 @@
           "The TV app list uses a 320×180 banner with the full brand name. Android 12 and 16 emulators opened the TV entry.",
           "The same APK covered 190 cases on TV and on phone with zero failures. The in-place upgrade from 20261201225404 preserved five test record categories."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201234556/ViewFlow-TV-20261201234556.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {

@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "发布电视浏览安全区与全屏媒体键",
+        "en": "Release TV browser safe areas and fullscreen media buttons"
+      },
+      "detail": {
+        "zh": "新签名包合并电视首页、设置、网页工具栏安全区和全屏媒体键。双端各 192 项入口回归，零失败。",
+        "en": "The signed release includes TV Home, Settings and browser safe areas plus fullscreen media buttons. TV and phone each covered 192 tests with zero failures."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "为电视首页与设置控件留出安全区",
