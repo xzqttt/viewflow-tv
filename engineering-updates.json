@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复测首页焦点与电视键盘提交",
+        "en": "Verify Home focus and TV keyboard submission"
+      },
+      "detail": {
+        "zh": "从 Websites 选 Home 后，焦点落到首张内容卡，键盘保持关闭。退出键盘后，右键可从地址栏移到搜索引擎。实际 Google TV 软键盘前往键和硬件 Enter 均打开了各自的测试网址。",
+        "en": "Selecting Home from Websites focuses the first content card with the keyboard closed. After dismissing the keyboard, Right moves from the address field to the search engine. Both the actual Google TV Go key and hardware Enter opened their respective test URLs."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "在 Android 12 电视上验证连续返回",
         "en": "Verify repeated Back on Android 12 TV"
       },
