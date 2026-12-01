@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "工具栏重开显示完整地址与初始操作",
+        "en": "Restore the full address and start of both toolbar rows"
+      },
+      "detail": {
+        "zh": "窄视口测试复现工具栏重开仍偏移 536 像素。候选 20261201161727 会复位两行、显示滚动条，方向键聚焦时完整显示缩放按钮。6 项电视专项通过。",
+        "en": "On a narrow viewport the old toolbar reopened 536 pixels from its start. Candidate 20261201161727 resets both rows, shows horizontal scrollbars and reveals the whole focused zoom button. Six targeted TV emulator cases passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "电视网页右上角留给网站操作",
         "en": "Keep webpage actions clear in the TV top-right corner"
       },
