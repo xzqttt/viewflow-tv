@@ -9,8 +9,8 @@
         "en": "Add native Android TV 4K regression tests"
       },
       "detail": {
-        "zh": "新增启动器矢量资源和播客封面回退的 Android 测试。测试代码已编译，待远程 4K 电视模拟器验证。",
-        "en": "Added Android tests for launcher artwork scaling and podcast cover fallback. The tests compile and await a hosted 4K TV emulator run."
+        "zh": "新增启动器矢量资源和播客封面回退的 Android 测试。测试代码已编译，远程测试因临时分区空间不足中止，调整后重试。",
+        "en": "Added Android tests for launcher artwork scaling and podcast cover fallback. The tests compile. The hosted run stopped during emulator storage setup and will be retried with a smaller test partition."
       },
       "releasedApk": false
     },
