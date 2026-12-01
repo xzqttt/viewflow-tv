@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "记录约 1 GB 电视环境的浏览内存复测",
+        "en": "Record the browser memory retest on a roughly 1 GB TV profile"
+      },
+      "detail": {
+        "zh": "官网体验版 20261202032815 在 720p 模拟器通过启动器和首页焦点验证。浏览、收藏并重新打开的自动化用例三次被 Android 因低内存中止。实体低内存电视与完整图形内存计量待验。",
+        "en": "Website preview 20261202032815 passed launcher and home focus checks on a 720p emulator. Android stopped the automated browse, bookmark and reopen case three times under memory pressure. Physical low-RAM TV testing and complete graphics memory accounting are pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "核验新版极速下载、应用更新与火山保留",
         "en": "Verify the new fast download, app update and TOS retention"
       },
