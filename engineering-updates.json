@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修正电视启动器横幅的 xhdpi 尺寸",
+        "en": "Correct the TV launcher banner at xhdpi"
+      },
+      "detail": {
+        "zh": "Android 12 和 16 的电视模拟器均加载 320×180 的横幅和 216×216 的图标，横幅保留完整品牌名称。Android 16 实测可从系统应用列表用遥控确认键打开。",
+        "en": "Android 12 and 16 TV emulators loaded the 320×180 banner with the full brand name and the 216×216 icon. The remote select button opened the app from the Android 16 system Apps list."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "重跑官网包 187 项入口回归",
         "en": "Rerun 187 regression entries on the published APK"
       },
