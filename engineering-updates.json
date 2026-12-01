@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "外部测试页复核低内存电视的全屏和 Home",
+        "en": "Verify low-memory fullscreen and Home with external test pages"
+      },
+      "detail": {
+        "zh": "官网签名版在约 1 GB 模拟器完成静音视频全屏、按返回退出、输入文字和关闭页面。系统 Home 期间播放进度停止，返回后继续。进程内自动化的低内存终止记录仍待排查。",
+        "en": "The signed website build entered and exited muted fullscreen, accepted text and closed the page on a roughly 1 GB emulator. Playback stopped advancing while the system launcher was open and resumed on return. Earlier in-process low-memory exits remain under investigation."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "补测低内存下的播客与视频，修正测试中止统计",
         "en": "Retest media under memory pressure and report interrupted runs"
       },
