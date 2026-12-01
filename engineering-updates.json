@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "补齐电视网页视频退出应用回归",
+        "en": "Verify TV webpage video when leaving the app"
+      },
+      "detail": {
+        "zh": "官网包 20261201225404 在 Android 12 和 16 验证了网页视频离开应用时暂停，返回后仍可用遥控器控制。顶层网页和跨域内嵌视频均纳入回归。",
+        "en": "Website build 20261201225404 paused webpage video while out of the app and retained remote playback controls after returning on Android 12 and 16. Top-level and cross-origin video are covered."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "released",
       "title": {
         "zh": "发布电视网页视频与环境模式体验版",
