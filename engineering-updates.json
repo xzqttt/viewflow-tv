@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "复测证书拦截和八种反馈语言",
+        "en": "Recheck certificate blocking and eight feedback languages"
+      },
+      "detail": {
+        "zh": "按电视和手机实际交互验证证书异常页。反馈二维码测试等待界面初始化后，逐一核对八种语言。专项在电视通过 5 项，手机通过 4 项，手机跳过 1 项仅适用电视的用例。",
+        "en": "Certificate blocking now checks the controls available on each device. The feedback QR test waits for the interface to initialize and checks all eight languages. TV passed five targeted tests. Phone passed four and skipped one TV-only case."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "plan",
       "title": {
         "zh": "核对旧版解析包的法律文件来源",
