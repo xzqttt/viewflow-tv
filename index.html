@@ -35,17 +35,17 @@
           <h1 id="product-title">ViewFlow<br>TV Browser</h1>
           <p class="lead" data-zh="在电视上浏览网页、收听播客，也可以用 Android 手机遥控。">Browse the web, listen to podcasts and control your TV from an Android phone.</p>
           <div class="download-actions">
-            <a class="button primary" id="fast-download" data-apk-url="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201221401/ViewFlow-TV-20261201221401.bin" data-apk-bytes="3481407" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201221401/ViewFlow-TV-20261201221401.zip">
+            <a class="button primary" id="fast-download" data-apk-url="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201225404/ViewFlow-TV-20261201225404.bin" data-apk-bytes="3481407" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201225404/ViewFlow-TV-20261201225404.zip">
               <span aria-hidden="true" class="download-icon">↓</span><span id="fast-download-label" data-zh="极速下载 ZIP">Fast ZIP download</span>
             </a>
-            <a class="alternate" id="zip-download" data-zh="下载 ZIP" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201221401/ViewFlow-TV-20261201221401.zip" hidden>Download ZIP</a>
+            <a class="alternate" id="zip-download" data-zh="下载 ZIP" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201225404/ViewFlow-TV-20261201225404.zip" hidden>Download ZIP</a>
           </div>
           <div class="build-meta">
             <span data-zh="公开体验版">Public preview</span>
-            <span id="latest-build">20261201221401</span>
+            <span id="latest-build">20261201225404</span>
             <span id="fast-download-size">APK 3.3 MiB</span>
           </div>
-          <p id="upgrade-backup" class="download-status">
+          <p id="upgrade-backup" class="download-status" hidden>
             <a class="text-link" href="#backup-before-switching" data-zh="已安装旧体验版？先备份记录再换签名。">Already have the old preview? Back up your records first.</a>
           </p>
           <p id="release-state" class="download-status" role="status" hidden></p>
@@ -68,13 +68,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-01">2026-12-01</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="完成跨域视频候选的双端验收回归">Complete signed embedded-video candidate regression</h3>
-          <p id="engineering-latest" data-zh="电视通过 144 项，手机通过 126 项，均零失败。约 1 GB 环境、16 KiB 运行和前一官网包的覆盖升级专项均通过。">The signed APK passed 144 TV tests and 126 phone tests with zero failures. About 1 GB of RAM, 16 KiB runtime and an in-place upgrade from the preceding website build also passed.</p>
+          <h3 id="engineering-latest-title" data-zh="发布电视网页视频与环境模式体验版">Publish the TV video and Ambient Mode preview</h3>
+          <p id="engineering-latest" data-zh="体验版 20261201225404 已开放极速下载。电视网页跨域内嵌视频复验通过，暂停或关闭后释放亮屏。自前一官网版本覆盖安装保留五类测试记录。">Preview 20261201225404 is available via fast download. Embedded TV video checks passed and the display is released after pause or close. The upgrade from the preceding website build preserved five test record categories.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-01 · 已发布">2026-12-01 · Released</small><h3 data-zh="发布电视网页视频与环境模式体验版">Publish the TV video and Ambient Mode preview</h3><p data-zh="体验版 20261201225404 已开放极速下载。电视网页跨域内嵌视频复验通过，暂停或关闭后释放亮屏。自前一官网版本覆盖安装保留五类测试记录。">Preview 20261201225404 is available via fast download. Embedded TV video checks passed and the display is released after pause or close. The upgrade from the preceding website build preserved five test record categories.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="完成跨域视频候选的双端验收回归">Complete signed embedded-video candidate regression</h3><p data-zh="电视通过 144 项，手机通过 126 项，均零失败。约 1 GB 环境、16 KiB 运行和前一官网包的覆盖升级专项均通过。">The signed APK passed 144 TV tests and 126 phone tests with zero failures. About 1 GB of RAM, 16 KiB runtime and an in-place upgrade from the preceding website build also passed.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="修正旧 WebView 跨域视频的亮屏行为">Fix legacy WebView display behavior for embedded video</h3><p data-zh="Android 12 和 16 电视模拟器复验了跨域视频自动播放、重载、遥控主动播放、暂停及关闭。旧引擎按最近的遥控操作判断亮屏请求，实体电视仍待验收。">Android 12 and 16 TV emulators covered embedded autoplay, reload, remote play, pause and close. The legacy provider uses recent remote activation to decide whether to hold the display. Physical verification remains open.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="完成电视环境模式候选的双端回归">Complete TV Ambient Mode candidate regression</h3><p data-zh="同一签名候选在电视通过 143 项、手机通过 126 项，均零失败。证书和隐私设置断言跟随界面语言，约 1 GB 的 Android 12 环境通过亮屏、全屏和遥控专项。">The exact signed candidate passed 143 TV tests and 126 phone tests with zero failures. Certificate and privacy checks follow the display language, and focused display, fullscreen and remote-control tests passed on an Android 12 emulator with about 1 GB of RAM.</p></article>
@@ -183,8 +184,8 @@
           </div>
           <div class="checksum">
             <h3>APK SHA-256</h3>
-            <code id="latest-sha">9e8fb16f13eeb3c0bd19363ac9ea00da5db64f2851faba609b08b58ab79cbedd</code>
-            <a id="guide-download" class="text-link" data-zh="查看本版详细说明" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201221401/ViewFlow-TV-20261201221401.md">Read this build’s guide</a>
+            <code id="latest-sha">359a78bcf16acd0dd198cb061f620348814c559d0a866a236c3a1cd92c9051c9</code>
+            <a id="guide-download" class="text-link" data-zh="查看本版详细说明" href="https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201225404/ViewFlow-TV-20261201225404.md">Read this build’s guide</a>
           </div>
         </div>
       </details>

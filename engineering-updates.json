@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "发布电视网页视频与环境模式体验版",
+        "en": "Publish the TV video and Ambient Mode preview"
+      },
+      "detail": {
+        "zh": "体验版 20261201225404 已开放极速下载。电视网页跨域内嵌视频复验通过，暂停或关闭后释放亮屏。自前一官网版本覆盖安装保留五类测试记录。",
+        "en": "Preview 20261201225404 is available via fast download. Embedded TV video checks passed and the display is released after pause or close. The upgrade from the preceding website build preserved five test record categories."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "完成跨域视频候选的双端验收回归",
