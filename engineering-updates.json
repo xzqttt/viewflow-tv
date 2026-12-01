@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "安装帮助补充换签名备份步骤",
+        "en": "Add backup steps for signing changes to Installation"
+      },
+      "detail": {
+        "zh": "遇到 Android 拒绝跨签名覆盖时，可在安装帮助查看导出、确认备份可读及在新版导入的步骤。电视也提供同一 Wi-Fi 手机迁移入口。",
+        "en": "Installation help now explains how to export and verify a backup, then import and merge it after switching to a differently signed build. TV users can save the backup to a phone over Wi-Fi."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "同一签名包复测历史清除和法律正文",
         "en": "Recheck history controls and live policies on the same signed APK"
       },

@@ -81,7 +81,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .release a { font-size: 13px; }
 .support { padding-bottom: 46px; }
 .support-body { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 34px; padding-bottom: 22px; }
-.checksum { grid-column: 1 / -1; min-width: 0; }
+.checksum, .migration-help { grid-column: 1 / -1; min-width: 0; }
+.migration-help ol { max-width: 72ch; margin-block: 6px 0; padding-inline-start: 22px; color: var(--muted); font-size: 14px; }
+.migration-help li + li { margin-top: 4px; }
 .checksum code { display: block; margin-block: 6px; color: var(--muted); font-size: 13px; overflow-wrap: anywhere; }
 .footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px 24px; padding-block: 22px; color: var(--muted); font-size: 13px; }

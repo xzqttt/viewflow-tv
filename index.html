@@ -86,7 +86,15 @@
           </div>
           <div>
             <h3 data-zh="Android 手机">Android phone</h3>
-            <p data-zh="下载并打开 APK，按系统提示允许浏览器或文件管理器安装应用。更换签名时，先备份已有记录。">Open the downloaded APK and approve installation for your browser or file manager if prompted. Back up your records before switching to a differently signed build.</p>
+            <p data-zh="下载并打开 APK，按系统提示允许浏览器或文件管理器安装应用。">Open the downloaded APK and approve installation for your browser or file manager if prompted.</p>
+          </div>
+          <div class="migration-help" id="backup-before-switching">
+            <h3 data-zh="换签名前备份记录">Back up records before switching signatures</h3>
+            <ol>
+              <li data-zh="在旧版打开「设置 → 隐私 → 备份与导入记录」。需要保留历史时先勾选，再导出 JSON。把文件保存到下载目录，或用「通过同一 Wi-Fi 的手机迁移」存到手机。">In the old app, open Settings → Privacy → Back up and import records. Select Include browsing and search history if needed, then export JSON. Save it in Downloads or use Transfer with phone over Wi-Fi.</li>
+              <li data-zh="如果 Android 因签名不同拒绝覆盖，先确认备份可读取，再卸载旧版并安装新版。">If Android rejects the update because the signatures differ, check that the saved backup opens before removing the old app and installing the new one.</li>
+              <li data-zh="在新版从同一入口导入 JSON，再确认合并。">Import the JSON from the same screen in the new app and confirm the merge.</li>
+            </ol>
           </div>
           <div class="checksum">
             <h3>APK SHA-256</h3>
