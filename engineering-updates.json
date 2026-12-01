@@ -9,8 +9,8 @@
         "en": "Add native Android TV 4K regression tests"
       },
       "detail": {
-        "zh": "启动器资源和播客封面回退测试已编译。前两轮受托管机空间限制，改用 Android 默认分区，并在腾出临时空间后重试。",
-        "en": "The launcher artwork and podcast fallback tests compile. Two hosted runs stopped because of limited disk space. The next run reserves storage and uses Android's default partition."
+        "zh": "启动器资源和播客封面回退测试已编译。第三轮开机前仅余 7.9 GiB，启动检查中止。下轮将在编译后腾出空间，继续使用 Android 默认分区。",
+        "en": "The launcher artwork and podcast fallback tests compile. The third run stopped before boot with 7.9 GiB free. The next run reserves space after the build and uses Android's default partition."
       },
       "releasedApk": false
     },
