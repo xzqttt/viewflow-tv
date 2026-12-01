@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "修正网页错误页测试的启动夹具",
+        "en": "Correct startup for the browser error-page test fixture"
+      },
+      "detail": {
+        "zh": "采用受控本机服务器，按当前请求核对回调。Android 12 和 16 均通过 HTTP 错误、重试和图片缺失专项。",
+        "en": "The fixture starts on its owned local server and correlates callbacks with the current request. HTTP errors, retry and missing images passed on Android 12 and 16."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "验证 Play 签名包的电视分包安装",
         "en": "Verify TV split APK installation from the signed Play bundle"
       },
