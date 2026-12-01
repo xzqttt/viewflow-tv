@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "implemented",
+      "title": {
+        "zh": "加入 Android TV 4K 原生回归",
+        "en": "Add native Android TV 4K regression tests"
+      },
+      "detail": {
+        "zh": "新增启动器矢量资源和播客封面回退的 Android 测试。测试代码已编译，待远程 4K 电视模拟器验证。",
+        "en": "Added Android tests for launcher artwork scaling and podcast cover fallback. The tests compile and await a hosted 4K TV emulator run."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "播客详情在高清图失败时恢复原封面",
