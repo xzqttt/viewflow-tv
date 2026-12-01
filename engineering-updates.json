@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复测重启后的书签、隐私选择和播客续播",
+        "en": "Recheck saved pages, privacy choices and podcast resume after restart"
+      },
+      "detail": {
+        "zh": "签名候选在电视与手机模拟器通过书签、历史和隐私选择重启回归，电视另通过真实播客续播。手机的在线目录与播放仍有失败，继续排查。",
+        "en": "The signed candidate restored bookmarks, history and privacy choices on TV and phone emulators. Live podcast resume passed on TV. Phone catalog and playback failures remain under investigation."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "补验 Cookie、HTTP 缓存和重启后的清理结果",
         "en": "Verify cookies, HTTP cache and site data after restart"
       },
