@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "补验 Cookie、HTTP 缓存和重启后的清理结果",
+        "en": "Verify cookies, HTTP cache and site data after restart"
+      },
+      "detail": {
+        "zh": "电视模拟器验证取消清理会保留缓存，确认后网页重新请求资源。站点数据清除在新旧 WebView 分别复测，旧版正确提示部分完成。",
+        "en": "On the TV emulator, cancel kept the cached resource and confirmation forced a new request. Site data clearing was rechecked with both WebView versions. The older version correctly reports partial completion."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "简化官网首页，突出极速下载",
         "en": "Simplify the homepage and highlight fast download"
       },
