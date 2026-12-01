@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测 YouTube 搜索框与工具栏返回",
+        "en": "Retest YouTube search and browser toolbar focus"
+      },
+      "detail": {
+        "zh": "官网签名版在 4K 电视模拟器收起工具栏后，可以用方向键打开 YouTube 搜索框并用系统键盘输入。重开工具栏时焦点和地址栏位置复位，同包 720p 窄屏用例通过。",
+        "en": "On the signed build, the 4K TV emulator opened the YouTube search field with direction keys and entered text with the Android keyboard. Reopening the browser toolbar restored focus and the address position. The same APK passed the 720p toolbar check."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测报告指定播客与电视内官网",
         "en": "Retest the reported podcast episode and the website on TV"
       },
