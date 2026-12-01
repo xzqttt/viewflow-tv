@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复核签名候选的旧版记录迁移",
+        "en": "Recheck record migration to the signed candidate"
+      },
+      "detail": {
+        "zh": "用当前公开版和最新签名候选演练。系统拒绝直接覆盖，旧安装和记录保留。备份可在候选版预览、合并并在重启后读取。",
+        "en": "Android rejected an in-place update from the current public APK to the latest signed candidate and retained the records. Backup preview, merge, and restart persistence passed on TV emulators."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "电视媒体键暂停并恢复真实播客",
         "en": "TV media key pauses and resumes a live podcast"
       },
