@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "为电视首页与设置控件留出安全区",
+        "en": "Keep TV Home and Settings controls inside the screen safe area"
+      },
+      "detail": {
+        "zh": "首页导航和设置控件预留 5% 安全区。1080p、720p 签名包专项各通过 9 项，包括短视口方向键和设置返回。",
+        "en": "Home navigation and Settings controls reserve a 5% safe area. The signed build passed nine checks each at 1080p and 720p, including short-viewport navigation and Settings Back."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "为电视网页工具栏预留屏幕安全区",
         "en": "Keep TV browser controls inside the screen safe area"
       },
