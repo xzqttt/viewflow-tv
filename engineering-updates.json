@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "用遥控确认复测手机遥控配对",
+        "en": "Recheck pairing using TV remote confirmation"
+      },
+      "detail": {
+        "zh": "配对回归等待弹窗取得系统焦点，电视用确认键，手机用触控。双端专项核对了“完成”继续配对和“断开”只结束当前会话。",
+        "en": "The pairing regression waits for window focus, then uses OK on TV or touch on phone. Both devices verified that Done preserves pairing and Disconnect stops only the current session."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "应用更新进入官网极速下载",
         "en": "Point app updates to the official fast download"
       },
