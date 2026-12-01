@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测 1 GB 电视浏览与内存回收",
+        "en": "Recheck browsing on a 1 GB TV emulator"
+      },
+      "detail": {
+        "zh": "当前官网签名包在约 1 GB 的电视模拟器完成四轮打开与关闭网页。每次关闭后 WebView 从两个回到一个，应用进程保持运行。包括旧版曾中断的浏览路径在内，七项专项通过。TV-ME 仍需用可完整统计图形内存的设备验收。",
+        "en": "The current signed build completed four browser open-and-close cycles on a roughly 1 GB TV emulator. Each close restored the WebView count to one, and the app stayed running. Seven checks passed, including the browsing route interrupted on an older build. TV-ME still needs a device that fully reports graphics memory."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "极速下载超时后可以重试",
         "en": "Fast APK downloads can be retried after a timeout"
       },
