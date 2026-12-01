@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成电视环境模式候选的双端回归",
+        "en": "Complete TV Ambient Mode candidate regression"
+      },
+      "detail": {
+        "zh": "同一签名候选在电视通过 143 项、手机通过 126 项，均零失败。证书和隐私设置断言跟随界面语言，约 1 GB 的 Android 12 环境通过亮屏、全屏和遥控专项。",
+        "en": "The exact signed candidate passed 143 TV tests and 126 phone tests with zero failures. Certificate and privacy checks follow the display language, and focused display, fullscreen and remote-control tests passed on an Android 12 emulator with about 1 GB of RAM."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修正电视网页自动播放占用亮屏",
         "en": "Keep TV Ambient Mode available during unattended webpage video"
       },
