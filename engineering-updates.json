@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "GitHub Pages 官网与火山极速下载",
+        "en": "GitHub Pages website and fast Volcengine download"
+      },
+      "detail": {
+        "zh": "官网迁至 GitHub Pages，首屏可从火山 TOS 下载当前公开体验版 20261107034634。APK、验收说明及 ZIP 均按原发布文件逐字节核验。电视修复作为后续候选继续验证。",
+        "en": "The GitHub Pages homepage links to Volcengine TOS for the current public preview, 20261107034634. The APK, acceptance guide and ZIP match the original release byte for byte. TV fixes remain in candidate verification."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "官网静态页面通过 GitHub Pages 子路径验证",

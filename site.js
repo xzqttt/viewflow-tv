@@ -9,21 +9,56 @@
  function fastDownloadUrl(latest){
   const fast=latest.fastDownload;
   if(!fast||!Number.isSafeInteger(fast.bytes)||fast.bytes<=0)return null;
-  const filename='ViewFlow-TV-'+latest.build+'.apk';
+  if(fast.transport!==undefined&&fast.transport!=='binary')return null;
+  const filename='ViewFlow-TV-'+latest.build+(fast.transport==='binary'?'.bin':'.apk');
   let url;
   try{url=new URL(fast.apk)}catch(_){return null}
   if(url.protocol!=='https:'||url.username||url.password||url.search||url.hash||!url.pathname.endsWith('/'+filename))return null;
   return url;
  }
+ function artifactUrl(url,extension){
+  return url.href.replace(/\.(apk|bin)$/,'.'+extension);
+ }
  function renderFastDownload(latest,url){
   const button=$('fast-download'),size=$('fast-download-size');
   if(!url)return;
-  button.href=url.href;
+  button.href=latest.fastDownload.transport==='binary'?artifactUrl(url,'zip'):url.href;
   button.textContent=language==='zh'?'极速下载 APK':'Fast APK download';
   size.textContent=latest.build+' · '+new Intl.NumberFormat(language,{maximumFractionDigits:1}).format(latest.fastDownload.bytes/1048576)+' MiB';
   size.hidden=false;
  }
- function render(){document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.classList.toggle('zh',language==='zh');document.title=language==='zh'?'ViewFlow TV Browser｜让网络世界在大屏展开':'ViewFlow TV Browser — Your web, on the big screen.';document.querySelectorAll('[data-zh]').forEach(el=>{if(language==='zh')el.textContent=el.dataset.zh;else el.innerHTML=original.get(el)});document.querySelectorAll('[data-alt-zh]').forEach(el=>{if(!el.dataset.altEn)el.dataset.altEn=el.alt;el.alt=language==='zh'?el.dataset.altZh:el.dataset.altEn});$('locale').textContent=language==='zh'?'EN':'中文';$('locale').setAttribute('aria-label',language==='zh'?'Switch website to English':'切换网站为中文');$('release-state').textContent=words[language][loadFailed?'failed':'current'];document.querySelector('.build-label>span').textContent=words[language][loadFailed?'archiveLabel':'buildLabel'];if(releases.length){const latest=releases[0],fast=fastDownloadUrl(latest);renderFastDownload(latest,fast);$('latest-build').textContent=latest.build;$('latest-sha').textContent=latest.sha256;for(const [name,kind] of [['apk','apk'],['zip','zip'],['guide','notes']])$(name+'-download').href=fast?fast.href.replace(/\.apk$/,kind==='notes'?'.md':'.'+kind):route(latest.downloadId,kind)}renderSteps();renderReleases()}
+ let downloading=false;
+ async function downloadBinary(event){
+  const latest=releases[0],url=latest&&fastDownloadUrl(latest);
+  if(!url||latest.fastDownload.transport!=='binary'||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  if(downloading)return;
+  downloading=true;
+  const size=$('fast-download-size'),zh=language==='zh';
+  size.textContent=zh?'正在下载并校验 APK…':'Downloading and checking APK…';
+  try{
+   const checksum=btoa(String.fromCharCode(...latest.sha256.match(/../g).map(byte=>parseInt(byte,16))));
+   const response=await fetch(url,{credentials:'omit',integrity:'sha256-'+checksum});
+   if(!response.ok)throw Error('Download failed');
+   const apk=await response.blob();
+   if(apk.size!==latest.fastDownload.bytes)throw Error('Incomplete APK');
+   const objectUrl=URL.createObjectURL(new Blob([apk],{type:'application/vnd.android.package-archive'}));
+   const link=document.createElement('a');
+   link.href=objectUrl;
+   link.download='ViewFlow-TV-'+latest.build+'.apk';
+   document.body.append(link);
+   link.click();
+   link.remove();
+   setTimeout(()=>URL.revokeObjectURL(objectUrl),60000);
+   renderFastDownload(latest,url);
+  }catch(_){
+   size.textContent=zh?'APK 下载失败，请使用下方完整 ZIP。':'APK download failed. Use the complete ZIP below.';
+  }finally{
+   downloading=false;
+  }
+ }
+ for(const id of ['fast-download','apk-download'])$(id).addEventListener('click',downloadBinary);
+ function render(){document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.classList.toggle('zh',language==='zh');document.title=language==='zh'?'ViewFlow TV Browser｜让网络世界在大屏展开':'ViewFlow TV Browser — Your web, on the big screen.';document.querySelectorAll('[data-zh]').forEach(el=>{if(language==='zh')el.textContent=el.dataset.zh;else el.innerHTML=original.get(el)});document.querySelectorAll('[data-alt-zh]').forEach(el=>{if(!el.dataset.altEn)el.dataset.altEn=el.alt;el.alt=language==='zh'?el.dataset.altZh:el.dataset.altEn});$('locale').textContent=language==='zh'?'EN':'中文';$('locale').setAttribute('aria-label',language==='zh'?'Switch website to English':'切换网站为中文');$('release-state').textContent=words[language][loadFailed?'failed':'current'];document.querySelector('.build-label>span').textContent=words[language][loadFailed?'archiveLabel':'buildLabel'];if(releases.length){const latest=releases[0],fast=fastDownloadUrl(latest);renderFastDownload(latest,fast);$('latest-build').textContent=latest.build;$('latest-sha').textContent=latest.sha256;for(const [name,kind] of [['apk','apk'],['zip','zip'],['guide','notes']])$(name+'-download').href=fast?(kind==='apk'?$('fast-download').href:artifactUrl(fast,kind==='notes'?'md':kind)):route(latest.downloadId,kind)}renderSteps();renderReleases()}
  function validRelease(r){return r&&/^\d{14}$/.test(r.build)&&/^[a-f0-9]{40}$/.test(r.downloadId)&&/^[a-f0-9]{64}$/.test(r.sha256)&&Number.isFinite(Date.parse(r.publishedAt))&&r.title&&typeof r.title.en==='string'&&r.changes&&Array.isArray(r.changes.en)&&r.changes.en.every(x=>typeof x==='string')&&(!r.changes.zh||Array.isArray(r.changes.zh)&&r.changes.zh.every(x=>typeof x==='string'))}
  $('locale').addEventListener('click',()=>{language=language==='zh'?'en':'zh';try{localStorage.setItem('viewflow-site-language',language)}catch(_){}render()});for(const value of ['tv','phone']){const tab=$('tab-'+value);tab.addEventListener('click',()=>{device=value;renderSteps()});tab.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();device=event.key==='Home'?'tv':event.key==='End'?'phone':device==='tv'?'phone':'tv';renderSteps();$('tab-'+device).focus()})}render();fetch('releases.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Release list unavailable');return r.json()}).then(data=>{if(data.schemaVersion!==1||!Array.isArray(data.releases))throw Error('Invalid release list');releases=data.releases.filter(validRelease).sort((a,b)=>b.build.localeCompare(a.build)).slice(0,12);if(!releases.length)throw Error('Empty release list');render()}).catch(()=>{loadFailed=true;render()});
 })();

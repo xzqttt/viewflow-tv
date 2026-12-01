@@ -29,6 +29,11 @@
           "Complete 163-entry runs of this exact APK: phone 120 passed/43 conditional skips, TV 130 passed/33 skips, zero failures. No missing or duplicate cases; all eight shards verified record recovery. Historical failures remain documented. Emulator results do not replace physical acceptance.",
           "Development preview for Android 7.0 or later, with matching acceptance notes and ZIP. Subsequent phone and TV emulator checks verified offline FATAL persistence, receipt after reconnection, and system ANR receipt under controlled networking. Physical remote/LAN/sound, cross-signing migration, alert delivery and Google Play remain pending."
         ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261107034634/ViewFlow-TV-20261107034634.bin",
+        "bytes": 4429366,
+        "transport": "binary"
       }
     },
     {
