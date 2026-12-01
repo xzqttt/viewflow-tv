@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测电视 TalkBack 实际播报",
+        "en": "Recheck spoken TV TalkBack feedback"
+      },
+      "detail": {
+        "zh": "同一官网签名包的英文实录确认，隐私开关可读出开关状态和确认键提示。PIN 删除键会读出名称和动作，确认后会播报剩余位数。三项同包无障碍自动用例通过。",
+        "en": "English recordings from the current signed build verified both states and the Select hint for the privacy switch. The PIN delete key spoke its label and action, and the digit count changed after confirmation. Three related Android tests passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测 YouTube 搜索与 NPR 工具栏",
         "en": "Recheck YouTube search and the NPR toolbar"
       },
