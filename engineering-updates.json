@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复核 Android 上的公开安装文件",
+        "en": "Verify public installation artifacts from Android"
+      },
+      "detail": {
+        "zh": "Android 下载测试按公开清单的文件大小和 SHA-256 流式校验。现有 20261107034634 的 APK、验证说明和 ZIP 均通过检查。",
+        "en": "The Android download test now streams each artifact against the manifest byte length and SHA-256. The public 20261107034634 APK, verification guide and ZIP all matched."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "电视遥控可在播客进度条快进和快退",
         "en": "Use TV direction keys to seek in podcasts"
       },
