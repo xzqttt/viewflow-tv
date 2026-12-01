@@ -4,6 +4,20 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "commit": "33cea57",
+      "title": {
+        "zh": "发布电视错误页焦点修复",
+        "en": "Release the TV error-page focus fix"
+      },
+      "detail": {
+        "zh": "体验版 20261202052904 提供火山极速下载。签名包在电视和手机各覆盖 196 项入口，零失败。4K 和约 1 GB 的电视模拟器均确认错误页接管方向键。",
+        "en": "Website preview 20261202052904 is available through TOS fast download. Both devices covered 196 entries with zero failures. The error page kept direction-key focus on 4K and roughly 1 GB TV emulators."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "title": {
         "zh": "更新官网使用条款与隐私政策",
         "en": "Update the website Terms and Privacy Policy"

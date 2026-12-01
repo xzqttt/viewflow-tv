@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261202052904",
+      "downloadId": "5a0d8002c36aa11584f9656fdfe8a476bc48af04",
+      "sha256": "16ce33d7e1ec4fa084ef55cb64221eac867be8387ac3d8b793bbbc56cb2bccb8",
+      "publishedAt": "2026-12-01T21:43:18.028Z",
+      "title": {
+        "zh": "电视网页错误页焦点修复",
+        "en": "TV web error-page focus fix"
+      },
+      "changes": {
+        "zh": [
+          "唤起键盘并按 Enter 打开无效网址后，错误页先聚焦「重试」，按下到「返回首页」。",
+          "同一签名包在 4K 和约 1 GB、720p 电视通过错误页专项，Android 16 的 16 KiB 原生库加载通过。",
+          "同一签名包在电视与手机各覆盖 196 项入口，均零失败。实体电视待验。"
+        ],
+        "en": [
+          "The TV error page focuses Retry after the keyboard and Enter are used to submit an invalid address. Down reaches Return to home.",
+          "The signed build passed the error-page check on 4K and roughly 1 GB, 720p TV emulators and the Android 16 16 KiB native library test.",
+          "The signed build covered 196 test entries on TV and phone with zero failures. Physical TV acceptance is pending."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202052904/ViewFlow-TV-20261202052904.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261202045631",
       "downloadId": "76d6ed04105f3414677683c2928933008b071a87",
       "sha256": "a8742918b21556ebf3ad76ea4fe13045c0214b6572b6dba2d546a84cf077da08",
@@ -21,11 +48,6 @@
           "The roughly 1 GB TV emulator passed browsing and bookmarks, the narrow toolbar, muted fullscreen and top-level video Home. The Android 16 16 KiB native library test passed.",
           "The signed package covered 195 entries on both TV and phone emulators with zero failures. Physical TV acceptance is pending."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202045631/ViewFlow-TV-20261202045631.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {
