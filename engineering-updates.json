@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "应用更新进入官网极速下载",
+        "en": "Point app updates to the official fast download"
+      },
+      "detail": {
+        "zh": "官网版优先从 GitHub Pages 检查更新，火山单渠道新版可在电视显示下载二维码。旧版专属链接仍可使用。Play 版在电视找不到商店时显示失败状态。原生二维码、实际公开版本与设备分支均已核验。",
+        "en": "Website builds check GitHub Pages first. A TOS-only update can open the TV download QR, and older version-specific links still work. Play builds show a failure state if the TV has no store. Verified the native QR, live public version and device-specific paths."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "官网支持只用火山发布新版",
         "en": "Allow TOS-only versions on the website"
       },
