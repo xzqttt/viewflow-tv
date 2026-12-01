@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "换签名时在极速下载旁提示备份",
+        "en": "Show backup guidance alongside downloads when signing changes"
+      },
+      "detail": {
+        "zh": "标记为换签名的版本会在极速下载下方提供备份入口，直达旧记录导出和新版导入步骤。手机与桌面已验证，版本清单不可用或脚本关闭时仍有安装指引。",
+        "en": "Releases marked as signing changes link to backup and restore instructions next to the fast download. The guidance was verified on desktop and mobile, including without JavaScript or a fresh catalog."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "补齐旧官网地址到新站的跳转",
         "en": "Complete redirects from the old website to GitHub Pages"
       },

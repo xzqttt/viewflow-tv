@@ -31,9 +31,11 @@
   let language = stored === 'zh' || stored === 'en' ? stored : /^zh/i.test(navigator.language) ? 'zh' : 'en';
 
   const download = $('fast-download');
+  const upgradeBackup = $('upgrade-backup');
   const embeddedRelease = download?.dataset.apkUrl ? {
     build: $('latest-build').textContent,
     sha256: $('latest-sha').textContent,
+    signingChanged: upgradeBackup?.hidden === false,
     fastDownload: {apk: download.dataset.apkUrl, bytes: Number(download.dataset.apkBytes), transport: 'binary'}
   } : null;
   let releases = [];
@@ -91,6 +93,7 @@
       $('guide-download').href = fast ? archiveUrl(fast, 'md') : legacyUrl(id, 'notes');
       $('latest-build').textContent = latest.build;
       $('latest-sha').textContent = latest.sha256;
+      if (upgradeBackup) upgradeBackup.hidden = latest.signingChanged !== true;
       const size = $('fast-download-size');
       size.hidden = !fast;
       if (fast) size.textContent = new Intl.NumberFormat(locale, {maximumFractionDigits: 1}).format(latest.fastDownload.bytes / 1048576) + ' MiB';
@@ -222,7 +225,10 @@
   if (download) {
     download.addEventListener('click', downloadBinary);
     loadReleases();
-    const disclosures = {'#install': 'install-help', '#readiness': 'install-help', '#engineering-history': 'engineering-history'};
+    const disclosures = {
+      '#install': 'install-help', '#readiness': 'install-help',
+      '#backup-before-switching': 'install-help', '#engineering-history': 'engineering-history'
+    };
     const reveal = hash => {
       const details = $(disclosures[hash]);
       if (details) details.open = true;
