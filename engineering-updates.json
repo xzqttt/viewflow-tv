@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复缺少续播记录时无法备份",
+        "en": "Fix backups when Continue Listening has no records"
+      },
+      "detail": {
+        "zh": "设备还没有续播记录时，系统文件和同 Wi-Fi 备份现在都能正常打开。新版会跳过缺失项，也能读取旧版保存在应用内的记录。手机和电视模拟器的相关测试各通过 3 项。",
+        "en": "File and Wi-Fi backups now open when Continue Listening is empty. The app skips missing entries and can still read records stored by older versions. Three related tests passed on each phone and TV emulator."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "用电视浏览器复核 GitHub Pages 官网",
         "en": "Verify GitHub Pages in the TV browser"
       },
