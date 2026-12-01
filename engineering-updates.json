@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "补测低内存下的播客与视频，修正测试中止统计",
+        "en": "Retest media under memory pressure and report interrupted runs"
+      },
+      "detail": {
+        "zh": "约 1 GB 模拟器通过播客音频焦点、错误恢复和两项播放亮屏用例。部分全屏及电视 Home 用例遇到低内存中止，顶层视频 Home 单跑未通过。测试脚本现在会明确标出未完成批次。",
+        "en": "The roughly 1 GB emulator passed podcast audio focus and recovery and both keep-screen-on checks. Android stopped some fullscreen and system Home tests under memory pressure. The standalone top-level video Home test also failed. The test harness now flags incomplete runs explicitly."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "约 1 GB 电视模拟器完成网页收藏与重开",
         "en": "Complete a manual browse and bookmark check on a roughly 1 GB TV emulator"
       },
