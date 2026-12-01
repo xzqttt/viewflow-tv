@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成签名轮换候选的双端回归",
+        "en": "Complete TV and phone regression for the signing-rotation candidate"
+      },
+      "detail": {
+        "zh": "同一候选在电视通过 141 项、手机通过 126 项，两端各完整覆盖 182 个入口，零失败。另通过 720p 键盘、16 KiB 运行与应用内官网版本检查。真机验收包已就绪。",
+        "en": "The same candidate passed 141 TV and 126 phone tests with zero failures, covering all 182 entries on each device. It also passed 720p keyboard, 16 KiB runtime, and native website update checks. The candidate is ready for physical-device acceptance."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "更新运营主体与送审清单",
         "en": "Update operator and store review checklist"
       },
