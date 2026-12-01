@@ -12,12 +12,12 @@
       },
       "changes": {
         "zh": [
-          "电视首页导航、设置和网页工具栏预留 5% 安全区。720p、1080p 验证方向键、返回与最右推荐卡。",
+          "电视首页导航、设置和网页工具栏预留 5% 安全区。720p、1080p 验证方向键、返回与最右推荐卡。4K 电视模拟器验证控件边界与焦点导航。",
           "网页原生全屏支持独立播放、独立暂停和播放暂停键。跨域内嵌视频已在 Android 16 和使用 WebView 143 的 Android 12 上验证。WebView 91 的测试页未响应这组遥控按键。",
           "同一签名 APK 在电视和手机各覆盖 192 项，双端零失败。Android 12 电视模拟器从前一公开版覆盖安装，五类测试记录均保留。"
         ],
         "en": [
-          "Home navigation, Settings, and website controls reserve a 5% TV safe area. Directional navigation, Back, and the last recommendation card were checked at 720p and 1080p.",
+          "Home navigation, Settings, and website controls reserve a 5% TV safe area. Directional navigation, Back, and the last recommendation card were checked at 720p and 1080p. Control bounds and focus navigation also passed on a 4K TV emulator.",
           "Native fullscreen webpages support Play, Pause, and Play/Pause buttons. Cross-origin embedded video passed on Android 16 and on Android 12 with WebView 143. The test page did not respond to those remote buttons with WebView 91.",
           "The same signed APK covered 192 cases on both TV and phone with zero failures. An Android 12 TV emulator preserved five test record categories during an in-place update from the prior public build."
         ]

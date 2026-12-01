@@ -4,6 +4,20 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "commit": "608a2c7",
+      "title": {
+        "zh": "在 4K 电视模拟器复测遥控和安全区",
+        "en": "Verify TV remotes and safe areas on a 4K emulator"
+      },
+      "detail": {
+        "zh": "用官网签名包在 3840×2160 的实际应用视口中通过 18 项测试，覆盖首页、设置、网页工具栏、搜索键盘、读屏焦点和全屏媒体键。",
+        "en": "The signed public APK passed 18 tests in a 3840×2160 app viewport, covering Home, Settings, browser controls, the search keyboard, accessibility focus, and fullscreen media keys."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "title": {
         "zh": "核对 Android 12 全屏遥控的 WebView 更新路径",
         "en": "Verify the WebView update path for fullscreen remotes on Android 12"
