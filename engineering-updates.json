@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "官网地址切换至 GitHub Pages",
+        "en": "Point official website links to GitHub Pages"
+      },
+      "detail": {
+        "zh": "线上首屏已实际从火山下载并校验 4,429,366 字节的当前 APK。此步更新项目说明和应用内官网入口，并准备旧首页跳转。旧版分享下载及反馈继续由原服务维护。",
+        "en": "Verified a live download of the entire 4,429,366-byte APK from the new homepage. This step updates the project and app homepage links and prepares the old homepage redirect. The existing service still handles archived download links and feedback."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "released",
       "title": {
         "zh": "GitHub Pages 官网与火山极速下载",
@@ -24,6 +37,45 @@
       "detail": {
         "zh": "手机和桌面宽度均验证了首屏下载入口、更新日志、版本与功能清单。官网镜像仅包含公开静态页面，反馈与历史下载沿用原服务。极速下载将在火山安装包校验通过后启用。",
         "en": "Verified the first-screen download entry, update log, releases and feature checklist at phone and desktop widths. The site mirror includes public static files and links to the existing feedback and archive service. The fast download activates after the TOS package passes verification."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "清除历史时默认聚焦取消",
+        "en": "Default to Cancel when clearing history"
+      },
+      "detail": {
+        "zh": "在 1080p 电视模拟器复现旧行为。候选 20261201155959 中，进入清除历史后直接再按遥控器确认会取消，浏览历史、搜索历史和书签逐项核对未变化。",
+        "en": "Reproduced the old focus behavior on a 1080p TV emulator. In candidate 20261201155959, pressing remote Select again cancels the history prompt. Browsing history, search history and bookmarks were preserved."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "稳定并发连接回收测试，不放宽验证门槛",
+        "en": "Stabilize socket shutdown setup without weakening its assertions"
+      },
+      "detail": {
+        "zh": "云端首次在监听队列阶段连接超时，尚未进入目标场景。夹具现先完成本地页面初始化并等待逐个接收，再验证4个运行与16个排队连接全部关闭、工作线程终止；本地连续20次通过。未修改遥控服务或发布新APK，云端复核继续进行。",
+        "en": "The first CI attempt timed out before request admission. The fixture now warms the owned local page and waits for each accepted connection, then still requires four running and sixteen queued sockets to close and workers to terminate. Twenty local repetitions passed. No server behavior or public APK change; CI verification remains pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "修复首页与PIN页的返回退出循环",
+        "en": "Fix Back exit loops on Home and the PIN screen"
+      },
+      "detail": {
+        "zh": "开发候选153622：退出确认层再按Back可退出；PIN页Back直接退出且保留锁定层、PIN及失败计数，重开仍需原PIN。6项脚本与7项TV原生/关联检查通过并恢复原记录。网页返回链、其他问题和最终整包仍待验证；当前公开APK仍为20261107034634。",
+        "en": "Development candidate153622: Back at the exit prompt can leave the app; Back from PIN exits without dismissing the locked UI or changing PIN/attempt state. Relaunch still requires the PIN. Six script checks and seven TV native/related cases passed with record restoration. Browser Back and final full-package acceptance remain pending; public APK remains20261107034634."
       },
       "releasedApk": false
     },
