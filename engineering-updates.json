@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "Android 12 正式接口与版本检查通过",
+        "en": "Verify production APIs and updates on Android 12"
+      },
+      "detail": {
+        "zh": "官网签名候选在 Android 12 电视模拟器通过五项正式接口验证，覆盖地区内容、法律正文、播客详情及应用内版本检查。",
+        "en": "The website-signed candidate passed five production API checks on an Android 12 TV emulator, covering regional content, legal documents, podcast details and the in-app update check."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "签名候选通过 16 KiB 运行与电视专项",
         "en": "Verify the signed candidate at 16 KiB and on Android TV"
       },
