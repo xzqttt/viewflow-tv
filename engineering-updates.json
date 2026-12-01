@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "手机两轮复测指定播客续播",
+        "en": "Verify two phone restarts with the reported podcast"
+      },
+      "detail": {
+        "zh": "手机模拟器用美国目录和原始音源两次完成强停续播。第二轮首次加载需重试，恢复播放后重试入口正确收起。",
+        "en": "On the phone emulator, both runs used the U.S. catalog and the original stream and resumed after a force-stop. The second run needed one retry on initial playback, and the retry button was hidden after playback recovered."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复核签名候选的旧版记录迁移",
         "en": "Recheck record migration to the signed candidate"
       },
