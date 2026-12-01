@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测报告指定播客与电视内官网",
+        "en": "Retest the reported podcast episode and the website on TV"
+      },
+      "detail": {
+        "zh": "官网签名版在 4K 电视模拟器播放报告指定的 The Daily 单集。媒体键与播放状态同步，重开续播未出现旧错误提示。应用内也已核对官网日志、极速下载入口和路线图。",
+        "en": "The signed website build played the reported episode of The Daily on a 4K TV emulator. Media keys tracked playback and the stale error stayed hidden after restart. The app also showed the official website log, fast-download controls and roadmap."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "核验新版极速下载、应用内更新和火山保留",
         "en": "Verify fast download, in-app updates and TOS retention"
       },
