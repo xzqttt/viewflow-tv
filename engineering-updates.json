@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "简化官网首页，突出极速下载",
+        "en": "Simplify the homepage and highlight fast download"
+      },
+      "detail": {
+        "zh": "首屏集中展示产品、极速下载按钮和公开版本。历次更新仍可展开，详细功能进度移到独立页面。",
+        "en": "The first screen shows the product, the fast download button and the public build. Full update history remains available, with development progress on a dedicated page."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "签名包通过 16 KiB 环境运行检查",
         "en": "Verify the signed APK at runtime with 16 KiB pages"
       },

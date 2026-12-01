@@ -1,13 +1,16 @@
 (()=>{
  const latest=document.getElementById('engineering-latest'),entries=document.getElementById('engineering-entries');
  if(!latest||!entries)return;
- document.querySelectorAll('a[href="#engineering-history"]').forEach(link=>link.addEventListener('click',()=>{document.getElementById('engineering-history').open=true}));
+ const latestTitle=document.getElementById('engineering-latest-title'),latestDate=document.getElementById('engineering-latest-date');
  let records=[];
  const statuses={plan:['计划已建立','Planned'],implemented:['已实现，待验证','Implemented, verification pending'],verified:['已验证，尚未发包','Verified, APK not yet published'],released:['已发布','Released']};
  function render(){
   if(!records.length)return;
   const zh=/^zh/i.test(document.documentElement.lang),lang=zh?'zh':'en',index=zh?0:1;
-  latest.textContent=records[0].detail[lang];entries.replaceChildren();
+  const current=records[0];
+  if(latestTitle)latestTitle.textContent=current.title[lang];
+  if(latestDate){latestDate.dateTime=current.date;latestDate.textContent=current.date;}
+  latest.textContent=current.detail[lang];entries.replaceChildren();
   for(const item of records){
    const article=document.createElement('article');article.className='engineering-entry';
    const meta=document.createElement('small');meta.textContent=item.date+' · '+statuses[item.status][index]+(item.commit?' · '+item.commit:'');
