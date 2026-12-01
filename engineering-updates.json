@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复测签名候选的 16 KiB 运行兼容性",
+        "en": "Recheck the signed candidate on 16 KiB Android"
+      },
+      "detail": {
+        "zh": "Android 16 模拟器关闭兼容模式后，最新签名候选成功加载原生库并启动首页，已核对实际安装包字节。",
+        "en": "With compatibility mode disabled, the exact signed candidate loaded its native library and opened Home on an Android 16 emulator using 16 KiB pages."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "官网弱网时保留火山极速下载",
         "en": "Keep Volcengine downloads available on slow connections"
       },
