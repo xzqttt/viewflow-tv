@@ -2,6 +2,33 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261202071235",
+      "downloadId": "71efdcd427b5c831ec4d1f7678cb80ee8849bc8d",
+      "sha256": "bba0c57e704f0d477fde32da90b681c619dc70020b2a1c726b77295d446bf1f3",
+      "publishedAt": "2026-12-01T23:51:33.924Z",
+      "title": {
+        "zh": "电视官网入口与更新焦点修复",
+        "en": "TV website and update focus fix"
+      },
+      "changes": {
+        "zh": [
+          "电视检查更新时和查询完成后保留当前按钮焦点。",
+          "关于页面中，从系统 WebView 详情按左可到官网与版本更新，按确认打开官网二维码。",
+          "电视和手机使用同一签名 APK 各覆盖 197 项入口，零失败。实体电视与 Play 测试轨道仍待验收。"
+        ],
+        "en": [
+          "The TV update check keeps focus during the request and after it completes.",
+          "In About, Left from System WebView details reaches Website & updates. Select opens the official website QR code.",
+          "Both devices covered 197 entries with the same signed APK and zero failures. Physical TV and the Play track remain to be tested."
+        ]
+      },
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202071235/ViewFlow-TV-20261202071235.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261202052904",
       "downloadId": "5a0d8002c36aa11584f9656fdfe8a476bc48af04",
       "sha256": "16ce33d7e1ec4fa084ef55cb64221eac867be8387ac3d8b793bbbc56cb2bccb8",
@@ -21,11 +48,6 @@
           "The signed build passed the error-page check on 4K and roughly 1 GB, 720p TV emulators and the Android 16 16 KiB native library test.",
           "The signed build covered 196 test entries on TV and phone with zero failures. Physical TV acceptance is pending."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261202052904/ViewFlow-TV-20261202052904.bin",
-        "bytes": 3481407,
-        "transport": "binary"
       }
     },
     {

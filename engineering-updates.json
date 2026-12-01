@@ -4,6 +4,20 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "commit": "367b195",
+      "title": {
+        "zh": "电视官网入口与更新焦点修复",
+        "en": "TV website and update focus fix"
+      },
+      "detail": {
+        "zh": "体验版 20261202071235 修复电视检查更新后失焦和同排左键跳出。签名回归两端各覆盖 197 项，零失败。首页提供火山极速下载。",
+        "en": "Preview 20261202071235 fixes TV focus after checking for updates and Left navigation in About. Signed regression covered 197 entries on each device with zero failures. Volcengine fast download is available on the homepage."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "title": {
         "zh": "持续接收数据时保持下载连接",
         "en": "Keep active downloads connected"
