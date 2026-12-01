@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "验证从旧版覆盖安装并保留记录",
+        "en": "Verify in-place upgrades preserve existing records"
+      },
+      "detail": {
+        "zh": "Android TV API 31 和 API 36 模拟器从官网当前公开版覆盖安装签名轮换候选，五类测试记录全部保留。较早系统继续识别旧签名，较新系统识别新签名。该候选仍在验收。",
+        "en": "The signing-rotation candidate upgraded the current public APK in place on Android TV API 31 and 36 and preserved all five test record categories. The older OS recognized the prior signer, and the newer OS recognized the new signer. Candidate validation continues."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "换签名时在极速下载旁提示备份",
         "en": "Show backup guidance alongside downloads when signing changes"
       },
