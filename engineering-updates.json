@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "持续接收数据时保持下载连接",
+        "en": "Keep active downloads connected"
+      },
+      "detail": {
+        "zh": "极速下载连续 60 秒未收到数据才会提示重试，下载完成后校验文件大小与 SHA-256。浏览器模拟每 45 秒收到一段数据，90 秒后成功保存签名安装包。",
+        "en": "Fast download prompts for a retry after 60 seconds without data, then checks file size and SHA-256 on completion. A browser simulation receiving data every 45 seconds saved the signed APK after 90 seconds."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "修复电视设置到官网入口的焦点",

@@ -157,17 +157,45 @@
     renderReleaseStatus();
     download.setAttribute('aria-busy', 'true');
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), downloadTimeoutMs);
+    let timeout;
+    const watchForStall = () => {
+      clearTimeout(timeout);
+      timeout = setTimeout(() => controller.abort(), downloadTimeoutMs);
+    };
+    watchForStall();
     try {
-      const checksum = btoa(String.fromCharCode(...latest.sha256.match(/../g).map(byte => parseInt(byte, 16))));
-      const response = await fetch(url, {
-        credentials: 'omit',
-        integrity: 'sha256-' + checksum,
-        signal: controller.signal
-      });
+      const canVerify = typeof crypto !== 'undefined' && crypto.subtle;
+      const options = {credentials: 'omit', signal: controller.signal};
+      if (!canVerify) {
+        const checksum = btoa(String.fromCharCode(...latest.sha256.match(/../g).map(byte => parseInt(byte, 16))));
+        options.integrity = 'sha256-' + checksum;
+      }
+      const response = await fetch(url, options);
       if (!response.ok) throw Error('Download failed');
-      const apk = await response.blob();
+      watchForStall();
+      let apk;
+      if (canVerify && response.body) {
+        const reader = response.body.getReader();
+        const chunks = [];
+        let received = 0;
+        for (let next = await reader.read(); !next.done; next = await reader.read()) {
+          if (!next.value.byteLength) continue;
+          received += next.value.byteLength;
+          if (received > latest.fastDownload.bytes) throw Error('Unexpected APK size');
+          chunks.push(next.value);
+          watchForStall();
+        }
+        apk = new Blob(chunks);
+      } else {
+        apk = await response.blob();
+      }
+      clearTimeout(timeout);
       if (apk.size !== latest.fastDownload.bytes) throw Error('Incomplete APK');
+      if (canVerify) {
+        const bytes = await crypto.subtle.digest('SHA-256', await apk.arrayBuffer());
+        const checksum = Array.from(new Uint8Array(bytes), byte => byte.toString(16).padStart(2, '0')).join('');
+        if (checksum !== latest.sha256) throw Error('APK checksum mismatch');
+      }
       const objectUrl = URL.createObjectURL(new Blob([apk], {type: 'application/vnd.android.package-archive'}));
       const link = document.createElement('a');
       link.href = objectUrl;
@@ -179,6 +207,7 @@
       downloadStatus = '';
     } catch (_) {
       downloadStatus = controller.signal.aborted ? 'timedOut' : 'failed';
+      controller.abort();
     } finally {
       clearTimeout(timeout);
       download.removeAttribute('aria-busy');
