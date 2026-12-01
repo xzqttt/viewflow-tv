@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "复测播客按键与实际音频输出",
+        "en": "Recheck podcast controls and audio output"
+      },
+      "detail": {
+        "zh": "当前官网签名包复测原报告指定的 The Daily 单集。播放暂停键与进度同步，重新打开可从已保存进度继续，播放时无旧失败提示。4K 电视模拟器实际录到播放和恢复时有声，暂停时低于检测阈值。实体电视放声待验。",
+        "en": "The current signed build replayed the reported episode of The Daily. Media keys and progress stayed in sync, saved playback resumed after reopening, and no stale failure was shown. Virtual TV output contained audio while playing and after resuming, and was below the detection threshold while paused. Physical TV speakers remain to be checked."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测连续返回与最近访问删除",
         "en": "Recheck repeated Back and recent-item deletion"
       },
