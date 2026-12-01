@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成新版签名候选的双端回归",
+        "en": "Complete regression for the updated signing candidate"
+      },
+      "detail": {
+        "zh": "同一 APK 在电视通过 141 项、手机复验后通过 126 项。Android 12 视频输入与 16 KiB 专项通过，并已从公开版覆盖升级保留五类测试记录。",
+        "en": "The same APK passed 141 TV and 126 phone tests after rechecking. Android 12 video input, 16 KiB runtime and in-place upgrade from the public release also passed, preserving five test record categories."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复 Android 12 全屏退出后的输入焦点",
         "en": "Restore keyboard input after fullscreen on Android 12 TV"
       },
