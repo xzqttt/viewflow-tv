@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "更新官网使用条款与隐私政策",
+        "en": "Update the website Terms and Privacy Policy"
+      },
+      "detail": {
+        "zh": "中英文正文列明运营主体和公开邮箱，补充数据用途、服务提供方、线上反馈删除范围及个人信息请求方式，适用于当前公开体验版。",
+        "en": "The bilingual documents for the public preview give the operator and public email, explain data uses and providers, and describe the scope of online feedback deletion and how to make a data request."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "低内存电视复测错误页焦点与兼容性",
