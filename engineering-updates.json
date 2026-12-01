@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "约 1 GB 电视模拟器完成网页收藏与重开",
+        "en": "Complete a manual browse and bookmark check on a roughly 1 GB TV emulator"
+      },
+      "detail": {
+        "zh": "在同一 720p 模拟器操作官网体验版，完成打开本地测试网页、链接跳转、收藏、重新打开和返回首页，进程全程保持。自动化浏览仍有低内存终止记录，实体低内存电视待验。",
+        "en": "On the same 720p emulator, manual controls opened the local test page, followed a link, bookmarked it, reopened it and returned home in one app process. The automated memory-pressure exits remain recorded. Physical low-RAM TV testing is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "记录约 1 GB 电视环境的浏览内存复测",
         "en": "Record the browser memory retest on a roughly 1 GB TV profile"
       },
