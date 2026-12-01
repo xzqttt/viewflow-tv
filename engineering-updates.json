@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复测报告指定的播客播放与续播",
+        "en": "Verify playback and resume for the reported podcast episode"
+      },
+      "detail": {
+        "zh": "报告指定单集在电视模拟器完成播放、切出暂停及强停续播，播放时未残留失败提示。两种手机环境均能单独播放同一单集，完整联网续播仍有间歇失败。",
+        "en": "The reported episode played, paused on backgrounding and resumed after a force-stop on the TV emulator. Error prompts cleared during playback. Both phone environments could play the episode in isolation. Their end-to-end live resume tests still encountered intermittent failures."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测重启后的书签、隐私选择和播客续播",
         "en": "Recheck saved pages, privacy choices and podcast resume after restart"
       },
