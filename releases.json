@@ -1,0 +1,775 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "build": "20261107034634",
+      "downloadId": "8191e533c3323b54f7ce669fc41f82d6d19b9b89",
+      "sha256": "5990ee4b9e30fd337ecadaa688585b47a9e89a3f0405a06021f8b83acb71e129",
+      "publishedAt": "2026-11-06T21:02:21.686Z",
+      "title": {
+        "zh": "局域网记录迁移与核心交互整批改进",
+        "en": "LAN data transfer and core interaction improvements"
+      },
+      "changes": {
+        "zh": [
+          "新增用户记录JSON导出、预览与确认合并；电视可用临时局域网二维码下载快照或接收手机上传，上传后仍由电视确认。历史默认不导出，PIN、Cookie与诊断同意不迁移。",
+          "新增本机脱敏诊断的文件导出与局域网只读下载，关闭入口或离开应用后临时链接失效；本机诊断与云端分享仍分别默认关闭。",
+          "改善局域网遥控页面首次生成和连接释放；手机文字写入当前编辑框，保留草稿及输入错误提示，心跳不会覆盖错误；返回系统Home后须重新配对。",
+          "修正网页地址编辑中的迟到错误抢焦点，以及证书警告详情的遥控滚动与返回焦点。",
+          "带原生接口的主界面仅加载明确的内置文档，阻止外部页面和frame取得该接口；显式关闭隐式系统云备份和设备迁移，保留主动JSON迁移。",
+          "同一APK的163入口完整回归：手机120通过/43条件跳过、TV130通过/33条件跳过，均0失败；无用例遗漏或重复，八组记录恢复核对通过。旧失败记录保留，模拟器不代替真机。",
+          "Android7.0及以上开发体验包，附同名详细验收文档和分享ZIP。发布后已在指定手机/TV模拟器补验证断网FATAL持久化与联网云端收件，以及系统ANR收件；真机遥控/路由器扫码/声音、跨签名迁移、告警送达及Google Play仍待。"
+        ],
+        "en": [
+          "Export user records as JSON, preview them, and confirm a merge. A temporary LAN QR page lets a phone download a TV snapshot or upload records for confirmation on the TV. History is excluded by default; PINs, cookies and diagnostic consent are not transferred.",
+          "Export sanitized local diagnostics to a file or through a read-only LAN link. Closing or leaving the feature invalidates the link. Local diagnostics and cloud sharing remain independent and off by default.",
+          "Improve first-load generation and connection cleanup for LAN control. Text targets the current input, retaining drafts and input errors across heartbeats. Returning from system Home requires pairing again.",
+          "Keep focus and address drafts when late website errors arrive, and improve remote scrolling and focus in certificate warnings.",
+          "Restrict the privileged app shell to explicit bundled documents and block external pages/frames from obtaining its bridge. Disable implicit system cloud/device backup while retaining explicit JSON migration.",
+          "Complete 163-entry runs of this exact APK: phone 120 passed/43 conditional skips, TV 130 passed/33 skips, zero failures. No missing or duplicate cases; all eight shards verified record recovery. Historical failures remain documented. Emulator results do not replace physical acceptance.",
+          "Development preview for Android 7.0 or later, with matching acceptance notes and ZIP. Subsequent phone and TV emulator checks verified offline FATAL persistence, receipt after reconnection, and system ANR receipt under controlled networking. Physical remote/LAN/sound, cross-signing migration, alert delivery and Google Play remain pending."
+        ]
+      }
+    },
+    {
+      "build": "20261105175219",
+      "downloadId": "0a780d83f23a2a569d27100c012eeee0f348f204",
+      "sha256": "e78804b5a9d30e48cea29993f9afbb92a9f84743b774696057bed150bbc65c3f",
+      "publishedAt": "2026-11-05T10:06:19.563Z",
+      "title": {
+        "zh": "崩溃诊断与稳定性整批改进",
+        "en": "Opt-in crash diagnostics and stability improvements"
+      },
+      "changes": {
+        "zh": [
+          "新增默认关闭的云端崩溃分享，与本机诊断独立控制；脱敏报告已在Firebase完成手机/TV模拟器收件验证。",
+          "WebView渲染进程退出后提供原生手动重试，回到首页，不自动重开故障或私密网页。",
+          "适配Android16返回交互，修正网页工具栏关闭/重开与键盘返回的状态冲突。",
+          "本包最低Android7.0；关于页面包含61项组件许可，附完整本机/云端诊断和恢复验收规则。",
+          "官网制品分块校验上传、流式下载；服务端新增脱敏请求编号与健康巡检。",
+          "同包149入口：手机106通过/43条件跳过、TV116通过/33条件跳过，最终0失败；首次手机点击定位失败及复测记录保留。",
+          "开发体验包，尚未真机验收或发布Google Play；声音、同网扫码、物理遥控手感及ANR专项仍待验证。"
+        ],
+        "en": [
+          "Independent local diagnostics and optional Firebase crash sharing, off by default. Sanitized emulator reports were received for phone and TV.",
+          "Native manual recovery after WebView renderer termination returns to Home without reopening a failing or private website.",
+          "Android 16 Back handling fixes toolbar reopen and keyboard state conflicts.",
+          "Requires Android 7.0 or later. About includes 61 component notices; detailed diagnostic and recovery acceptance guides accompany the APK.",
+          "Chunk-verified uploads and streaming downloads, with sanitized API request IDs and production health checks.",
+          "Same-build 149-entry runs: phone 106 passed/43 conditional skips, TV 116 passed/33 skips, final zero failures. Initial phone tap-location failure and rerun evidence are retained.",
+          "Development preview, not physically accepted or published on Google Play. Real pairing, sound, remote feel and ANR-specific checks remain pending."
+        ]
+      }
+    },
+    {
+      "build": "20261105152603",
+      "downloadId": "9df21fe589bab0f8d95c56926ad281d808e1c654",
+      "sha256": "c09c772b78cba1ac2d7e0c5e8af58853396a890daa3804b059e7e2b96f65da22",
+      "publishedAt": "2026-11-05T07:33:53.678Z",
+      "title": {
+        "zh": "可用产品候选：收藏焦点与PIN交互",
+        "en": "Usable-product candidate: saved-list focus and PIN controls"
+      },
+      "changes": {
+        "zh": [
+          "书签/历史主行整圈焦点与独立删除焦点，修复切换后的残留边框。",
+          "PIN四格输入、右侧键盘、退一位与清当前输入；保留确认、错误等待、修改和恢复说明。",
+          "手机遥控走电视局域网服务；20次宿主机命令顺序和页面15项测试通过，真实电视延迟待验收。",
+          "附完整核心验收矩阵，官网Roadmap改为核心闭环收尾；像素复刻及非核心扩展转后续。",
+          "以同包回归和下载核验记录为证据；条件跳过不算通过，声音/同网扫码/物理遥控手感待用户验收。"
+        ],
+        "en": [
+          "Saved-list whole-row focus and separate delete focus; removed stale borders when moving between actions.",
+          "Four PIN cells, right-side keypad, backspace and clear-entry controls; confirmation, lockout and recovery paths retained.",
+          "Phone control connects directly to the TV LAN service. Host command-order and 15 page checks passed; physical TV latency remains unverified.",
+          "Detailed core acceptance matrix included. Roadmap now prioritizes usable core journeys; pixel polish and non-core extensions move to later iterations.",
+          "See same-build regression and byte-verification evidence. Conditional skips are not passes; sound, real pairing and remote feel need physical acceptance."
+        ]
+      }
+    },
+    {
+      "build": "20261105141229",
+      "downloadId": "6d5dad1ef31e0022ab610e4ed6e67cadbd6b387e",
+      "sha256": "d7437e1bed2e1a78597544747fffc5b7e4aa1261811ab91893d0891ffb0f334b",
+      "publishedAt": "2026-11-05T06:27:28.287Z",
+      "title": {
+        "en": "Search, playback and TV interaction improvements",
+        "zh": "搜索、播客与电视交互整批改进"
+      },
+      "changes": {
+        "en": [
+          "Website-first suggestions with saved icons, keyword chips and stable deletion focus.",
+          "Browsing-data actions stay in Settings with separate history, site-data and cache explanations.",
+          "Centered podcast player, circular controls and episode artwork; episode details open without restarting audio.",
+          "Episode details return to the same item across catalog reordering; missing items return to the playing episode.",
+          "Native browser icon states follow the source UI; search, settings, podcast and website source audits remain explicit about gaps.",
+          "Final same-APK emulator regression: phone 99 passed / 39 conditional skips; TV 108 passed / 30 skips; zero failures. Full product and physical-device acceptance remain incomplete."
+        ],
+        "zh": [
+          "搜索建议网站优先、本地图标、历史关键词胶囊与删除/异步回焦。",
+          "清理数据保留在设置子页，分别说明历史、网站数据与缓存的影响。",
+          "播客播放器居中、圆形控件与单集图片；列表更多打开说明，阅读不重建音频。",
+          "目录重排后说明返回同一集；原集移除则回当前播放集，避免旧索引错选。",
+          "网站工具栏图标状态对照原稿；设计核对覆盖与剩余差距逐项保留。",
+          "最终同APK模拟器回归：手机99通过/39条件跳过，电视108通过/30跳过，均0失败；全产品与物理设备验收仍未完成。"
+        ]
+      }
+    },
+    {
+      "build": "20261105121217",
+      "downloadId": "36c3c2176c8cbe54bbcc3f2c3190b5188a684a18",
+      "sha256": "57f0878ff61aa342acd986396f75408adc90f7e8940269ecb32db230a26454e3",
+      "publishedAt": "2026-11-05T04:38:36.810Z",
+      "title": {
+        "zh": "俄语界面与手机辅助搜索整批完善",
+        "en": "Russian interface and phone-assisted search"
+      },
+      "changes": {
+        "zh": [
+          "补齐原型中的俄语：235条界面文案、90条原生提示、手机遥控和反馈表单；保存后重开保留，并提供俄语国家名称。",
+          "语音列表新增ru-RU及本地化提示，网页翻译支持ru；双端自有网页真实翻译和原文恢复通过，实际麦克风识别仍待真机。",
+          "搜索状态使用非模态扫码卡，按工具栏实际位置适配手机和电视；Back先收键盘再收卡片，手机文字回填不自动提交。",
+          "TV从侧栏进入首页采用首张内容卡默认焦点，保留有效记忆位置；欢迎标志改用Pixso原始SVG。",
+          "同包137入口手机98通过39条件跳过、TV107通过30条件跳过，功能0失败；TV首次数据恢复失败与恢复复核单列保留。",
+          "同名APK/MD/ZIP包含32份详细专项验收说明。全量原型/UI、真机遥控手感、母语质量及正式发布条件仍未完成。"
+        ],
+        "en": [
+          "Adds the original design’s Russian option across 235 interface strings, 90 native messages, the phone companion and feedback form, with persistent language choice and localized country names.",
+          "Adds independent ru-RU speech selection and Russian page translation. Both emulator devices translated owned pages through the live service and restored the original; microphone recognition still needs device testing.",
+          "Search now offers a non-modal pairing card positioned below the real toolbar. Back dismisses the keyboard before the card; phone text fills search without submitting it.",
+          "TV Home entry follows the first content card while keeping valid remembered focus. Welcome uses the original Pixso SVG mark.",
+          "The same 137-entry batch has 98 phone passes/39 conditional skips and 107 TV passes/30 skips, with no functional failures. The initial TV restoration failure and verified recovery are retained separately.",
+          "Matching APK, Markdown and ZIP include 32 detailed test guides. Full prototype/UI alignment, physical-device feel, native-language review and production readiness remain open."
+        ]
+      }
+    },
+    {
+      "build": "20261104204429",
+      "downloadId": "338a5040a4ee4fce781345afba63a4926ed03fee",
+      "sha256": "298b1cfc29c81f48c689b893652fbe1f9cf58ee99dfcd3d3ee55ada5478734df",
+      "publishedAt": "2026-11-04T13:25:27.069Z",
+      "title": {
+        "zh": "全球地区与法律文件链路整批完善",
+        "en": "Global regions and independent regional legal documents"
+      },
+      "changes": {
+        "zh": [
+          "手机遥控页新增七语官方HTTPS反馈入口，带应用版本和语言，保留原遥控标签且不传配对令牌。",
+          "手动地区扩为Android本机200多国家/地区目录，名称随七语界面变化，保留自动模式和原九项优先顺序。",
+          "法律文件改走独立连接地区接口，不再受手动内容地区影响；支持五类发布者纯文本、加载/未知/失败及重试状态。",
+          "法律确认身份包括国家、版本和精确正文；刷新期间保留阅读快照且禁止确认，变化后需重新确认。",
+          "当前没有正式地区法律正文的地方显示未配置/演示；真实设备、全球内容、正式政策与完整原型/UI仍未完成，详见同名验收文档。"
+        ],
+        "en": [
+          "Adds a seven-language HTTPS feedback link to the phone companion, including app version and language without exporting the pairing token.",
+          "Manual region selection now includes the Android platform country/region directory with localized names, retaining automatic mode and the existing priority choices.",
+          "Legal documents use an independent connection-country API, with five publisher-supplied plaintext document types and loading, unknown-region, failure and retry states.",
+          "Acknowledgement identifies country, version and exact texts. Refreshing retains the reading snapshot but blocks acknowledgement; changed documents require review again.",
+          "Unconfigured regional documents remain explicitly unconfigured/demo. Physical devices, global content, production policies and the complete design still require acceptance. See the matching notes."
+        ]
+      }
+    },
+    {
+      "build": "20261104195541",
+      "downloadId": "863983f70203ab2dd6fdbe28b959012a098a4b74",
+      "sha256": "4a9e43b9b346d3259e96833da602cf10b0f25dd93ab9cd536fdb18b4bbadba30",
+      "publishedAt": "2026-11-04T12:10:15.628Z",
+      "title": {
+        "zh": "继续收听与三引擎联想整批完善",
+        "en": "Listening navigation and three-engine suggestions"
+      },
+      "changes": {
+        "zh": [
+          "继续收听首次从侧栏进入列表，保留长列表往返行位置，补齐删除后空状态和七语缺省文案。",
+          "增加Yahoo联网联想，与Google和DuckDuckGo共用本地优先、15条上限、私密不发请求及迟到结果保护。",
+          "反馈二维码保留应用七种语言；官网七语表单和私有进度已上线，切换语言保留草稿与记录身份。",
+          "补充播客系统音频焦点专项及临时/永久抢占不同恢复规则，实际来电、蓝牙和真机仍待验收。",
+          "同包131入口手机92通过/39条件跳过、TV101通过/30条件跳过，0失败；正式接口和两类跨进程专项另行通过，跳过不计通过。",
+          "开发体验版；完整原型/UI、精确素材、母语和真机验收继续保留，详见同名APK/Markdown验收说明。"
+        ],
+        "en": [
+          "Enter Continue Listening directly from the TV rail, restore the remembered row and retain usable focus after deletion; missing titles follow the UI language.",
+          "Adds Yahoo online suggestions alongside Google and DuckDuckGo, preserving local-first results, the 15-item limit, private-mode exclusion and stale-response guards.",
+          "Feedback QR links preserve all seven app languages. The seven-language web form and private progress page retain drafts and receipt identity when switching languages.",
+          "Documents verified transient and permanent audio-focus interruption behavior; real calls, Bluetooth and physical-device checks remain pending.",
+          "Same-APK regression: phone 92 passed/39 conditional skips, TV 101 passed/30 conditional skips across 131 entries, zero failures. Live API and privacy/podcast restart checks passed separately. Skips are not passes.",
+          "Development preview; complete prototype/UI, exact assets, native-language review and physical acceptance remain open. See the matching APK and Markdown notes."
+        ]
+      }
+    },
+    {
+      "build": "20261104190351",
+      "downloadId": "bf595d377d23235e9bd1d53eacee51edb4db747b",
+      "sha256": "fb6cf5769e9f9172f63b4ef915f8e5e373cec517dd87e29a2932bb77f5ae9bfc",
+      "publishedAt": "2026-11-04T11:29:21.907Z",
+      "title": {
+        "zh": "搜索语言与阅读体验整组完善",
+        "en": "Search language and reading experience improvements"
+      },
+      "changes": {
+        "zh": [
+          "搜索状态新增独立语音输入语言入口；选择或取消后回到原入口，保留草稿和搜索引擎。入口位置仍待完整源稿核对。",
+          "法律目录、五类文档标题、返回按钮与相关预览提示补齐七语；文档正文按原文显示，正式政策与母语审核仍待完成。",
+          "工具栏焦点说明适配放大字体，普通字号保持原高度；完整多屏幕与读屏验收仍待完成。",
+          "补充WebView原生初始化异常恢复入口，以及旧网页全屏、文件选择和JavaScript弹窗回调的归属检查。",
+          "服务端内容配置版本恢复与长反馈状态更新已上线，现有客户端也可使用；本次客户端验证范围以同名验收说明为准。",
+          "同名ZIP包含APK与详细Markdown验收文档，附26份专项说明。本批仍为开发体验版，完整原型/UI、正式正文及物理手机/电视验收尚未完成。"
+        ],
+        "en": [
+          "Choose the speech input language directly in search. Selecting or cancelling returns focus without changing the draft or search engine. Exact entry placement still needs full design review.",
+          "Legal navigation, five document titles, Back actions and preview notices now follow all seven UI languages. Document bodies retain their original text; production policies and native-language review remain pending.",
+          "Toolbar focus captions adapt to larger fonts while retaining the normal-font height. Full screen-size and screen-reader acceptance remain pending.",
+          "Adds native WebView initialization recovery and owner checks for late fullscreen, file-picker and JavaScript dialog callbacks from closed webpages.",
+          "Server-side content revision restore and long-feedback status updates are already deployed and work with existing clients. See the matching acceptance notes for this APK's validation scope.",
+          "The matching ZIP contains the APK and detailed Markdown notes, including 26 focused guides. This remains a development preview; full prototype/UI, production document and physical phone/TV acceptance are incomplete."
+        ]
+      }
+    },
+    {
+      "build": "20261104163523",
+      "downloadId": "08350b045174dfcb07388787e7d8e861d12f55f9",
+      "sha256": "899e7b7e2d7b879eb9c9281e845bba2acbe60eec9641907aa186328fec09e374",
+      "publishedAt": "2026-11-04T09:05:03.290Z",
+      "title": {
+        "zh": "隐私与稳定性完整体验批次：证书、启动与遥控焦点",
+        "en": "Privacy and stability batch: certificate dialogs, startup and TV focus"
+      },
+      "changes": {
+        "zh": [
+          "新增三层隐私选择及单项即时保存，必要项保持开启；旧用户可从设置进入，不代为同意，不声称控制所有第三方网站Cookie。",
+          "退出与WebView更新提示补专用蓝色弹窗；证书错误支持高级说明、显式风险继续和仅内存的画面模糊背景。",
+          "主界面脚本不兼容或初始化超时时显示原生设置/重试入口；查询实际WebView组件，正常启动不再额外抢焦点。",
+          "页面销毁补有限时保存与WebView资源释放；双端验证系统Home暂停、回前台手动恢复和强停新进程续播。",
+          "同包121入口：手机84通过/37条件跳过、TV92通过/29条件跳过，0失败；双端正式联网各5项及隐私/播客跨进程另行通过，TV联网使用显式测试进程代理。",
+          "同名验收说明包含24份专项全文。仍是阶段性体验包：完整原型/UI、原始素材、全部语言细节、真实设备与声音、正式运营条件尚未完成。"
+        ],
+        "en": [
+          "Three privacy-choice panels with immediate preference saving and required options kept on. Existing users can open them in Settings; choices are never recorded on their behalf or presented as control over all website cookies.",
+          "Dedicated blue exit/WebView-update dialogs, expandable certificate details, an explicit unsafe choice and memory-only blurred context.",
+          "Native recovery when shell capabilities or startup fail, actual WebView provider settings, and no extra native focus request on ordinary startup.",
+          "Bounded final state saving and WebView cleanup on destruction. Background pause, manual foreground playback and new-process episode resume were checked separately.",
+          "Across 121 entries: phone 84 passed/37 skipped; TV 92 passed/29 skipped; zero failures. Five live API checks and privacy/podcast restart workflows passed per emulator; TV networking used an explicit test-process proxy.",
+          "The matching acceptance document contains 24 complete guides. This remains a staged demo: full design coverage, assets, language details, physical devices/audio and production operating requirements remain open."
+        ]
+      }
+    },
+    {
+      "build": "20261104015222",
+      "downloadId": "322837d648b975f9ab8b2afa7ca6059a360d6eae",
+      "sha256": "608309a1eadc7dc6ef3fb65a584ac3efc3ee2b7242fc5214a61d637dfae2983f",
+      "publishedAt": "2026-11-03T18:12:00.073Z",
+      "title": {
+        "zh": "R4核心交互预览：遥控导航、设置与网页工具",
+        "en": "R4 core interaction preview: TV navigation, settings and browser tools"
+      },
+      "changes": {
+        "zh": [
+          "首页首卡默认焦点、分行导航与返回层级调整；新增自动地区匹配和多种内容卡片配置能力。",
+          "设置分类、七种语音输入语言、搜索与收藏历史删除确认；网页增加缩放百分比及手机遥控扫码浮层。",
+          "配置了新版条款时支持阅读、取消与准确内容确认，未配置正式正文时不自动弹出或代为同意。",
+          "同包手机112入口79通过/33条件跳过，TV107入口81通过/26条件跳过；核心重开、播客后台与双端遥控另行通过模拟器验证。",
+          "同名说明包含19份专项验收全文及详细步骤；ZIP仅含APK和说明。",
+          "仍是开发预览：完整UI/素材、全球内容和真机验收未完成；旧手机Yahoo间歇失败未证明解决。反馈支持文字与可选截图。"
+        ],
+        "en": [
+          "Refined first-card TV focus, row navigation and Back behavior; automatic region matching and configurable content card styles.",
+          "Category settings, seven speech-input languages, search and saved-item deletion confirmation; zoom percentage and phone-remote QR overlay.",
+          "Versioned policy reading, cancellation and exact-content acknowledgement when configured. No formal policy is assumed when absent.",
+          "Phone: 79 passed and 33 conditional skips across 112 entries. TV: 81 passed and 26 conditional skips across 107. Restart, podcast background and peer flows checked separately on emulators.",
+          "The same-name guide includes 19 complete feature acceptance guides. The ZIP contains only the APK and guide.",
+          "Development preview: full UI/assets, global content and physical-device acceptance remain incomplete. Earlier intermittent phone Yahoo failures are not proven resolved. Text and optional image feedback are available."
+        ]
+      }
+    },
+    {
+      "build": "20261103212545",
+      "downloadId": "2416097cecb5c3ae6817f0d2996670f9d31c5083",
+      "sha256": "b7437c208ff11b7b734149e8d2e2e865b0e65dfdd3db8ba274edc462c43c86b1",
+      "publishedAt": "2026-11-03T13:34:51.395Z",
+      "title": {
+        "en": "Home search engines and screenshot feedback",
+        "zh": "首页搜索引擎与图片反馈"
+      },
+      "changes": {
+        "en": [
+          "The Home dropdown now switches Google, Yahoo and DuckDuckGo, shares the saved choice with Settings, preserves typed text and does not submit until you choose Search.",
+          "Voice input language moved to Settings → Browsing. It remains independent of the interface language and search engine.",
+          "This APK adds website file picking for optional screenshot feedback. Text is required; up to three images are optional. Reports are private and provide a private progress link.",
+          "Phone/TV default regression passed with conditional skips listed in the APK notes. All three live search journeys passed on both emulators. Full R4 design work, physical-device feel and broader compatibility remain in progress."
+        ],
+        "zh": [
+          "首页下拉框改为 Google／Yahoo／DuckDuckGo，与设置共用已保存的选择；切换保留草稿，不自动提交搜索。",
+          "语音输入语言移至设置→浏览，与界面语言和搜索引擎保持独立。",
+          "新 APK 支持网页文件选择，用于可选截图反馈：文字必填、最多三图选填，私有保存并提供私有处理进度链接。",
+          "手机／TV 默认回归无失败，条件跳过与详细步骤随包说明；三引擎真实搜索往返双端通过。R4完整原型UI、真机手感及更多兼容性继续开发，不以本次修复替代全量完成。"
+        ]
+      }
+    },
+    {
+      "build": "20261103170333",
+      "downloadId": "92ce1e5f6dc9cbaa7c0275897ca7a9456f94048c",
+      "sha256": "d9b48adbddb307a56d9ba187532d377f141a32c60b27a78af0058eb6d2d9fe7b",
+      "publishedAt": "2026-11-03T09:07:06.978Z",
+      "title": {
+        "zh": "R3 手机协同整批体验候选",
+        "en": "R3 phone-to-TV control preview"
+      },
+      "changes": {
+        "zh": [
+          "保留浏览与播客闭环，整批加入手机协同：同网配对、当前框文字、触控/方向、翻页、音量及断开重连；替代155542作为下一统一体验基线。",
+          "手机发送成功响应后收键盘并回触控板，失败保留草稿/模式；不自动提交表单或离开网页。只读字段不修改，同源iframe/开放Shadow DOM有专项，复杂编辑器仍待验收。",
+          "四方向/OK、两次Back开关工具栏、Home返回已接入；单击350毫秒区分双击，滑动/取消不残留确认；长按3秒切换翻页，触控区内双箭头直接翻页。",
+          "Done保留服务，Disconnect、重新配对、后台及15分钟超时使旧会话失效；旧排队回调与心跳不能覆盖新会话/连接状态。33组遥控文案跟随电视七语设置，改语言后重新配对。",
+          "局域网HTTP未加密，请勿发送敏感文本。手机Connected/HTTP成功表示通讯，不等于编辑器已写入；必须在电视观察。真实Wi-Fi扫码、物理声音/蓝牙、读屏/母语、复杂网页与完整UI仍待验收。",
+          "同名APK/MD及包含二者的ZIP便于分享；说明开头提供本批次逐步验收、预期及边界，下方旧记录仅供历史参考。",
+          "本包68入口默认回归：手机48通过/20条件跳过，TV49通过/19跳过，无失败；另双端各3项生产接口/确切旧目录/真实播客，以及同版独立双端输入/四方向/OK/Back/Home显式通过。线上APK/ZIP/MD逐字节核验。"
+        ],
+        "en": [
+          "Retains core browsing and podcasts and adds one phone-control batch: LAN pairing, focused-field text, touch/directional controls, paging, volume and reconnection. Replaces 155542 as the next shared preview baseline.",
+          "Accepted sends close the phone keyboard and return to touch mode; failures retain the draft and mode. No form submission or forced page exit. Read-only fields are protected; same-origin frames/open Shadow DOM are supported, with complex editors still pending.",
+          "Four directions/OK, Back toolbar toggling and Home are connected. A 350ms tap window distinguishes double-tap Back; swipes/cancelled gestures do not leave delayed OK. Hold three seconds for paging or use the in-panel arrows.",
+          "Done keeps the session; Disconnect, replacement, backgrounding and 15-minute expiry invalidate it. Stale callbacks/heartbeats cannot overwrite newer state. Companion copy follows seven TV languages at pairing time.",
+          "Local HTTP is unencrypted: do not send sensitive text. Connected/HTTP success confirms transport, so verify the TV field. Physical Wi-Fi/QR-camera, sound/Bluetooth, screen-reader/native-language, complex-site and full UI acceptance remain pending.",
+          "Matching APK/MD and a ZIP containing both support sharing. The opening guide gives this batch’s actions, expectations and limits; earlier development notes are historical.",
+          "This APK passed 48 phone checks/20 conditional skips and 49 TV checks/19 skips across 68 default entries, with no failures. Three live API/catalog/podcast checks per emulator and the explicit independent-endpoint remote flow also passed. Hosted APK/ZIP/MD bytes matched local files."
+        ]
+      }
+    },
+    {
+      "build": "20261103155542",
+      "downloadId": "cbb06be89c3fcc4512062391dda0fa44cfdd425c",
+      "sha256": "1151ac45efc54d9058070c31d5fe96bf355c9230f62c01a59ffe01b26e114352",
+      "publishedAt": "2026-11-03T08:04:54.527Z",
+      "title": {
+        "zh": "R2 播客收听闭环体验候选",
+        "en": "R2 podcast listening loop preview"
+      },
+      "changes": {
+        "zh": [
+          "保留R1浏览闭环，新增完整播客核心批次：真实目录、节目/单集、播放/暂停/±15秒、切集、退出与继续收听；作为新的统一测试基线。",
+          "音频错误、加载和缓冲可主动同源重试；真正playing后才保存，失败尝试不把旧位置写0，旧音频事件不覆盖新单集。",
+          "续播先恢复原位置，再异步补原地区节目目录，保持同一音频和当前焦点；失败可重试、离开后旧响应失效。范围为最新25集加当前保存单集。",
+          "系统Home暂停并保存，回前台保持暂停、用户手动继续；正常保存后强停新进程可续播与补目录。周期保存可能丢最后约5秒，续播允许1秒解码差异。",
+          "本包手机40通过/18条件跳过、电视42通过/16跳过，无失败；另同版实际后台/换进程与The Daily、Crime Junkie真实源链路均有显式双端证据，原记录还原。",
+          "同名ZIP含APK和详细验收说明，线上文件逐字节核验；文档后半段保留历史，以开头本批次范围为准。真机声音/蓝牙、完整UI与手机协同仍待验收。",
+          "默认接口统一官方HTTPS域名，替代出现连接异常的早期临时域名；证书校验保持。首页目录同步受部署额度影响时，可先使用本批次指定下载链接。"
+        ],
+        "en": [
+          "Retains the R1 browsing loop and delivers one podcast batch: real catalog, shows/episodes, play/pause, ±15s, episode switching, exit and saved resume. This is the new test baseline.",
+          "Retry the same audio source during errors, loading or buffering. Progress is saved after actual playing; failed starts do not overwrite an old position with zero, and stale audio events cannot change the new episode.",
+          "Resume starts at the saved position, then loads the original-region show catalog without recreating current audio or stealing focus. Failed catalog requests can retry; stale callbacks are ignored. Latest 25 episodes plus the saved episode are supported.",
+          "System Home pauses and saves. Foreground return stays paused until manual Play. Normally saved progress survives a new process; sudden termination may lose about five seconds, with a one-second resume tolerance.",
+          "This APK passed 40 phone checks/18 conditional skips and 42 TV checks/16 skips, with no failures. Separate same-version live-source and actual background/new-process workflows passed on both emulators with original records restored.",
+          "Matching ZIP includes APK and detailed Chinese acceptance instructions; hosted bytes were compared with local files. Earlier guide notes are historical. Physical-device sound/Bluetooth, full UI and phone collaboration remain pending.",
+          "The default API now uses the canonical HTTPS product domain instead of the early temporary alias. Certificate validation remains enforced. Use the explicit batch link while the homepage catalog awaits deployment quota recovery."
+        ]
+      }
+    },
+    {
+      "build": "20261103145617",
+      "downloadId": "02392458832b15147293d602c2a6e7dd884bee39",
+      "sha256": "98b93272b7b7d24da38a031ec0d03bee2646b75166dd51605833dab533892c88",
+      "publishedAt": "2026-11-03T07:00:10.539Z",
+      "title": {
+        "zh": "R1 完整核心浏览体验候选",
+        "en": "R1 complete core browsing preview"
+      },
+      "changes": {
+        "zh": [
+          "本批次统一体验启动、搜索/网址、网页操作、基础视频、收藏、Home及书签/历史重开；替代20261103101506作为测试基线，不代表全部原型/UI完成。",
+          "补齐两行圆形工具栏、焦点名称、收藏状态、Blocker计数、TV/iPad兼容UA与缩放比例；修复电视默认搜索框左键进入侧栏和地址输入兼容。",
+          "加入当前分类图文推荐、封面失败回退；网页正文翻译具备确认、翻译中、Retry、还原及导航取消，共享外部配额及主文档范围有明确说明。",
+          "本包手机38通过/14条件跳过、电视40通过/12条件跳过，无失败；同版双端实际输入、收藏、强停换进程及列表重开通过，未清原数据。",
+          "本包双端Google目标往返、MDN静音视频全屏返回及专用TV真实虚拟断网恢复通过；另外两引擎证据为同代码145124版，手机首轮失败后重复成功。",
+          "同名ZIP包含APK与详尽验收说明，线上文件逐字节核验；真机声音/遥控配对、完整UI、播客闭环与正式发布仍待后续阶段。"
+        ],
+        "en": [
+          "One batch covers start, search/URL, page interaction, supported video, bookmarks, Home and saved-item reopen. It replaces 20261103101506 as the test baseline; full prototype/UI work remains incomplete.",
+          "Two-row circular controls include focus labels, bookmark state, blocker counts, TV/iPad-compatible user agents and zoom percentage. Passive TV search now has explicit Left-to-sidebar navigation.",
+          "Contextual website cards include artwork fallback. Page text translation supports consent, busy/retry, restore and navigation cancellation, with shared external quota and main-document limits documented.",
+          "This APK: phone 38 passed/14 conditional skips; TV 40 passed/12 skips, no failures. Actual input, saving, new-process restart and saved-list reopen passed on both emulators without clearing existing records.",
+          "This APK passed Google target round trips, muted MDN video fullscreen/Back and dedicated TV virtual-network recovery. Other engines were tested on same-code 145124; first phone failures and successful repeats remain recorded.",
+          "Matching ZIP contains APK and detailed Chinese acceptance instructions; hosted files were compared byte for byte. Physical-device audio/pairing, full UI, podcast closure and production release remain pending."
+        ]
+      }
+    },
+    {
+      "build": "20261103101506",
+      "downloadId": "ae3bc90c8623d290fb5a30f9b2a1b865d07bebd8",
+      "sha256": "a0ed199606d20742cd5e1cc72c4b5042f656c570c4eae14ff35ad3c4f100c158",
+      "publishedAt": "2026-11-03T02:15:27.504Z",
+      "title": {
+        "en": "App updates and privacy preference controls",
+        "zh": "应用更新检查与隐私偏好"
+      },
+      "changes": {
+        "en": [
+          "About can check published app versions and open the selected official download page; TV shows a QR dialog. Installation remains a system-guided user action.",
+          "Added an independent limited advertising preference, enabled by default. This preview has no advertising SDK; the preference does not control website or system ads.",
+          "PIN wait/save/success messages now support seven languages; saved item icons stay inside their frames.",
+          "Production update checks, TV download dialog addresses, advertising preference restarts and native confirmation keys passed emulator checks. Physical-device scanning, upgrades and full design fidelity remain pending."
+        ],
+        "zh": [
+          "关于页可检查公开应用版本并打开指定版本下载页，电视显示二维码弹窗；仍需按 Android 系统提示手动安装。",
+          "新增独立、默认开启的限制广告跟踪偏好；当前没有广告 SDK，仅保存偏好，不控制网页或系统广告。",
+          "PIN 等待、保存失败和成功提示补齐七语；书签和历史小图标限制在框内。",
+          "生产版本检查、电视弹窗地址、广告偏好跨进程与原生确认键专项通过；真机扫码/升级和完整设计还原仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103100223",
+      "downloadId": "753ce28d071bfd2a332adddd3f8cd6a8410631c5",
+      "sha256": "ae91187228a3adcd627923f88a6942135eebd1afa6236b96951d3f84537194b8",
+      "publishedAt": "2026-11-03T02:02:47.088Z",
+      "title": {
+        "en": "TV detail navigation and history icons",
+        "zh": "电视详情导航与历史图标"
+      },
+      "changes": {
+        "en": [
+          "Localized podcast directory loading, errors, retry and source labels in seven languages.",
+          "Long show titles, descriptions and provider domains wrap within their columns. TV detail navigation moves between show actions and episodes and scrolls focused actions into view.",
+          "Browsing history displays locally captured website icons and updates existing entries when favicons arrive later.",
+          "Phone API34 and TV36 fixtures passed; delayed favicon delivery was verified over an owned HTTPS fixture. Physical devices, third-party sites and complete visual fidelity remain pending."
+        ],
+        "zh": [
+          "播客目录加载、错误、重试和来源等六组提示补齐七语言。",
+          "长节目名、简介和域名在列内换行；电视双栏可用方向键在节目操作与单集间切换，焦点按钮随页面滚入视口。",
+          "浏览历史显示本地网站图标，并支持晚到 favicon 补入已有历史，不改变记录日期和顺序。",
+          "手机 API34 与 TV36 专项通过，自有 HTTPS 延迟图标网络链路通过；真机、第三方站点与完整视觉仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103095326",
+      "downloadId": "0c76c6a62961023cec5128ea4e3f02994ad96cc3",
+      "sha256": "63258dfd140a7d48746f4ed3ddf214e21c4429a879983552e979d1421ba2ccf8",
+      "publishedAt": "2026-11-03T01:53:52.932Z",
+      "title": {
+        "en": "RSS show descriptions and source websites",
+        "zh": "RSS 节目简介与节目网站入口"
+      },
+      "changes": {
+        "en": [
+          "Show details can read the RSS channel description, with bounded requests and fallback when unavailable.",
+          "Provider entries now prefer the RSS show website, display its domain and icon, and retain the Apple link as fallback.",
+          "Phone remote operations restore background-listening brightness; heartbeat requests keep the dim state.",
+          "Live RSS descriptions passed phone API34 and TV36 DOM checks; provider selection fixtures and 16 server tests passed. Physical devices, complete visuals and broader sources remain pending."
+        ],
+        "zh": [
+          "节目详情接入 RSS 节目级简介，读取有时间和大小限制，失败保留单集列表及原有提示。",
+          "来源入口优先 RSS 节目网站，显示域名与图标；没有可用网站时回退 Apple 链接。",
+          "手机遥控实际操作恢复背景听亮度，心跳请求保持暗屏状态。",
+          "真实 RSS 简介通过手机 API34 与 TV36 DOM 展示检查，来源选择夹具及服务端16项测试通过；真机、完整视觉及更多来源仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103094016",
+      "downloadId": "60aed163a8e89e2825f49a81ad5c765c09cd3970",
+      "sha256": "9e38253254e7aee71a3acf587763686d8dfee750699b47c93c4327e52d28b5c5",
+      "publishedAt": "2026-11-03T01:40:37.418Z",
+      "title": {
+        "en": "Podcast detail languages and episode retry",
+        "zh": "节目详情多语言与单集重试"
+      },
+      "changes": {
+        "en": [
+          "Added seven-language loading, empty results, untitled episodes, missing descriptions, provider links and episode counts.",
+          "Retry episodes directly from the current show; loading and retry focus transitions are preserved and responses for other shows are ignored.",
+          "Episode requests now use bounded responses and guaranteed connection cleanup.",
+          "Phone/TV fixtures passed recovery and Chinese detail checks. TV36 production native episode bridge and live service checks passed; real network recovery, all-language visuals and physical devices remain pending."
+        ],
+        "zh": [
+          "节目详情加载、空结果、未命名单集、缺失简介、来源入口和集数补齐七语言。",
+          "在当前节目直接重试单集，加载与失败回焦清晰，其他节目的旧响应不会覆盖当前页面。",
+          "单集请求增加响应上限并确保连接清理。",
+          "手机/TV 夹具验证重试恢复及中文详情；TV36 生产原生桥接与线上服务检查通过。真实断网恢复、其他语言视觉及真机仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103093628",
+      "downloadId": "c38ac411efeb3156163714054ad14662561372b3",
+      "sha256": "855a3e1b889bda17897b6217d51d4468f78f16bae83fbedf83f93bfcc6c61936",
+      "publishedAt": "2026-11-03T01:36:50.787Z",
+      "title": {
+        "en": "Podcast player artwork and prototype controls",
+        "zh": "播放器封面与原型控制修正"
+      },
+      "changes": {
+        "en": [
+          "Player shows episode artwork, falling back to show artwork or a music placeholder.",
+          "Show-name button opens the current show details. Entry focus moves to the play/pause button as specified by the prototype.",
+          "Forward and backward skip both use 15 seconds, correcting the previous 30-second forward interval.",
+          "Phone API34 and TV36 fixtures verified image decoding/fallback, details navigation, focus and skip button wiring. Physical controls, visible layouts and real-source seeking remain pending."
+        ],
+        "zh": [
+          "播放器补单集封面，回退节目图或音符占位。",
+          "节目名按钮进入当前节目详情；进入播放页默认聚焦播放/暂停按钮，与原型一致。",
+          "前进与后退均为15秒，修正此前快进30秒的差异。",
+          "手机 API34 与 TV36 夹具验证图片解码/回退、详情入口、默认焦点与跳转按钮；物理遥控、完整视觉和真实音源seek仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103093023",
+      "downloadId": "dfcd8c40ff76bf7479a4031a6d6321aa240a1e87",
+      "sha256": "18caa5224f68c9c1da1a667d63344768ea1f6c0b320b71663dafef955505217f",
+      "publishedAt": "2026-11-03T01:30:46.935Z",
+      "title": {
+        "en": "Prototype-aligned playlist and background listening",
+        "zh": "按原型修正播放列表与背景听"
+      },
+      "changes": {
+        "en": [
+          "Podcast bookmarks show HTTPS show covers with a music placeholder when unavailable or broken.",
+          "Playlist opens as a side panel, focuses the current episode and orders episodes chronologically from the current one to the newest; Back closes it and restores focus.",
+          "Background listening requests minimum app-window brightness; input, pause and backgrounding restore previous window settings. This does not change global brightness or provide system background audio.",
+          "Phone and TV fixtures verified list behavior, image fallback and actual muted PCM playback to brightness bridge. Physical TV dimming, audible output and complete visuals remain pending."
+        ],
+        "zh": [
+          "播客书签显示 HTTPS 节目封面，缺失或损坏时显示音符。",
+          "播放列表改为侧拉栏，默认聚焦当前集，按当前集到最新集正序展示，标题两行；Back 收起并回焦入口。",
+          "背景听请求应用窗口最低亮度，输入、暂停和进入后台恢复原设置；不修改系统亮度，也不是系统后台音频播放。",
+          "手机/TV 夹具验证列表、图片回退及真实静音 PCM 播放到亮度桥接；真实电视调光、有声输出与完整视觉待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103092118",
+      "downloadId": "1daef8f882fff4d1dab82cbe096cb574ade1975a",
+      "sha256": "3692e44739aefd7937ac80611f50910856f191cd8a1adc5b7f13179ad49beb6b",
+      "publishedAt": "2026-11-03T01:21:42.710Z",
+      "title": {
+        "en": "Local website icons in bookmarks",
+        "zh": "书签保存网站本地图标"
+      },
+      "changes": {
+        "en": [
+          "Bookmarks save a small PNG from the icon already available to WebView; no external icon service is queried by the bookmark list.",
+          "Missing icons use a placeholder; repeated saves keep the previous valid icon if a new one is unavailable.",
+          "Phone API34 and TV36 fixture checks passed. TV36 restart, clear and restore checks passed. Real-site icon delivery and visible layouts still need review."
+        ],
+        "zh": [
+          "收藏时保存 WebView 已提供图标的 PNG 缩略图，书签列表不额外请求外部图标服务。",
+          "缺图显示占位；重复收藏没有新图时保留已有有效图标。",
+          "手机 API34 与 TV36 夹具检查通过，TV36 跨进程保存、清空、恢复通过；真实网站图标交付与屏幕布局仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261103091423",
+      "downloadId": "d5a28bf93b463570bb853a9b2936a9a241196a73",
+      "sha256": "11cd08e7a39c3777d3b157f8e510427c7abfc555e1f3f935186204804596666c",
+      "publishedAt": "2026-11-03T01:15:04.055Z",
+      "title": {
+        "en": "Native dialogs follow your app language",
+        "zh": "原生弹窗跟随应用语言"
+      },
+      "changes": {
+        "en": [
+          "Added seven-language phone pairing, connection, paging, bookmark, feedback, voice and storage messages.",
+          "Localized website control accessibility labels and native confirmation buttons.",
+          "Feedback QR links open the Chinese form for Chinese app UI and the English form for other languages; the form currently supports these two languages."
+        ],
+        "zh": [
+          "手机配对、连接、翻页、收藏、反馈、语音及存储提示补齐七语言。",
+          "网页控制栏无障碍名称与原生确认按钮跟随应用语言。",
+          "反馈二维码按应用语言打开中英表单：中文对应中文，其余语言对应英文，表单目前仅支持这两种语言。"
+        ]
+      }
+    },
+    {
+      "build": "20261103001225",
+      "downloadId": "cdc5062b224604d7548d54b329866b2ab210f066",
+      "sha256": "b1ec109db63fb6460500ad452252ded05f7ea1bc9ab2a8573946712e9e802817",
+      "publishedAt": "2026-11-02T16:25:04.552Z",
+      "title": {
+        "en": "Private session isolation verified on supported TV WebView",
+        "zh": "支持环境的私密隔离验证"
+      },
+      "changes": {
+        "en": [
+          "Added seven-language private-mode activation, unsupported-device and initialization-failure notices, including bookmark retention and delayed cleanup limits.",
+          "On official TV API36 / WebView 143, verified ordinary/private Cookie and localStorage isolation, fresh private sessions, ordinary data retention and private history exclusion.",
+          "A fresh-process audit confirmed removal of two deferred private profile registrations; this is not proof of immediate physical disk erasure.",
+          "TV36 local regression: 14 passed, one unsupported-device case inapplicable. Old phone/TV34 rejection checks passed. Cache, other website storage, background snapshots, real sites and physical devices remain under review."
+        ],
+        "zh": [
+          "私密开启、设备不支持和初始化失败提示补齐七语言，说明书签保留及清理延迟限制。",
+          "官方 TV API36 / WebView143 通过普通/私密 Cookie、localStorage 隔离，新私密会话无残留、普通数据保留及私密历史排除。",
+          "新进程审计确认移除两个延后私密 profile 登记；不证明磁盘物理字节即时擦除。",
+          "TV36 本地回归 14 项通过、1 项不支持分支不适用；旧手机/TV34 拒绝打开检查通过。缓存、其他网站存储、后台快照、真实网站和真机仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261102233504",
+      "downloadId": "554a23aeacee0e4069d208c54afbc15281759eb1",
+      "sha256": "dea6c544bcbf9fa74500964feb4db6ad7eacb2c8edb354a1dc71aaf8ef68e271",
+      "publishedAt": "2026-11-02T15:38:28.611Z",
+      "title": {
+        "en": "Forgotten PIN recovery guidance",
+        "zh": "忘记 PIN 的恢复说明"
+      },
+      "changes": {
+        "en": [
+          "Added Forgot PIN to launch unlock, PIN disabling and change-verification screens, with guidance in all seven app languages.",
+          "Explains that Android Clear storage removes the PIN and every local record; the app only opens its system details and never erases data automatically.",
+          "The default action returns to PIN entry. Back cannot dismiss the launch lock, and recovery help does not reset the wrong-attempt delay.",
+          "Phone and TV emulator regressions each passed 14 checks with one unsupported private-profile check skipped. Real system reset, vendor settings menus and physical devices remain under review."
+        ],
+        "zh": [
+          "启动解锁、关闭 PIN 与修改前校验页新增“忘记 PIN？”，提供七语言说明。",
+          "明确系统清除存储会删除 PIN 和所有本地记录；应用只打开系统详情，不自动清除数据。",
+          "默认返回 PIN 输入；Back 不会跳过启动锁，帮助入口不重置错误等待。",
+          "手机与电视模拟器各 14 项通过、1 项不支持跳过。系统实际重置、厂商设置菜单及真机仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261102230950",
+      "downloadId": "239e33775b6c0a01b28a999cad0f3eba5f6b686c",
+      "sha256": "619b554fda53bb157b2357d5ba39d2dd2935b88b91d503447fdec4d4c20c7089",
+      "publishedAt": "2026-11-02T15:11:49.607Z",
+      "title": {
+        "en": "Web video fullscreen and return",
+        "zh": "网页视频全屏与返回"
+      },
+      "changes": {
+        "en": [
+          "Added system-bar hiding/restoration and focus recovery for native webpage fullscreen.",
+          "Back requests webpage fullscreen exit; closing a webpage removes any remaining video layer before returning home.",
+          "Validated an owned muted H.264 video on phone and TV emulators: playback time, native/DOM fullscreen, Back, repeated entry, close cleanup and system bars.",
+          "Real sites, DRM, audible playback, physical display quality, old Android branches and rapid cancellation during entry remain under review."
+        ],
+        "zh": [
+          "网页原生全屏增加系统栏隐藏/恢复及焦点恢复。",
+          "Back 请求网页退出全屏；关闭网页会先清理残余视频层再返回主页。",
+          "手机/TV 使用自有无声 H.264 视频验证时间推进、原生/DOM 全屏、返回、重复进入、关闭清理及系统栏。",
+          "真实网站、DRM、声音、真机画质、旧 Android 分支和进入过渡时快速取消仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261102225501",
+      "downloadId": "277e78720551c7af46973203fabee0b54de8d3a1",
+      "sha256": "e0306c45105b95e4fa75396264cdce34b8b8f65e3fa5738fc5b527fcb51adfc9",
+      "publishedAt": "2026-11-02T14:57:28.564Z",
+      "title": {
+        "en": "Saved records survive process termination",
+        "zh": "关键记录跨进程保存"
+      },
+      "changes": {
+        "en": [
+          "Fixed losing recent bookmarks, browsing/search history, playback positions and Continue Listening records when the app process is stopped before WebView flushes its storage.",
+          "Added device-local native copies with old-data migration. Cleared records remain cleared even when an older WebView copy is present.",
+          "The final APK passed save → new-process verification → clear → third-process verification on phone and TV emulators; original test state was checked and restored.",
+          "Standard regressions: 12 passed and one unsupported private-profile check skipped per emulator. Playback positions used synthetic state; real audio, large-data performance and physical devices remain under review."
+        ],
+        "zh": [
+          "修复 WebView 尚未落盘即结束进程时，最近书签、浏览/搜索历史、播放位置和继续收听记录丢失。",
+          "增加设备内原生副本与旧数据迁移，清空后旧网页副本不会恢复已清空记录。",
+          "最终 APK 在手机/TV 完成保存→新进程验证→清空→第三进程验证，并核对恢复测试前记录。",
+          "标准回归两端各 12 项通过、1 项不支持跳过。播放位置使用合成状态；真实音频、大数据性能与真机仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261102224226",
+      "downloadId": "d7acf3db16a058ccbe62efa9eeb7fc9cb863fdb9",
+      "sha256": "7f3ef2df54f874d38bf5cc90fcd60410967160c76a11d7c898e0d0dca16e33e9",
+      "publishedAt": "2026-11-02T14:44:49.671Z",
+      "title": {
+        "en": "Language survives a full app restart",
+        "zh": "语言设置跨进程保持"
+      },
+      "changes": {
+        "en": [
+          "Fixed losing a recent language choice after the app process is forcibly stopped.",
+          "Language selections now commit to native preferences; startup restores that value and repairs the WebView copy, while older installations without a native value retain their previous selection.",
+          "Verified the final APK on phone and TV emulators with prepare → force-stop → verification in a distinct process; both shell and native language stayed Chinese, and test state was restored.",
+          "The standard regression suite still passed 11 checks and skipped one unsupported private-profile check per emulator. This restart result covers language only; other saved data and physical devices remain under review."
+        ],
+        "zh": [
+          "修复强制结束应用进程后最近选择的语言可能丢失。",
+          "语言选择同步提交原生设置；启动据此恢复并修复网页副本，旧版尚无原生记录时保留原选择。",
+          "在最终 APK 上分别完成手机/TV 准备→force-stop→不同新进程验证；网页与原生保持中文，测试后恢复原状态。",
+          "标准回归两端各 11 项通过、1 项不支持跳过。本次跨进程结果仅覆盖语言，其他保存数据与真机仍待验收。"
+        ]
+      }
+    },
+    {
+      "build": "20261102223400",
+      "downloadId": "5bb765b7648b8e9145c3c89e68425df7e28f846e",
+      "sha256": "431f6c54ff583dc13b7e5657070ffa4fab704e231560b524ea9bdaf23814dba0",
+      "publishedAt": "2026-11-02T14:36:00.796Z",
+      "title": {
+        "en": "App language reaches native browsing UI",
+        "zh": "应用语言同步到原生网页界面"
+      },
+      "changes": {
+        "en": [
+          "Connected all seven app language choices to native browser controls, load/HTTP errors and certificate details.",
+          "Added 26 native messages per language without changing the device system language.",
+          "Verified the shell-to-native Chinese certificate flow, unknown-language rejection and Android resource selection for every supported language.",
+          "Phone and TV emulator regressions each passed 11 checks with one unsupported private-profile check skipped. Other native prompts, translation quality, restart persistence and full visual/device acceptance remain under review."
+        ],
+        "zh": [
+          "七种应用语言接入原生网页工具栏、加载/HTTP 错误和证书详情。",
+          "每种语言加入 26 条原生文案，不更改设备系统语言。",
+          "验证网页设置到原生中文证书页、未知语言拒绝和全部语言的 Android 资源选择。",
+          "手机与电视模拟器各 11 项通过、1 项不支持跳过。其他原生提示、译文质量、重启保持及完整视觉/真机验收仍待复核。"
+        ]
+      }
+    },
+    {
+      "build": "20261102222650",
+      "downloadId": "760a2588c2fa5efbdb3bbc83c4ea88415457c3fb",
+      "sha256": "a7d124bcd96b0cf9da520583e72e4a3f8e8310577d911187d020e01cb29311eb",
+      "publishedAt": "2026-11-02T14:28:13.441Z",
+      "title": {
+        "en": "About actions in seven languages",
+        "zh": "关于入口七语言"
+      },
+      "changes": {
+        "en": [
+          "The About section now translates System WebView details, legal/privacy, rating and feedback actions in all seven app languages.",
+          "Added an Android WebView check for the Chinese settings actions. The opened content and native dialogs still need their own translation review.",
+          "Verified certificate and HTTP error flows with URL fragments. Same-address recovery now uses the actual WebView reload operation in the regression fixture."
+        ],
+        "zh": [
+          "设置页关于区域的系统 WebView、条款隐私、评价和反馈入口补齐七语言标签。",
+          "增加中文设置页的 Android WebView 回归；打开后的内容页与原生界面仍需单独翻译验收。",
+          "验证带片段网址的证书及 HTTP 错误流程，同址恢复夹具改用真实 WebView 刷新操作。"
+        ]
+      }
+    },
+    {
+      "build": "20261102222037",
+      "downloadId": "7c20541e6f2d915337bcfa1d9938a93589405595",
+      "sha256": "7b93bd6dd897e357f91647704afa2dd43692259f3ba2927c4b5b1c61478ca9f5",
+      "publishedAt": "2026-11-02T14:22:37.050Z",
+      "title": {
+        "en": "Certificate error details",
+        "zh": "证书错误高级说明"
+      },
+      "changes": {
+        "en": [
+          "Added Advanced / Hide advanced to blocked secure connections, with the website host, certificate issues, issuer and UTC validity dates.",
+          "Long certificate details can scroll. URL queries and certificate bytes are not shown.",
+          "Tracked the requested main document so certificate failures can display even before WebView updates its current address.",
+          "Certificate errors remain blocked. The prototype unsafe continuation entry, all languages and complete visual/device acceptance are still unfinished."
+        ],
+        "zh": [
+          "证书错误页新增 Advanced / Hide advanced，显示网站主机、证书问题、签发方与 UTC 有效期。",
+          "较长详情可滚动，不展示网址查询参数和证书原始字节。",
+          "增加主页面导航跟踪，首次证书失败早于当前地址更新时也能显示专用提示。",
+          "证书错误仍阻止访问；原型 unsafe 继续入口、全部语言及完整视觉/真机验收尚未完成。"
+        ]
+      }
+    }
+  ]
+}

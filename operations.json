@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-11-07",
+  "recommendedBuild": "20261107034634",
+  "purpose": "从可用体验版走向Google Play发布和持续运营；不以像素复刻和非核心扩展阻挡交付。",
+  "maintenance": "团队共享只读清单，状态通过GitHub仓库维护后部署同步；未关联Play Console。角色不是已指派个人，未知事项保留待决策/待核验。",
+  "items": [
+    {
+      "id": "OP01",
+      "title": "发布主体与Play账号",
+      "priority": "P0",
+      "status": "待决策",
+      "owner": "产品负责人",
+      "stage": "启动即做",
+      "category": "账号",
+      "action": "确认个人/组织账号、身份认证、公开联系方式与团队权限。",
+      "acceptance": "Play Console账号可用，认证状态与负责人已记录；账号状态尚未查看。"
+    },
+    {
+      "id": "OP02",
+      "title": "首发设备与市场",
+      "priority": "P0",
+      "status": "待决策",
+      "owner": "产品负责人",
+      "stage": "启动即做",
+      "category": "定位",
+      "action": "决定仅TV还是TV+手机首发，选择1—2个重点市场及首发语言。",
+      "acceptance": "范围记录清楚；全球方向不等于首日全市场发布。"
+    },
+    {
+      "id": "OP03",
+      "title": "首发定价与产品承诺",
+      "priority": "P0",
+      "status": "待决策",
+      "owner": "产品/运营",
+      "stage": "启动即做",
+      "category": "定位",
+      "action": "建议首发免费验证留存，确认是否采纳；宣传围绕浏览、播客、局域网遥控。",
+      "acceptance": "定价、核心人群、三项卖点与支持边界一致，不承诺全站视频或DRM支持。"
+    },
+    {
+      "id": "OP04",
+      "title": "正式AAB、签名与密钥管理",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发/账号负责人",
+      "stage": "内测前",
+      "category": "工程",
+      "action": "当前产品代码已准备内部云诊断Play AAB 20261107051740，实际Manifest为target36/min24，上传签名及四架构ELF对齐检查通过，与历史上传证书一致。官网APK继续034634；Play App Signing登记、账号轨道及团队密钥异地保管尚待完成，未上传Play。",
+      "acceptance": "Play内部轨道能安装正式构建；当前公开APK为Android Debug签名，不能充作正式包。"
+    },
+    {
+      "id": "OP05",
+      "title": "体验版到正式版的数据迁移",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发",
+      "stage": "内测前",
+      "category": "工程",
+      "action": "034634已提供JSON与临时LAN迁移。新增API36独立模拟器跨证书合成演练：换签名覆盖被拒绝且旧包/记录保留；不可调试上传签名APK080915完成预览、冲突保留、重复导入及新进程书签显示，两端原记录恢复。尚未执行真实用户同设备卸载迁移，Play最终签名、厂商选择器及真机同网仍待；不要求先卸载清数据。",
+      "acceptance": "测试书签等记录迁移；不要求用户先卸载清空再处理。"
+    },
+    {
+      "id": "OP06",
+      "title": "目标API与平台兼容",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发",
+      "stage": "内测前",
+      "category": "工程",
+      "action": "官网034634使用AGP8.10.1/Gradle8.11.1、compile/target36，最低Android7.0；同包双端各163入口完整覆盖0失败，43/33条件跳过单列。Play渠道专项已有证据，物理设备和实际商店轨道仍待验收。",
+      "acceptance": "按提交时官方规则核验；2026-11-05查得TV最低34，普通手机新应用/更新36。"
+    },
+    {
+      "id": "OP07",
+      "title": "Play版与官网版更新分流",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发",
+      "stage": "内测前",
+      "category": "工程",
+      "action": "Play构建检查更新及downloadUpdate桥调用已在两端验证路由market Intent；官网渠道保留现有更新。尚无真实Play商店条目/升级验收。",
+      "acceptance": "Play版本不会依赖官网下载APK来更新自身；现有downloadUpdate会打开官网下载页。"
+    },
+    {
+      "id": "OP08",
+      "title": "TV商店技术质量",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发/测试",
+      "stage": "送审前",
+      "category": "工程",
+      "action": "核对AAB分发、TV横幅、可达焦点、低内存、32/64位和16KB页大小适用要求。",
+      "acceptance": "按TV官方清单逐项留证；模拟器通过不代表物理设备验收。"
+    },
+    {
+      "id": "OP09",
+      "title": "生产安全与依赖审查",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发",
+      "stage": "送审前",
+      "category": "工程",
+      "action": "已补管理员凭据目的域限制、禁止重定向、反馈按版本条件删除、npm高危及Android OSV门禁；034634主界面外部导航/frame隔离与备份策略原生用例均通过。继续维护证书/LAN/上传/依赖审查，专项不等于独立安全认证。",
+      "acceptance": "维护工具及并发/错误边界已验证，仍需完整安全审查；专项检查不等同独立安全结论。"
+    },
+    {
+      "id": "OP10",
+      "title": "正式隐私政策与数据清单",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "产品/研发/法务",
+      "stage": "封测前",
+      "category": "合规",
+      "action": "反馈在线删除、本地副本清理和加密备份脱敏已实现，在线删除以自有反馈完成20项验证；补运营主体、保留期限、申请核验和外部副本规则。",
+      "acceptance": "政策与实际数据流一致，有稳定公开URL及应用入口；在线删除工具不代表Firebase、离线备份或系统快照均已删除，正式政策仍待确认。"
+    },
+    {
+      "id": "OP11",
+      "title": "Play Data safety与内容声明",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "产品/研发",
+      "stage": "封测前",
+      "category": "合规",
+      "action": "已梳理实际数据流及Crashlytics诊断标识，继续核对正式主体/政策并填写Data safety、广告、应用访问、目标年龄和内容分级。",
+      "acceptance": "表单与应用/第三方行为一致；无账号时不虚构账号删除功能，PIN不宣称完整儿童保护。"
+    },
+    {
+      "id": "OP12",
+      "title": "内容、素材与品牌权利",
+      "priority": "P0",
+      "status": "待核验",
+      "owner": "产品/内容/法务",
+      "stage": "送审前",
+      "category": "合规",
+      "action": "核对目录API使用条件、节目封面、网站标识及商店宣传截图的使用依据。",
+      "acceptance": "来源/许可和归属说明可查，宣传不暗示第三方官方合作或未经授权影视资源。"
+    },
+    {
+      "id": "OP13",
+      "title": "Play封闭测试与生产权限",
+      "priority": "P0",
+      "status": "待核验",
+      "owner": "账号负责人/测试",
+      "stage": "封测阶段",
+      "category": "发布",
+      "action": "检查账号适用条件，建立内部/封闭测试轨道与测试用户组。",
+      "acceptance": "若适用新个人账号规则，至少12人连续参与14天并申请生产权限；APK侧载不能替代。"
+    },
+    {
+      "id": "OP14",
+      "title": "商店素材与审核资料",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "运营/设计/产品",
+      "stage": "送审前",
+      "category": "发布",
+      "action": "已从现有Android矢量品牌源导出512图标、1280×720 TV横幅和1024×500宣传图；已备中英文名称、短描述与长描述草稿，逐字段长度及哈希可复核。最终送审构建截图、素材权利、支持邮箱与正式隐私政策仍待团队确认，未提交Play。",
+      "acceptance": "素材准确对应送审版本，完成平台必需项；视频按需要制作，不把建议素材当通用强制条件。"
+    },
+    {
+      "id": "OP15",
+      "title": "正式发布与回滚流程",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发/发布负责人",
+      "stage": "上线前",
+      "category": "发布",
+      "action": "沿用GitHub/Vercel整批交付，补Play灰度、升级验证、告警与止损/回滚手册。",
+      "acceptance": "明确谁发布、谁观察、何时停止放量；Play应用回退不假设可以降低versionCode。"
+    },
+    {
+      "id": "OP16",
+      "title": "服务监控、成本与备份",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发/运营",
+      "stage": "上线前",
+      "category": "运营",
+      "action": "已有双域名巡检、私有备份/隔离恢复及反馈清理工具；反馈版本冲突、最小删除标记、图片删除和旧提交拒绝已实网验证。继续补告警实际送达、费用上限及异地保管。",
+      "acceptance": "备份/恢复和当前在线反馈删除有可复核证据；保留规则、异地副本与密钥保管、告警送达由团队完成，不能只凭部署判定完成。"
+    },
+    {
+      "id": "OP17",
+      "title": "客服邮箱、FAQ与处理责任",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "运营",
+      "stage": "上线前",
+      "category": "运营",
+      "action": "官网反馈和回执已上线，团队私有删除维护工具已验证；补支持邮箱、FAQ、请求核验、问题分级、响应时限和责任人。",
+      "acceptance": "用户知道如何求助，团队明确删除请求处理流程；活动会话收集不宣传成全天候无人值守自动修复。"
+    },
+    {
+      "id": "OP18",
+      "title": "首批真实用户核心验收",
+      "priority": "P0",
+      "status": "待用户测试",
+      "owner": "测试/种子用户",
+      "stage": "封测阶段",
+      "category": "发布",
+      "action": "统一公开候选20261105152603，验证TV焦点、真实同网扫码/文字、声音及断线恢复。",
+      "acceptance": "记录设备与复现；用户已表示尚未开始；模拟器139项和双设备专项不代替签收。"
+    },
+    {
+      "id": "OP19",
+      "title": "官网体验版基础",
+      "priority": "P0",
+      "status": "已完成",
+      "owner": "研发",
+      "stage": "已交付",
+      "category": "运营",
+      "action": "产品介绍、更新、下载、文字必填/图片可选反馈与Roadmap已上线。",
+      "acceptance": "152603推荐、三文件字节一致和线上源码匹配有发布证据；本项不代表正式法律/客服运营完成。"
+    },
+    {
+      "id": "OP20",
+      "title": "首次使用与激活闭环",
+      "priority": "P1",
+      "status": "部分完成",
+      "owner": "产品/研发",
+      "stage": "小范围发布前",
+      "category": "增长",
+      "action": "让用户快速成功打开网站或完成手机配对，减少输入和解释成本。",
+      "acceptance": "观察新用户独立完成情况，按真实失败点优化，不新增大段引导或非核心功能。"
+    },
+    {
+      "id": "OP21",
+      "title": "必要指标与隐私边界",
+      "priority": "P1",
+      "status": "未开始",
+      "owner": "产品/研发/运营",
+      "stage": "小范围发布前",
+      "category": "增长",
+      "action": "定义首次浏览/配对成功、D1/D7留存、崩溃/ANR；先用Play现成能力评估，再决定最小埋点。",
+      "acceptance": "不记录浏览网址、输入内容或LAN令牌；若接SDK须同步更新披露，不为统计重建整套平台。"
+    },
+    {
+      "id": "OP22",
+      "title": "种子用户招募与反馈节奏",
+      "priority": "P1",
+      "status": "未开始",
+      "owner": "运营",
+      "stage": "封测阶段",
+      "category": "增长",
+      "action": "招募真实TV用户，覆盖设备/遥控器/网络；建立每周归纳与整批修复节奏。",
+      "acceptance": "能解释常用场景、回访/卸载原因和核心成功率；不按假活跃凑测试数据。"
+    },
+    {
+      "id": "OP23",
+      "title": "商店搜索与转化素材",
+      "priority": "P1",
+      "status": "未开始",
+      "owner": "运营/设计",
+      "stage": "小范围发布前",
+      "category": "增长",
+      "action": "围绕TV browser、手机遥控等真实能力准备首发语言关键词、截图和30—60秒视频。",
+      "acceptance": "用户看懂用途，跟踪商店访问到安装；遵守品牌/版权及Google Play素材政策。"
+    },
+    {
+      "id": "OP24",
+      "title": "社区与创作者小规模获客",
+      "priority": "P1",
+      "status": "未开始",
+      "owner": "运营",
+      "stage": "小范围发布后",
+      "category": "增长",
+      "action": "从电视工具社区、测评创作者和现有体验用户起步，按社区规则推广。",
+      "acceptance": "记录渠道、有效安装与留存，确认用户价值后再扩大预算。"
+    },
+    {
+      "id": "OP25",
+      "title": "付费推广与更多市场",
+      "priority": "P2",
+      "status": "后续迭代",
+      "owner": "产品/运营",
+      "stage": "核心指标稳定后",
+      "category": "增长",
+      "action": "依据留存、核心成功率和获客成本决定投放与扩展语言/地区。",
+      "acceptance": "预算、停止条件和素材验证有依据；不先承诺全球覆盖或任意留存目标。"
+    },
+    {
+      "id": "OP26",
+      "title": "订阅/付费权益",
+      "priority": "P2",
+      "status": "后续迭代",
+      "owner": "产品/研发/运营",
+      "stage": "商业模式确认后",
+      "category": "增长",
+      "action": "若决定收费，再补适用的Play Billing、权益校验、恢复购买、退款与支持流程。",
+      "acceptance": "收费策略和支付政策核验后实施；免费首发不为此延期。"
+    },
+    {
+      "id": "OP27",
+      "title": "客户端崩溃与线上异常采集",
+      "priority": "P0",
+      "status": "部分完成",
+      "owner": "研发/运营",
+      "stage": "内测前",
+      "category": "工程",
+      "action": "034634包含默认关闭、独立控制的云端崩溃分享、脱敏与WebView显式恢复；163入口同包回归0失败。手机API34与TV API36模拟器均已验证真实ANR云端收件，以及断网FATAL本机保存、恢复网络后的实际收件；专用测试标记、受控堆栈与合成敏感内容清洗均已核对。",
+      "acceptance": "覆盖指定模拟器与受控网络；TV使用独立网络夹具并实际通过系统HTTPS验证，未强制上传任务。告警实际送达、真机及地区网络可达性仍待验收；受控故障不等于产品缺陷。官网APK和同名验收MD仍为034634，未因补充验证新增体验版本。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "目标API要求",
+      "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=en"
+    },
+    {
+      "title": "TV质量要求",
+      "url": "https://developer.android.com/docs/quality-guidelines/tv-app-quality"
+    },
+    {
+      "title": "个人账号封测条件",
+      "url": "https://support.google.com/googleplay/android-developer/answer/14151465?hl=en"
+    },
+    {
+      "title": "开发者账号资料",
+      "url": "https://support.google.com/googleplay/android-developer/answer/13628312?hl=en"
+    },
+    {
+      "title": "Play App Signing",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9842756?hl=en"
+    },
+    {
+      "title": "数据安全声明",
+      "url": "https://support.google.com/googleplay/android-developer/answer/10787469?hl=en"
+    },
+    {
+      "title": "更新与设备网络政策",
+      "url": "https://support.google.com/googleplay/android-developer/answer/16559646?hl=en"
+    },
+    {
+      "title": "知识产权",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9888072?hl=en"
+    }
+  ]
+}

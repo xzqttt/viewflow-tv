@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
+        "zh": "官网静态页面通过 GitHub Pages 子路径验证",
+        "en": "Verify the static site under a GitHub Pages project path"
+      },
+      "detail": {
+        "zh": "手机和桌面宽度均验证了首屏下载入口、更新日志、版本与功能清单。官网镜像仅包含公开静态页面，反馈与历史下载沿用原服务。极速下载将在火山安装包校验通过后启用。",
+        "en": "Verified the first-screen download entry, update log, releases and feature checklist at phone and desktop widths. The site mirror includes public static files and links to the existing feedback and archive service. The fast download activates after the TOS package passes verification."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "plan",
+      "title": {
+        "zh": "启动电视问题逐项修复与国内分发迁移",
+        "en": "TV issue review and domestic download migration started"
+      },
+      "detail": {
+        "zh": "已读取两份规范/测试文档正文、链接和两张实测截图，拆分15个问题编号。先处理返回退出、焦点、输入提交和误删，再处理媒体与无障碍。GitHub Pages与火山极速下载正在准备；当前体验版仍为20261107034634。",
+        "en": "Read both supplied documents, links and two test screenshots; tracked15 issue IDs. Prioritize Back, focus, submission and deletion safety, followed by media and accessibility. GitHub Pages and TOS delivery are being prepared; recommended preview remains20261107034634."
+      },
+      "releasedApk": false
+    }
+  ]
+}
