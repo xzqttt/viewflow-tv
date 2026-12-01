@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "补齐当前 Play 候选的电视截图",
+        "en": "Capture the current Play candidate on TV"
+      },
+      "detail": {
+        "zh": "用当前 Play 候选在 1080p 电视模拟器实拍隐私设置与遥控焦点，已核对四个分包及截图可见像素。截图待随 Play 测试轨道提交。",
+        "en": "The current Play candidate was captured on a 1080p TV emulator with privacy settings and remote focus visible. Four installed APK splits and the full-frame image pixels were verified. The Play Console upload remains pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测 1 GB 电视浏览与内存回收",
         "en": "Recheck browsing on a 1 GB TV emulator"
       },
