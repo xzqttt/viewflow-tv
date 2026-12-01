@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复验 Play 素材导出和支持信息",
+        "en": "Verify Play artwork export and support details"
+      },
+      "detail": {
+        "zh": "三张商店素材均可从现有品牌资源重新导出，校验值一致。商店草稿已指向 GitHub 官网和现行体验版隐私正文，体验版运营主体和公开支持邮箱已同步。",
+        "en": "All three Play graphics were rebuilt from the current brand resources and matched their existing checksums. The listing draft now points to the GitHub site and preview privacy policy, with the supplied operator and support email."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修正电视启动器横幅的 xhdpi 尺寸",
         "en": "Correct the TV launcher banner at xhdpi"
       },
