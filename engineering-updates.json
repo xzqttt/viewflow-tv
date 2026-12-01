@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "缩小官网首屏电视预览图",
+        "en": "Reduce the homepage TV preview download size"
+      },
+      "detail": {
+        "zh": "支持 WebP 的浏览器下载的首屏预览图从约 613 KiB 降到 211 KiB，画面逐像素一致。继续提供 PNG 适配旧浏览器。",
+        "en": "The homepage preview transfer drops from about 613 KiB to 211 KiB in WebP-capable browsers with identical decoded pixels. Older browsers can use PNG."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复验电视缓存与站点数据清理",
         "en": "Reverify TV cache and site-data clearing"
       },

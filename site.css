@@ -58,6 +58,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .build-meta span + span:not([hidden])::before { content: "·"; margin-right: 8px; }
 .download-status { max-width: 390px; margin-top: 10px; color: var(--muted); font-size: 13px; }
 .hero-visual { min-width: 0; border: 6px solid #172338; border-radius: 15px; background: #172338; box-shadow: 0 19px 42px -24px #1121479c; }
+.hero-visual picture { display: block; }
 .hero-visual img { display: block; width: 100%; height: auto; border-radius: 9px; }
 
 .updates { padding-top: 48px; }

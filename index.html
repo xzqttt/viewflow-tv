@@ -51,9 +51,12 @@
           <p id="release-state" class="download-status" role="status" hidden></p>
         </div>
         <figure class="hero-visual" id="discover">
-          <img src="assets/tv-browser-preview.png" width="1920" height="1080" fetchpriority="high"
-            alt="The ViewFlow Android TV browser with website shortcuts and navigation"
-            data-alt-zh="ViewFlow 电视浏览器界面，显示网站快捷入口与左侧导航">
+          <picture>
+            <source srcset="assets/tv-browser-preview.webp" type="image/webp">
+            <img src="assets/tv-browser-preview.png" width="1920" height="1080" decoding="async"
+              alt="The ViewFlow Android TV browser with website shortcuts and navigation"
+              data-alt-zh="ViewFlow 电视浏览器界面，显示网站快捷入口与左侧导航">
+          </picture>
         </figure>
       </div>
     </section>
@@ -65,13 +68,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-01">2026-12-01</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="复验电视缓存与站点数据清理">Reverify TV cache and site-data clearing</h3>
-          <p id="engineering-latest" data-zh="同一签名候选在 Android TV 模拟器验证了取消、主动清理缓存、保留 Cookie，以及清除六类站点存储。重启后原书签、PIN 和应用设置均保留。">The same signed candidate verified cancellation, explicit cache clearing, cookie preservation and removal of six website storage types. Bookmarks, PIN and app settings survived restart in the Android TV emulator.</p>
+          <h3 id="engineering-latest-title" data-zh="缩小官网首屏电视预览图">Reduce the homepage TV preview download size</h3>
+          <p id="engineering-latest" data-zh="支持 WebP 的浏览器下载的首屏预览图从约 613 KiB 降到 211 KiB，画面逐像素一致。继续提供 PNG 适配旧浏览器。">The homepage preview transfer drops from about 613 KiB to 211 KiB in WebP-capable browsers with identical decoded pixels. Older browsers can use PNG.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="缩小官网首屏电视预览图">Reduce the homepage TV preview download size</h3><p data-zh="支持 WebP 的浏览器下载的首屏预览图从约 613 KiB 降到 211 KiB，画面逐像素一致。继续提供 PNG 适配旧浏览器。">The homepage preview transfer drops from about 613 KiB to 211 KiB in WebP-capable browsers with identical decoded pixels. Older browsers can use PNG.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="复验电视缓存与站点数据清理">Reverify TV cache and site-data clearing</h3><p data-zh="同一签名候选在 Android TV 模拟器验证了取消、主动清理缓存、保留 Cookie，以及清除六类站点存储。重启后原书签、PIN 和应用设置均保留。">The same signed candidate verified cancellation, explicit cache clearing, cookie preservation and removal of six website storage types. Bookmarks, PIN and app settings survived restart in the Android TV emulator.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="把完整更新日志直接写入官网首页">Publish the full update log in the homepage</h3><p data-zh="打开官网即可读取最新一条和全部历史。日志无需单独请求，历史仍可原地展开。极速下载区同时保留公开版本及 APK 大小。">The latest update and complete history are included in the homepage. Readers can expand the history without a separate log request, and the fast download panel still shows the public build and APK size.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-01 · 已验证，尚未发包">2026-12-01 · Verified, APK not yet published</small><h3 data-zh="完成签名轮换候选的双端回归">Complete TV and phone regression for the signing-rotation candidate</h3><p data-zh="同一候选在电视通过 141 项、手机通过 126 项，两端各完整覆盖 182 个入口，零失败。另通过 720p 键盘、16 KiB 运行与应用内官网版本检查。真机验收包已就绪。">The same candidate passed 141 TV and 126 phone tests with zero failures, covering all 182 entries on each device. It also passed 720p keyboard, 16 KiB runtime, and native website update checks. The candidate is ready for physical-device acceptance.</p></article>
