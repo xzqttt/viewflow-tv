@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "复查跨域视频自动播放与亮屏",
+        "en": "Recheck embedded autoplay and the screen hold"
+      },
+      "detail": {
+        "zh": "官网包和媒体键候选各复跑四轮。连续十次自动播放请求的专项均未观察到占用亮屏。保留此前异常记录和新采样。",
+        "en": "The public APK and media button candidate each passed four replays. A fixture requesting autoplay ten times did not hold the display. The original observation and new samples were retained."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "补齐电视网页全屏的独立媒体键",
         "en": "Support dedicated media buttons in TV fullscreen video"
       },
