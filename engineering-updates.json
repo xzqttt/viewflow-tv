@@ -5,6 +5,20 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "网页错误页保留重试和返回焦点",
+        "en": "Keep Retry and Return to home reachable on webpage errors"
+      },
+      "detail": {
+        "zh": "工具栏收起后恢复「重试」焦点，上下键可到「返回首页」，边界方向键保留错误页焦点。受控断连后按遥控器重试，原网址恢复，失败未记入历史；受控 HTTP 503 可用遥控器回首页。候选 20261201161250 的 8 项电视专项通过。",
+        "en": "When browser controls close, Retry regains focus. Up and Down reach both error actions and stay within the error screen. Verified the remote retries the original URL after an owned connection failure and can return home from HTTP 503. Candidate 20261201161250 passed 8 targeted TV cases."
+      },
+      "releasedApk": false,
+      "commit": "d33db46"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "连续返回从网页退回电视首页",
         "en": "Repeated Back leaves webpages and reaches the TV home screen"
       },
@@ -12,7 +26,8 @@
         "zh": "电视上首次 Back 仍打开浏览器工具栏。连续按可回到站内上一页，再回应用首页和系统首页。使用工具栏后 Back 先收起工具栏。候选 20261201160954 的 16 项电视模拟器专项通过。",
         "en": "On TV, the first Back still opens browser controls. Repeated Back moves through webpage history, then the app home and system launcher. After using the controls, Back dismisses them first. Candidate 20261201160954 passed 16 targeted TV emulator cases."
       },
-      "releasedApk": false
+      "releasedApk": false,
+      "commit": "6b88175"
     },
     {
       "date": "2026-12-01",
