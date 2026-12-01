@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "准备 Play 签名候选与电视实截",
+        "en": "Prepare the signed Play candidate and TV screenshot"
+      },
+      "detail": {
+        "zh": "已核对 Play 候选 AAB 的上传签名、四架构及 16 KiB 对齐。相同构建通过电视系统返回和商店更新专项，并留存真实首页截图。",
+        "en": "The Play candidate bundle passed upload signature, four-ABI and 16 KiB alignment checks. The matching TV build passed Back and Play update routing checks and supplied a real Home screenshot."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测签名候选的 16 KiB 运行兼容性",
         "en": "Recheck the signed candidate on 16 KiB Android"
       },
