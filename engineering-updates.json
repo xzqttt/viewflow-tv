@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "验证旧公开版到新签名包的记录迁移",
+        "en": "Verify data migration from the public preview to the new signed APK"
+      },
+      "detail": {
+        "zh": "旧公开版与新签名包在独立电视模拟器通过五类合成记录的迁移验证。覆盖安装被系统拒绝时旧记录保留，导入后重启仍可读取。实体电视迁移待验。",
+        "en": "Separate TV emulators verified migration of five synthetic record types between the public preview and the new signed APK. Android rejected the in-place install without changing the old records. Imported records remained readable after restart. A physical TV check is pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "新签名包完成电视与手机核心回归",
         "en": "Complete TV and phone regression on the new signed APK"
       },
