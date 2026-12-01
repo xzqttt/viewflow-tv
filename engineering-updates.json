@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "为电视网页工具栏预留屏幕安全区",
+        "en": "Keep TV browser controls inside the screen safe area"
+      },
+      "detail": {
+        "zh": "工具栏两侧和底部按电视窗口留出 5% 安全区。1080p 与 720p 模拟器验证了方向键、窄屏横向滚动、返回和推荐卡片。",
+        "en": "The browser controls reserve a 5% inset at the sides and bottom of the TV window. Direction keys, narrow-row scrolling, Back and recommendation cards passed on 1080p and 720p emulators."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "补齐当前 Play 候选的电视截图",
         "en": "Capture a TV screenshot from the current Play candidate"
       },
