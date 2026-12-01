@@ -14,16 +14,19 @@
   for (const label of accessibleLabels) label.english = label.element.getAttribute(label.attribute);
   const titles = {en: document.title, zh: document.documentElement.dataset.titleZh};
   const serviceOrigin = document.documentElement.dataset.serviceOrigin || '';
+  const downloadTimeoutMs = 60_000;
   const words = {
     en: {
       fast: 'Fast APK download', empty: 'Release history is currently unavailable.', current: 'Current public preview',
       download: 'Download this build', fallback: 'The release list could not be refreshed. The last known download is available.',
-      checking: 'Downloading and checking the APK…', failed: 'APK download failed. The ZIP is also available.'
+      checking: 'Downloading and checking the APK…', failed: 'APK download failed. Retry or download the ZIP.',
+      timedOut: 'The APK download timed out. Retry or download the ZIP.'
     },
     zh: {
       fast: '极速下载 APK', empty: '暂时无法查看版本记录。', current: '当前公开体验版',
       download: '下载此版本', fallback: '暂时无法刷新版本，仍可下载最近已知版本。',
-      checking: '正在下载并校验 APK…', failed: 'APK 下载失败，可改用 ZIP 下载。'
+      checking: '正在下载并校验 APK…', failed: 'APK 下载失败，可重试或改用 ZIP。',
+      timedOut: 'APK 下载超时，可重试或改用 ZIP。'
     }
   };
   let stored;
@@ -153,9 +156,15 @@
     downloadStatus = 'checking';
     renderReleaseStatus();
     download.setAttribute('aria-busy', 'true');
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), downloadTimeoutMs);
     try {
       const checksum = btoa(String.fromCharCode(...latest.sha256.match(/../g).map(byte => parseInt(byte, 16))));
-      const response = await fetch(url, {credentials: 'omit', integrity: 'sha256-' + checksum});
+      const response = await fetch(url, {
+        credentials: 'omit',
+        integrity: 'sha256-' + checksum,
+        signal: controller.signal
+      });
       if (!response.ok) throw Error('Download failed');
       const apk = await response.blob();
       if (apk.size !== latest.fastDownload.bytes) throw Error('Incomplete APK');
@@ -169,8 +178,9 @@
       setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
       downloadStatus = '';
     } catch (_) {
-      downloadStatus = 'failed';
+      downloadStatus = controller.signal.aborted ? 'timedOut' : 'failed';
     } finally {
+      clearTimeout(timeout);
       download.removeAttribute('aria-busy');
       renderReleaseStatus();
     }

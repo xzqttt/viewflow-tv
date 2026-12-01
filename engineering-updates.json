@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "极速下载超时后可以重试",
+        "en": "Fast APK downloads can be retried after a timeout"
+      },
+      "detail": {
+        "zh": "极速下载请求超时后会恢复按钮并提示重试，ZIP 入口仍可使用。已用浏览器复现断流，实测重试，并核对火山 APK 与 ZIP 内安装包的校验值一致。",
+        "en": "If a fast APK download times out, the button becomes available again and the ZIP remains accessible. Browser tests reproduced a stalled request and retried it. The APK inside the ZIP matches the signed APK served by Volcengine."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "复测播客按键与实际音频输出",
         "en": "Recheck podcast controls and audio output"
       },
