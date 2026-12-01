@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "简化官网的测试进展说明",
+        "en": "Make website test progress easier to read"
+      },
+      "detail": {
+        "zh": "产品进展卡改为显示通过、条件跳过和失败数量，完整用例保留在验收记录。",
+        "en": "The project progress card shows pass, conditional skip, and failure totals. The acceptance record keeps the full case list."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复电视遥控器的网页全屏视频控制",
         "en": "Fix remote controls for TV fullscreen web video"
       },
