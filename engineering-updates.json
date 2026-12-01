@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "官网支持只用火山发布新版",
+        "en": "Allow TOS-only versions on the website"
+      },
+      "detail": {
+        "zh": "新版有火山下载信息即可进入首屏，无需再取得 Vercel 下载编号。经 Chrome 验证，已清理安装包的历史说明仍展示，可用的旧下载继续可访问。",
+        "en": "A new release can appear on the first screen with TOS download information and without a Vercel download ID. Chrome verified that archive notes remain visible after package cleanup and that existing legacy downloads stay accessible."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复核 Android 上的公开安装文件",
         "en": "Verify public installation artifacts from Android"
       },

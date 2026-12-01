@@ -5,7 +5,58 @@
  const serviceOrigin=document.documentElement.dataset.serviceOrigin||'';
  function route(id,kind){return serviceOrigin+'/api/download?build='+encodeURIComponent(id)+'&kind='+kind}
  function renderSteps(){const list=$('install-steps');list.replaceChildren();words[language][device].forEach(text=>{const item=document.createElement('li');item.textContent=text;list.appendChild(item)});for(const value of ['tv','phone']){const tab=$('tab-'+value);tab.setAttribute('aria-selected',String(value===device));tab.tabIndex=value===device?0:-1}list.setAttribute('aria-labelledby','tab-'+device)}
- function renderReleases(){const list=$('release-list');list.replaceChildren();if(!releases.length){const p=document.createElement('p');p.className='releases-error';p.textContent=words[language].empty;list.appendChild(p);return}releases.forEach((release,index)=>{const article=document.createElement('article');article.className='release';const meta=document.createElement('div');meta.className='release-meta';const date=document.createElement('time');date.dateTime=release.publishedAt;date.textContent=new Intl.DateTimeFormat(language==='zh'?'zh-CN':'en',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(release.publishedAt));meta.appendChild(date);const build=document.createElement('code');build.textContent=release.build;meta.appendChild(build);if(index===0){const badge=document.createElement('span');badge.className='release-badge';badge.textContent=words[language].latest;meta.appendChild(badge)}const content=document.createElement('div');content.className='release-content';const heading=document.createElement('h3');heading.textContent=release.title[language]||release.title.en;content.appendChild(heading);const changes=document.createElement('ul');(release.changes[language]||release.changes.en).forEach(text=>{const item=document.createElement('li');item.textContent=text;changes.appendChild(item)});content.appendChild(changes);const link=document.createElement('a');link.href=index===0&&fastDownloadUrl(release)?'#download':serviceOrigin+'/download.html?build='+release.downloadId+'&lang='+language;link.textContent=words[language][index===0?'get':'archive'];article.append(meta,content,link);list.appendChild(article)})}
+ function legacyDownloadId(release){
+  return typeof release.downloadId==='string'&&/^[a-f0-9]{40}$/.test(release.downloadId)?release.downloadId:null;
+ }
+ function currentRelease(){
+  return releases.find(release=>fastDownloadUrl(release)||legacyDownloadId(release));
+ }
+ function renderReleases(){
+  const list=$('release-list'),current=currentRelease();
+  list.replaceChildren();
+  if(!releases.length){
+   const message=document.createElement('p');
+   message.className='releases-error';
+   message.textContent=words[language].empty;
+   list.appendChild(message);
+   return;
+  }
+  for(const release of releases){
+   const article=document.createElement('article'),meta=document.createElement('div');
+   article.className='release';
+   meta.className='release-meta';
+   const date=document.createElement('time');
+   date.dateTime=release.publishedAt;
+   date.textContent=new Intl.DateTimeFormat(language==='zh'?'zh-CN':'en',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}).format(new Date(release.publishedAt));
+   const build=document.createElement('code');
+   build.textContent=release.build;
+   meta.append(date,build);
+   if(release===current){
+    const badge=document.createElement('span');
+    badge.className='release-badge';
+    badge.textContent=words[language].latest;
+    meta.appendChild(badge);
+   }
+   const content=document.createElement('div'),heading=document.createElement('h3'),changes=document.createElement('ul');
+   content.className='release-content';
+   heading.textContent=release.title[language]||release.title.en;
+   for(const change of release.changes[language]||release.changes.en){
+    const item=document.createElement('li');
+    item.textContent=change;
+    changes.appendChild(item);
+   }
+   content.append(heading,changes);
+   article.append(meta,content);
+   const id=legacyDownloadId(release);
+   if(release===current||id){
+    const link=document.createElement('a');
+    link.href=release===current&&fastDownloadUrl(release)?'#download':serviceOrigin+'/download.html?build='+id+'&lang='+language;
+    link.textContent=words[language][release===current?'get':'archive'];
+    article.appendChild(link);
+   }
+   list.appendChild(article);
+  }
+ }
  function fastDownloadUrl(latest){
   const fast=latest.fastDownload;
   if(!fast||!Number.isSafeInteger(fast.bytes)||fast.bytes<=0)return null;
@@ -29,7 +80,7 @@
  }
  let downloading=false;
  async function downloadBinary(event){
-  const latest=releases[0],url=latest&&fastDownloadUrl(latest);
+  const latest=currentRelease(),url=latest&&fastDownloadUrl(latest);
   if(!url||latest.fastDownload.transport!=='binary'||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
   event.preventDefault();
   if(downloading)return;
@@ -58,7 +109,7 @@
   }
  }
  for(const id of ['fast-download','apk-download'])$(id).addEventListener('click',downloadBinary);
- function render(){document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.classList.toggle('zh',language==='zh');document.title=language==='zh'?'ViewFlow TV Browser｜让网络世界在大屏展开':'ViewFlow TV Browser — Your web, on the big screen.';document.querySelectorAll('[data-zh]').forEach(el=>{if(language==='zh')el.textContent=el.dataset.zh;else el.innerHTML=original.get(el)});document.querySelectorAll('[data-alt-zh]').forEach(el=>{if(!el.dataset.altEn)el.dataset.altEn=el.alt;el.alt=language==='zh'?el.dataset.altZh:el.dataset.altEn});$('locale').textContent=language==='zh'?'EN':'中文';$('locale').setAttribute('aria-label',language==='zh'?'Switch website to English':'切换网站为中文');$('release-state').textContent=words[language][loadFailed?'failed':'current'];document.querySelector('.build-label>span').textContent=words[language][loadFailed?'archiveLabel':'buildLabel'];if(releases.length){const latest=releases[0],fast=fastDownloadUrl(latest);renderFastDownload(latest,fast);$('latest-build').textContent=latest.build;$('latest-sha').textContent=latest.sha256;for(const [name,kind] of [['apk','apk'],['zip','zip'],['guide','notes']])$(name+'-download').href=fast?(kind==='apk'?$('fast-download').href:artifactUrl(fast,kind==='notes'?'md':kind)):route(latest.downloadId,kind)}renderSteps();renderReleases()}
- function validRelease(r){return r&&/^\d{14}$/.test(r.build)&&/^[a-f0-9]{40}$/.test(r.downloadId)&&/^[a-f0-9]{64}$/.test(r.sha256)&&Number.isFinite(Date.parse(r.publishedAt))&&r.title&&typeof r.title.en==='string'&&r.changes&&Array.isArray(r.changes.en)&&r.changes.en.every(x=>typeof x==='string')&&(!r.changes.zh||Array.isArray(r.changes.zh)&&r.changes.zh.every(x=>typeof x==='string'))}
- $('locale').addEventListener('click',()=>{language=language==='zh'?'en':'zh';try{localStorage.setItem('viewflow-site-language',language)}catch(_){}render()});for(const value of ['tv','phone']){const tab=$('tab-'+value);tab.addEventListener('click',()=>{device=value;renderSteps()});tab.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();device=event.key==='Home'?'tv':event.key==='End'?'phone':device==='tv'?'phone':'tv';renderSteps();$('tab-'+device).focus()})}render();fetch('releases.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Release list unavailable');return r.json()}).then(data=>{if(data.schemaVersion!==1||!Array.isArray(data.releases))throw Error('Invalid release list');releases=data.releases.filter(validRelease).sort((a,b)=>b.build.localeCompare(a.build)).slice(0,12);if(!releases.length)throw Error('Empty release list');render()}).catch(()=>{loadFailed=true;render()});
+ function render(){document.documentElement.lang=language==='zh'?'zh-CN':'en';document.documentElement.classList.toggle('zh',language==='zh');document.title=language==='zh'?'ViewFlow TV Browser｜让网络世界在大屏展开':'ViewFlow TV Browser — Your web, on the big screen.';document.querySelectorAll('[data-zh]').forEach(el=>{if(language==='zh')el.textContent=el.dataset.zh;else el.innerHTML=original.get(el)});document.querySelectorAll('[data-alt-zh]').forEach(el=>{if(!el.dataset.altEn)el.dataset.altEn=el.alt;el.alt=language==='zh'?el.dataset.altZh:el.dataset.altEn});$('locale').textContent=language==='zh'?'EN':'中文';$('locale').setAttribute('aria-label',language==='zh'?'Switch website to English':'切换网站为中文');$('release-state').textContent=words[language][loadFailed?'failed':'current'];document.querySelector('.build-label>span').textContent=words[language][loadFailed?'archiveLabel':'buildLabel'];const latest=currentRelease();if(latest){const fast=fastDownloadUrl(latest);renderFastDownload(latest,fast);$('latest-build').textContent=latest.build;$('latest-sha').textContent=latest.sha256;for(const [name,kind] of [['apk','apk'],['zip','zip'],['guide','notes']])$(name+'-download').href=fast?(kind==='apk'?$('fast-download').href:artifactUrl(fast,kind==='notes'?'md':kind)):route(latest.downloadId,kind)}renderSteps();renderReleases()}
+ function validRelease(r){return r&&/^\d{14}$/.test(r.build)&&/^[a-f0-9]{64}$/.test(r.sha256)&&Number.isFinite(Date.parse(r.publishedAt))&&r.title&&typeof r.title.en==='string'&&r.changes&&Array.isArray(r.changes.en)&&r.changes.en.every(x=>typeof x==='string')&&(!r.changes.zh||Array.isArray(r.changes.zh)&&r.changes.zh.every(x=>typeof x==='string'))}
+ $('locale').addEventListener('click',()=>{language=language==='zh'?'en':'zh';try{localStorage.setItem('viewflow-site-language',language)}catch(_){}render()});for(const value of ['tv','phone']){const tab=$('tab-'+value);tab.addEventListener('click',()=>{device=value;renderSteps()});tab.addEventListener('keydown',event=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(event.key))return;event.preventDefault();device=event.key==='Home'?'tv':event.key==='End'?'phone':device==='tv'?'phone':'tv';renderSteps();$('tab-'+device).focus()})}render();fetch('releases.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('Release list unavailable');return r.json()}).then(data=>{if(data.schemaVersion!==1||!Array.isArray(data.releases))throw Error('Invalid release list');releases=data.releases.filter(validRelease).sort((a,b)=>b.build.localeCompare(a.build)).slice(0,12);if(!currentRelease())throw Error('No downloadable release');render()}).catch(()=>{loadFailed=true;render()});
 })();
