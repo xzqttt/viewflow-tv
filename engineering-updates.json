@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "完成独立媒体键候选的双端回归",
+        "en": "Complete two-device regression for the dedicated media button candidate"
+      },
+      "detail": {
+        "zh": "同一候选在电视和手机各覆盖 190 项，电视 149、手机 126 通过，双端零失败。每组均核对原记录恢复。",
+        "en": "The same candidate covered 190 entries on TV and phone. TV passed 149 and phone passed 126, with zero failures. Original records were verified after each group."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "修正网页错误页测试的启动夹具",
         "en": "Correct startup for the browser error-page test fixture"
       },
