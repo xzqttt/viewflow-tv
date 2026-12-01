@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复电视遥控点击输入框时误触旁边链接",
+        "en": "Keep TV remote clicks on the selected webpage control"
+      },
+      "detail": {
+        "zh": "旧 WebView 的相邻链接误触已复现并修复。Android 12 电视模拟器上，点击输入框边缘可保持命中同一控件并打开系统键盘，视频退出和浏览专项通过。",
+        "en": "The adjacent-link misclick was reproduced and fixed. On Android 12 TV, clicking the input edge now activates that field and opens the keyboard. Video exit and browsing checks passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复验 1 GB 环境下的同包视频与输入",
         "en": "Recheck signed video and keyboard behavior on a 1 GB emulator"
       },
