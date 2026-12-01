@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成电视焦点修复的同包回归",
+        "en": "Complete signed regression for the TV focus fix"
+      },
+      "detail": {
+        "zh": "同一签名包在电视通过 141 项，手机在原分片复验后通过 126 项。720p 键盘专项和 16 KiB 启动通过，另保存了 TalkBack 与 PIN 删除的独立录音。",
+        "en": "The same signed binary passed 141 TV tests and 126 phone tests after rechecking one phone shard. It also passed the 720p keyboard tests and 16 KiB startup. Independent TalkBack audio documents the PIN backspace flow."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复电视收起软键盘后地址栏卡住焦点",
         "en": "Restore TV address-bar navigation after the on-screen keyboard closes"
       },
