@@ -68,13 +68,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-02">2026-12-02</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="核验新版下载、应用更新与火山保留">Verify live download, in-app update, and TOS retention</h3>
-          <p id="engineering-latest" data-zh="官网手机端实点下载与电视应用更新均核对到最新版。火山下载目录仅保留新 APK、说明和 ZIP，前一版仍可从兼容归档访问。">The mobile homepage download and the TV update check verified the new build. TOS retains the current APK, guide, and ZIP. The previous build remains available in the compatibility archive.</p>
+          <h3 id="engineering-latest-title" data-zh="核对 Android 12 全屏遥控的 WebView 更新路径">Verify the WebView update path for fullscreen remotes on Android 12</h3>
+          <p id="engineering-latest" data-zh="同一公开 APK 在 Android 12 上实测，WebView 91 的六个按键未生效，更新到 WebView 143 后六个均生效。官网安装帮助已补更新路径。">On Android 12, the same public APK received all six expected fullscreen key actions after updating WebView from 91 to 143. The installation help now explains how to update WebView.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="核对 Android 12 全屏遥控的 WebView 更新路径">Verify the WebView update path for fullscreen remotes on Android 12</h3><p data-zh="同一公开 APK 在 Android 12 上实测，WebView 91 的六个按键未生效，更新到 WebView 143 后六个均生效。官网安装帮助已补更新路径。">On Android 12, the same public APK received all six expected fullscreen key actions after updating WebView from 91 to 143. The installation help now explains how to update WebView.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="核验新版下载、应用更新与火山保留">Verify live download, in-app update, and TOS retention</h3><p data-zh="官网手机端实点下载与电视应用更新均核对到最新版。火山下载目录仅保留新 APK、说明和 ZIP，前一版仍可从兼容归档访问。">The mobile homepage download and the TV update check verified the new build. TOS retains the current APK, guide, and ZIP. The previous build remains available in the compatibility archive.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="发布电视浏览安全区与全屏媒体键">Release TV browser safe areas and fullscreen media buttons</h3><p data-zh="新签名包合并电视首页、设置、网页工具栏安全区和全屏媒体键。双端各 192 项入口回归，零失败。">The signed release includes TV Home, Settings and browser safe areas plus fullscreen media buttons. TV and phone each covered 192 tests with zero failures.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已验证，尚未发包">2026-12-02 · Verified, APK not yet published</small><h3 data-zh="为电视首页与设置控件留出安全区">Keep TV Home and Settings controls inside the screen safe area</h3><p data-zh="首页导航和设置控件预留 5% 安全区。1080p、720p 签名包专项各通过 9 项，包括短视口方向键和设置返回。">Home navigation and Settings controls reserve a 5% safe area. The signed build passed nine checks each at 1080p and 720p, including short-viewport navigation and Settings Back.</p></article>
@@ -190,6 +191,7 @@
           <div>
             <h3>Android TV</h3>
             <p data-zh="下载 APK，通过电视的文件管理器或可信安装工具传入电视，再按系统提示安装。">Transfer the APK to your TV through its file manager or a trusted installer. Follow Android’s installation prompts.</p>
+            <p id="tv-webview-help" data-zh="内嵌网页视频全屏时，如果遥控键无响应，可在 ViewFlow 的「设置 → 关于」查看 WebView 版本。通过电视系统更新或 Google Play（如设备支持）更新 Android System WebView，再重新打开 ViewFlow。">If the remote buttons do not respond on a fullscreen embedded video, check the WebView version in ViewFlow’s Settings → About. Update Android System WebView through your TV’s system update or Google Play, if available, then reopen ViewFlow.</p>
           </div>
           <div>
             <h3 data-zh="Android 手机">Android phone</h3>

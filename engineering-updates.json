@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "核对 Android 12 全屏遥控的 WebView 更新路径",
+        "en": "Verify the WebView update path for fullscreen remotes on Android 12"
+      },
+      "detail": {
+        "zh": "同一公开 APK 在 Android 12 上实测，WebView 91 的六个按键未生效，更新到 WebView 143 后六个均生效。官网安装帮助已补更新路径。",
+        "en": "On Android 12, the same public APK received all six expected fullscreen key actions after updating WebView from 91 to 143. The installation help now explains how to update WebView."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "核验新版下载、应用更新与火山保留",
         "en": "Verify live download, in-app update, and TOS retention"
       },
