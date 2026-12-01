@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复测签名包的手机遥控与电视返回",
+        "en": "Verify phone remote controls and TV Back on the signed APK"
+      },
+      "detail": {
+        "zh": "电视与手机独立模拟器两轮通过文字输入、方向、确认、返回上一页和 Home。双端会话专项确认离开后旧配对失效。实体设备扫码与同网待验。",
+        "en": "Two independent emulator runs verified text, directional controls, OK, previous-page Back and Home. Session checks confirmed pairing expires when leaving. Physical TV, camera scanning and Wi-Fi testing remain pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "复测报告指定的播客播放与续播",
         "en": "Verify playback and resume for the reported podcast episode"
       },
