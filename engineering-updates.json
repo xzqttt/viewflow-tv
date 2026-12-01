@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "发布电视浏览与输入体验版",
+        "en": "Publish the TV browsing and input preview"
+      },
+      "detail": {
+        "zh": "体验版 20261201221401 已开放极速下载，包含电视遥控导航、视频退出输入与网站记录清理改进。升级前可在设置备份记录，详细步骤见同名验收说明。",
+        "en": "Preview 20261201221401 is available via fast download, with improvements to TV navigation, keyboard input after fullscreen, and website data clearing. Back up records in Settings before updating and see the matching guide."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "完成遥控精确点击签名包回归",

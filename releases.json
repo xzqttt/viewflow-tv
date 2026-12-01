@@ -2,6 +2,38 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "build": "20261201221401",
+      "downloadId": "c497644589d66eb4ea287878d850fe2def956980",
+      "sha256": "9e8fb16f13eeb3c0bd19363ac9ea00da5db64f2851faba609b08b58ab79cbedd",
+      "publishedAt": "2026-12-01T14:21:37.488Z",
+      "title": {
+        "zh": "电视导航、视频输入与记录保护",
+        "en": "TV navigation, video input and record protection"
+      },
+      "changes": {
+        "zh": [
+          "改进电视方向键与返回焦点、窄屏工具栏、搜索与最近访问导航。Android 12 退出网页视频全屏后恢复键盘，遥控光标点在输入框边缘时能命中正确控件。",
+          "改进网站记录清理和取消反馈，按入口说明清理网站数据并保留书签。继续支持本机记录备份、导入和局域网手机遥控。",
+          "设置与官网提供开发体验版用户协议和隐私政策，列明运营主体一七闪耀科技创新（北京）有限公司和公开邮箱 xzqttt@gmail.com。",
+          "同一 APK 完成电视和手机各 183 个入口的自动回归。Android 12 的 1 GB 与 2 GB 电视模拟器专项、Android 16 的 16 KiB 专项均通过。",
+          "从 20261107034634 在 Android TV API 36 覆盖安装，保留五类测试记录。建议升级前通过设置备份记录。实体电视遥控、音频、同网扫码、TalkBack 和 Google Play 验收仍待完成。"
+        ],
+        "en": [
+          "Improves TV D-pad and Back focus, the toolbar at smaller resolutions, and search and recent-site navigation. Android 12 restores keyboard input after exiting fullscreen video and keeps remote cursor clicks on the control under the pointer.",
+          "Improves website data clearing and cancel feedback while preserving bookmarks. Local backup, import, and phone control over the same network remain available.",
+          "The app and official site include preview terms and privacy notices with the operator and public contact address xzqttt@gmail.com.",
+          "The exact APK completed 183 regression entries each on TV and phone. Targeted Android 12 checks passed on 1 GB and 2 GB TV emulators, along with Android 16 runtime at 16 KiB.",
+          "An in-place upgrade from 20261107034634 on Android TV API 36 preserved five test record categories. Back up your records in Settings before upgrading. Physical TV remote, audio, LAN pairing, TalkBack, and Google Play acceptance are pending."
+        ]
+      },
+      "signingChanged": true,
+      "fastDownload": {
+        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261201221401/ViewFlow-TV-20261201221401.bin",
+        "bytes": 3481407,
+        "transport": "binary"
+      }
+    },
+    {
       "build": "20261107034634",
       "downloadId": "8191e533c3323b54f7ce669fc41f82d6d19b9b89",
       "sha256": "5990ee4b9e30fd337ecadaa688585b47a9e89a3f0405a06021f8b83acb71e129",
@@ -29,11 +61,6 @@
           "Complete 163-entry runs of this exact APK: phone 120 passed/43 conditional skips, TV 130 passed/33 skips, zero failures. No missing or duplicate cases; all eight shards verified record recovery. Historical failures remain documented. Emulator results do not replace physical acceptance.",
           "Development preview for Android 7.0 or later, with matching acceptance notes and ZIP. Subsequent phone and TV emulator checks verified offline FATAL persistence, receipt after reconnection, and system ANR receipt under controlled networking. Physical remote/LAN/sound, cross-signing migration, alert delivery and Google Play remain pending."
         ]
-      },
-      "fastDownload": {
-        "apk": "https://ark-auto-2102112654-cn-beijing-default.tos-cn-beijing.volces.com/viewflow/releases/20261107034634/ViewFlow-TV-20261107034634.bin",
-        "bytes": 4429366,
-        "transport": "binary"
       }
     },
     {
