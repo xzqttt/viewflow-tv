@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修正旧 WebView 跨域视频的亮屏行为",
+        "en": "Fix legacy WebView display behavior for embedded video"
+      },
+      "detail": {
+        "zh": "Android 12 和 16 电视模拟器复验了跨域视频自动播放、重载、遥控主动播放、暂停及关闭。旧引擎按最近的遥控操作判断亮屏请求，实体电视仍待验收。",
+        "en": "Android 12 and 16 TV emulators covered embedded autoplay, reload, remote play, pause and close. The legacy provider uses recent remote activation to decide whether to hold the display. Physical verification remains open."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "完成电视环境模式候选的双端回归",
         "en": "Complete TV Ambient Mode candidate regression"
       },
