@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "签名候选通过低内存视频与 16 KiB 运行复测",
+        "en": "Signed candidate passes low-memory video and 16 KiB runtime checks"
+      },
+      "detail": {
+        "zh": "约 1 GB 环境通过浏览收藏、静音全屏、顶层视频 Home 与窄屏工具栏。局域网用例因模拟器缺少局域网地址未通过，已在常规电视和手机通过。16 KiB 环境启动和原生库加载通过。",
+        "en": "The roughly 1 GB emulator passed browse and bookmark, muted fullscreen, top-level video Home and narrow toolbar checks. Its LAN fixture lacked a LAN address. The same LAN case passed on the regular TV and phone, and the 16 KiB native runtime check passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "收起网页工具栏时释放推荐卡片与封面",
         "en": "Release recommendation cards and artwork when browser controls close"
       },
