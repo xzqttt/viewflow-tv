@@ -16,6 +16,19 @@
     },
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "核验新版极速下载和火山保留策略",
+        "en": "Verify the current fast download and latest-only Volcengine storage"
+      },
+      "detail": {
+        "zh": "实点下载确认 20261201225404 的 APK 校验值。电视应用读取到最新在线版本。火山存储只保留本版的 APK、说明及 ZIP，旧版可通过历史入口下载。",
+        "en": "A real homepage download matched the APK for 20261201225404. The TV app read the latest live build. Volcengine holds the current APK, guide, and ZIP. Historical downloads remain in the archive."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "完成跨域视频候选的双端验收回归",
