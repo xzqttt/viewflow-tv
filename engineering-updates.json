@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "播客详情在高清图失败时恢复原封面",
+        "en": "Restore original podcast covers when HD artwork fails"
+      },
+      "detail": {
+        "zh": "候选代码在高清图加载失败时尝试原封面，单集资料缺失时保留已有高清图。6 个浏览器场景已通过，等待 Android 同包验收。",
+        "en": "The candidate falls back to the original cover when HD artwork fails and keeps available HD artwork when episode metadata is incomplete. Six browser scenarios passed, with Android package validation pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "title": {
         "zh": "播客节目高清封面已上线",
