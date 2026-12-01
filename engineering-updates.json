@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "在关闭调试的签名包上运行验收",
+        "en": "Run verification on the signed APK with debugging disabled"
+      },
+      "detail": {
+        "zh": "验收工具通过已签名的测试进程核对隔离快照，不需要开启应用调试。候选 20261201163252 已确认原生更新返回当前公开版、真实剧集目录可读，签名包核心回归继续。",
+        "en": "The matching test process checks the scope snapshot without enabling application debugging. Candidate 20261201163252 returned the current public version and the live episode list through native requests. The signed APK core suite is running."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "电视和手机完成核心回归",
         "en": "Complete the TV and phone core regression"
       },
