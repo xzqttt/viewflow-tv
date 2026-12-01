@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "更新运营主体与送审清单",
+        "en": "Update operator and store review checklist"
+      },
+      "detail": {
+        "zh": "发布清单已反映现用体验版政策、公开联系方式和新旧版覆盖安装进度，并标出了 Play 组织账号、正式隐私资料和真机验收的待办。",
+        "en": "The release checklist now reflects the current preview policies, public contact details, and upgrade verification, and lists remaining Play account, privacy, and physical-device acceptance tasks."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "验证从旧版覆盖安装并保留记录",
         "en": "Verify in-place upgrades preserve existing records"
       },
