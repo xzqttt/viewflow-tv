@@ -22,8 +22,8 @@
         "en": "Add native Android TV 4K regression tests"
       },
       "detail": {
-        "zh": "Android 16 电视模拟器在 3840×2160 下通过 4 项原生测试，覆盖启动器图标和横幅以及三种播客封面场景。测试使用调试包。",
-        "en": "Four native tests passed on an Android 16 TV emulator at 3840×2160. They covered launcher icons and banners and three podcast artwork scenarios, using the debug build."
+        "zh": "本机与 GitHub 的 Android 16 电视模拟器均在 3840×2160 下通过 4 项原生测试，覆盖启动器图标和横幅以及三种播客封面场景。测试使用调试包。",
+        "en": "Four native tests passed at 3840×2160 on both local and GitHub Android 16 TV emulators. The debug build covered launcher icons and banners and three podcast artwork scenarios."
       },
       "releasedApk": false
     },
