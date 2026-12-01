@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "复验 1 GB 环境下的同包视频与输入",
+        "en": "Recheck signed video and keyboard behavior on a 1 GB emulator"
+      },
+      "detail": {
+        "zh": "当前签名候选四次通过视频与键盘专项，连续浏览、全屏和 Activity 切换组合也通过。此前低内存退出保留记录，实体低内存设备仍待核验。",
+        "en": "The signed candidate passed four video and keyboard checks and the combined browsing, fullscreen and activity lifecycle run. Earlier low-memory exits remain documented, and physical low-memory verification is still open."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "完成新版签名候选的双端回归",
         "en": "Complete regression for the updated signing candidate"
       },
