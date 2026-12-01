@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "补齐旧官网地址到新站的跳转",
+        "en": "Complete redirects from the old website to GitHub Pages"
+      },
+      "detail": {
+        "zh": "旧版首页、功能进度、条款与隐私政策、运营清单及体验版数据说明会打开新官网的对应页面。反馈、历史下载和应用接口继续通过原服务提供。",
+        "en": "Old homepage, progress, policy, launch checklist and preview-data links now open the corresponding GitHub Pages pages. Feedback, historical downloads and app APIs continue to use the service."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "完成电视焦点修复的同包回归",
         "en": "Complete signed regression for the TV focus fix"
       },
