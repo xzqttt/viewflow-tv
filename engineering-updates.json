@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "修复电视设置到官网入口的焦点",
+        "en": "Fix TV focus on the path to the official website"
+      },
+      "detail": {
+        "zh": "电视检查更新时会保留焦点，从同排的系统 WebView 详情按左可到官网入口，再按左回关于分类。4K 模拟器五项通过，签名候选进入整包回归。官网二维码已实测直达 GitHub Pages 和火山下载。",
+        "en": "The TV update check keeps focus, and Left moves from System WebView details to Website & updates before returning to the About category. Five checks passed on the 4K emulator. Signed regression is underway. The existing QR code was verified through GitHub Pages and Volcengine download."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "title": {
         "zh": "复测 DuckDuckGo 搜索与 PIN 更换",
