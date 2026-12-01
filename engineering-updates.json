@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复电视同时连网线和 Wi-Fi 时的备份链接",
+        "en": "Fix backup links when the TV is on Ethernet and Wi-Fi"
+      },
+      "detail": {
+        "zh": "电视同时连接网线和 Wi‑Fi 时，备份二维码优先使用 Wi‑Fi 地址。在手机 Chrome 与电视模拟器间实测了直接下载、上传、遥控确认和取消、重复导入以及退出后链接失效。",
+        "en": "The backup QR code now prefers the Wi-Fi address when the TV also has Ethernet. Android Chrome and a separate TV emulator verified direct download, upload, remote confirmation and cancellation, repeat import, and link closure when leaving the TV app."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修复缺少续播记录时无法备份",
         "en": "Fix backups when Continue Listening has no records"
       },
