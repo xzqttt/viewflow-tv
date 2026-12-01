@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "低内存电视复测错误页焦点与兼容性",
+        "en": "Retest error-page focus and compatibility on the signed candidate"
+      },
+      "detail": {
+        "zh": "同一签名候选在约 1 GB、720p 电视通过错误页方向键用例。Android 12 五项正式接口通过，Android 16 的 16 KiB 环境也成功启动并加载原生库。",
+        "en": "The signed candidate passed the error-page direction-key test on a roughly 1 GB, 720p TV emulator. Five Android 12 production API checks and the Android 16 16 KiB native-library startup check passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "修正电视错误页的方向键焦点",
         "en": "Fix direction-key focus on the TV error page"
       },
