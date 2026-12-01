@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "把完整更新日志直接写入官网首页",
+        "en": "Publish the full update log in the homepage"
+      },
+      "detail": {
+        "zh": "打开官网即可读取最新一条和全部历史。日志无需单独请求，历史仍可原地展开。极速下载区同时保留公开版本及 APK 大小。",
+        "en": "The latest update and complete history are included in the homepage. Readers can expand the history without a separate log request, and the fast download panel still shows the public build and APK size."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "完成签名轮换候选的双端回归",
         "en": "Complete TV and phone regression for the signing-rotation candidate"
       },
