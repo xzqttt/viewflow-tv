@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "补测手机与电视遥控配对",
+        "en": "Verify phone and TV remote pairing"
+      },
+      "detail": {
+        "zh": "现行签名包在两台独立模拟器核对了电视配对二维码、手机输入、返回键和回首页，测试网络及双端数据已恢复。",
+        "en": "The current signed build verified the TV pairing code, phone text entry, Back, and Home across two separate emulators. The temporary connection and both data scopes were restored."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "补测电视 Cookie 与缓存清理",
         "en": "Verify TV cookie and cache clearing"
       },
