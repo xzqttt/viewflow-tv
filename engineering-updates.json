@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "复测电视软键盘提交与历史清除",
+        "en": "Recheck TV keyboard submission and history clearing"
+      },
+      "detail": {
+        "zh": "1080p 电视模拟器用软键盘「前往」与模拟的 Enter 键 打开测试网址，切回首页默认落到第一张卡。历史清除弹窗默认选中取消，连续确认保留记录；主动确认后清除历史并保留书签，重启结果一致。",
+        "en": "On a 1080p TV emulator, the on-screen Go button and an injected Enter key event opened test addresses. Home focused the first card. Repeated button presses kept history when Cancel was focused. Explicit confirmation cleared history, and bookmarks remained after restart."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "核对 Play 候选包的电视兼容性",
