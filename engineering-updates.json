@@ -16,6 +16,19 @@
     },
     {
       "date": "2026-12-01",
+      "status": "released",
+      "title": {
+        "zh": "复核官网极速下载并清理火山旧包",
+        "en": "Verify the fast download and retain the latest Volcengine build"
+      },
+      "detail": {
+        "zh": "实际下载核对了体验版 20261201221401 的 APK 校验值。电视应用能读取线上最新版本。火山仅保留本版三件套，旧版本仍可从历史下载入口查阅。",
+        "en": "The homepage download matched the checksum for preview 20261201221401, and the TV app read the live update catalog. Volcengine now holds this release only. Historical releases remain available through the archive."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
       "status": "verified",
       "title": {
         "zh": "完成遥控精确点击签名包回归",
