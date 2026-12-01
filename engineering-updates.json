@@ -4,6 +4,20 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "commit": "e277b36",
+      "title": {
+        "zh": "应用法律文件与备用版本目录已同步",
+        "en": "Sync app legal documents and fallback release catalogs"
+      },
+      "detail": {
+        "zh": "两个备用发布目录已与官网一致。应用的法律接口已提供 12 月 2 日中英文政策，当前签名包通过 Android 12 电视模拟器的设置页法律请求验收。",
+        "en": "Both fallback catalogs now match the official site. The app legal API serves the bilingual December 2 policy, and the signed release passed the Settings policy request on an Android 12 TV emulator."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "commit": "0912a82",
       "title": {
         "zh": "验收官网极速下载与旧版升级",
