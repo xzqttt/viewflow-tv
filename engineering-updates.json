@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "修复 Android 12 全屏退出后的输入焦点",
+        "en": "Restore keyboard input after fullscreen on Android 12 TV"
+      },
+      "detail": {
+        "zh": "2 GB Android 12 电视模拟器在 1080p 和 720p 均能退出视频全屏、弹出软键盘并输入文字。1 GB 场景仍有低内存退出，已单列记录。",
+        "en": "Both 1080p and 720p passed exiting video fullscreen, reopening the keyboard and entering text on the 2 GB Android 12 TV emulator. The 1 GB scenario still shows a low-memory exit and is tracked separately."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "补测 Android 12 兼容性与低内存场景",
         "en": "Check Android 12 compatibility and low-memory behavior"
       },
