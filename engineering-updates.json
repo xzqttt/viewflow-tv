@@ -4,6 +4,19 @@
     {
       "date": "2026-12-02",
       "status": "released",
+      "title": {
+        "zh": "核验新版极速下载、应用内更新和火山保留",
+        "en": "Verify fast download, in-app updates and TOS retention"
+      },
+      "detail": {
+        "zh": "手机实点极速下载通过，上一官网版能识别新版。官网和两个备用目录指向同一签名包。火山只保留 20261202045631 的安装包、说明和 ZIP。",
+        "en": "The phone fast download passed, and the preceding website app detected the update. The website and both fallback catalogs point to the same signed build. TOS retains only the APK, guide and ZIP for 20261202045631."
+      },
+      "releasedApk": true
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
       "commit": "fdd52ea",
       "title": {
         "zh": "发布网页工具栏内存优化体验版",
