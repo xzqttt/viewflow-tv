@@ -5,6 +5,19 @@
       "date": "2026-12-01",
       "status": "verified",
       "title": {
+        "zh": "完成跨域视频候选的双端验收回归",
+        "en": "Complete signed embedded-video candidate regression"
+      },
+      "detail": {
+        "zh": "电视通过 144 项，手机通过 126 项，均零失败。约 1 GB 环境、16 KiB 运行和前一官网包的覆盖升级专项均通过。",
+        "en": "The signed APK passed 144 TV tests and 126 phone tests with zero failures. About 1 GB of RAM, 16 KiB runtime and an in-place upgrade from the preceding website build also passed."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-01",
+      "status": "verified",
+      "title": {
         "zh": "修正旧 WebView 跨域视频的亮屏行为",
         "en": "Fix legacy WebView display behavior for embedded video"
       },
