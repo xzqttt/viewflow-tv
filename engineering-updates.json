@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "开放智能体验收上报 API",
+        "en": "Publish the test reporting API"
+      },
+      "detail": {
+        "zh": "智能体可读取 20 项验收步骤，上报实测结果并按私有回执复测修复版本。官网支持手动提交清单、问题和截图。",
+        "en": "Agents can read 20 test cases, submit observations and retest a released fix using a private receipt. The site also accepts manual checklists, feedback and screenshots."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "按地区查看使用条款和隐私政策",
         "en": "Read terms and privacy policies by region"
       },

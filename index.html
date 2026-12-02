@@ -69,13 +69,14 @@
       <div class="latest-update">
         <time id="engineering-latest-date" datetime="2026-12-02">2026-12-02</time>
         <div>
-          <h3 id="engineering-latest-title" data-zh="按地区查看使用条款和隐私政策">Read terms and privacy policies by region</h3>
-          <p id="engineering-latest" data-zh="官网提供美国和美国以外两套使用条款，以及美国、欧洲经济区及英国、其他地区三套隐私政策。电视端按服务识别的国家或地区读取正文。">The site now lists two editions of the terms and three privacy policies. The TV app requests the edition for the country detected by the service.</p>
+          <h3 id="engineering-latest-title" data-zh="开放智能体验收上报 API">Publish the test reporting API</h3>
+          <p id="engineering-latest" data-zh="智能体可读取 20 项验收步骤，上报实测结果并按私有回执复测修复版本。官网支持手动提交清单、问题和截图。">Agents can read 20 test cases, submit observations and retest a released fix using a private receipt. The site also accepts manual checklists, feedback and screenshots.</p>
         </div>
       </div>
       <details id="engineering-history" class="utility">
         <summary data-zh="完整研发记录">Development history</summary>
         <div id="engineering-entries">
+<article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="开放智能体验收上报 API">Publish the test reporting API</h3><p data-zh="智能体可读取 20 项验收步骤，上报实测结果并按私有回执复测修复版本。官网支持手动提交清单、问题和截图。">Agents can read 20 test cases, submit observations and retest a released fix using a private receipt. The site also accepts manual checklists, feedback and screenshots.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="按地区查看使用条款和隐私政策">Read terms and privacy policies by region</h3><p data-zh="官网提供美国和美国以外两套使用条款，以及美国、欧洲经济区及英国、其他地区三套隐私政策。电视端按服务识别的国家或地区读取正文。">The site now lists two editions of the terms and three privacy policies. The TV app requests the edition for the country detected by the service.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="真机清单接入反馈与复验">Connect TV acceptance reports and retests</h3><p data-zh="手机可提交通过、失败或部分已测的记录，并获取私有回执。修复发布后可从原回执返回失败项目复验，新结果会关联原记录。">The TV checklist saves passed, failed and partial runs to the private feedback queue. After a fix ships, its original receipt links back to the failed checks and connects the retest to the original run.</p></article>
 <article class="engineering-entry"><small data-zh="2026-12-02 · 已发布">2026-12-02 · Released</small><h3 data-zh="官网上线真机验收清单">Publish the TV acceptance checklist</h3><p data-zh="首页可打开 20 项真机验收步骤。手机可逐项记录通过、失败和备注，自动保存草稿，再复制或下载验收结果。">The homepage links to 20 TV acceptance checks. Testers can record outcomes and notes on a phone, resume their draft, and copy or download the results.</p></article>
@@ -269,7 +270,8 @@
     <div class="shell footer-inner">
       <span>© 2026 ViewFlow TV Browser</span>
       <div class="footer-links">
-        <a href="https://viewflow-tv-browser.vercel.app/feedback.html?version=website" data-feedback-link data-zh="问题反馈">Feedback</a>
+        <a href="acceptance-api.html" data-zh="智能体验收 API">Acceptance API</a>
+        <a href="feedback.html?version=website" data-feedback-link data-zh="问题反馈">Feedback</a>
         <a href="legal.html#zh-privacy" data-policy-link data-zh="使用条款与隐私政策">Terms and Privacy Policy</a>
         <a href="preview-notes.html" data-zh="体验版数据说明">Preview data notes</a>
         <a href="progress.html" data-zh="功能进度">Development progress</a>

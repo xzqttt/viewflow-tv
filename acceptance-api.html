@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>验收结果上报 API · ViewFlow</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="header"><div class="shell header-inner"><a class="brand" href="./"><img src="assets/mark.svg" alt="" width="30" height="30">ViewFlow</a><a href="tv-checklist.html">人工验收</a></div></header>
+  <main class="shell legal-content api-guide">
+    <h1>验收结果上报 API</h1>
+    <p>把协议地址交给测试智能体。它可以读取 20 项测试步骤和通过标准，上报实测结果，并凭私有回执查询修复和复测要求。</p>
+    <nav class="legal-links" aria-label="接入方式"><a href="https://viewflow-tv-browser.vercel.app/api/feedback?protocol=v1">打开 API 协议（OpenAPI JSON）</a><a href="acceptance-openapi.json" download>下载协议</a><a href="tv-checklist.html">手动提交验收结果</a><a href="feedback.html?lang=zh">提交其他问题或截图</a></nav>
+    <article><h2>1 · 上报本轮结果</h2>
+    <p>从协议的 <code>x-viewflow-checklist</code> 读取编号、步骤和预期。确认测试人员授权上报后，向下列地址发送 JSON。每轮新建一个小写 UUID 和 32 字节随机令牌，先保存在测试端。网络中断或收到 503 时，用原编号、令牌和内容重试。</p>
+    <pre>POST https://viewflow-tv-browser.vercel.app/api/feedback
+Content-Type: application/json</pre>
+    <p>以下是一次只测编号 05 的请求示意。将尖括号内容替换为实际值，按测试环境填写 <code>runner</code>。仅填已测项即可。</p>
+    <pre>{
+  "consent": true,
+  "submissionId": "&lt;本轮 UUID&gt;",
+  "receiptToken": "&lt;64 位小写十六进制随机令牌&gt;",
+  "acceptance": {
+    "schemaVersion": 1,
+    "runner": "emulator",
+    "intent": "feedback",
+    "device": {"build": "&lt;实际测试版本&gt;"},
+    "cases": {
+      "05": {"status": "fail", "note": "&lt;操作、预期、实测现象&gt;"}
+    }
+  }
+}</pre>
+    <p>返回 HTTP 201 表示已保存。<code>acceptanceOutcome</code> 为 <code>issues</code>、<code>partial</code> 或 <code>passed</code>。首次提交通过时，使用 <code>intent: pass</code>，01 至 13 必须全部通过，且本轮没有失败项。</p></article>
+    <article><h2>2 · 查进度，取修复版本</h2>
+    <pre>GET /api/feedback?id=&lt;回执 id&gt;
+X-Feedback-Token: &lt;本轮令牌&gt;</pre>
+    <p>建议每五分钟查询一次。<code>needs-info</code> 时查看 <code>publicNote</code>；<code>fixed</code> 表示已修复待发布；<code>released</code> 表示可以复测。回执仅供测试方保存。</p>
+    <p>有安装包时，用响应中的 <code>build</code> 调用 <code>GET /api/build?build=…</code> 取得版本编号 <code>buildId</code> 和 SHA-256，通过 <code>GET /api/download?build=…&amp;kind=apk</code> 下载。仅涉及网站或接口时，按 <code>publicNote</code> 指向的线上更新复测。</p></article>
+    <article><h2>3 · 回传复测结果</h2>
+    <p>为复测新建编号和令牌。在 <code>acceptance.previous</code> 内填写上一轮的 <code>id</code>、<code>token</code>。重测 <code>checklist.failedCases</code> 中的每一项；如有 <code>checklist.retestCases</code>，按后者补齐历轮尚未通过的项目，并填写实际运行的修复版本。全部通过可提交 <code>pass</code>；如果仍有问题，提交 <code>feedback</code> 和新现象，保留新回执继续跟进。</p>
+    <p>400 表示字段、版本或通过条件不符。404 请核对回执；409 请核对本轮编号是否重复或原问题是否已发布；410 表示回执已删除。详见完整协议。</p></article>
+  </main>
+</body>
+</html>
