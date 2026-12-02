@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "verified",
+      "title": {
+        "zh": "复核新版 Play 候选和电视截图",
+        "en": "Verify the updated Play build and TV screenshot"
+      },
+      "detail": {
+        "zh": "Play 候选 20261202080113 同步电视设置焦点修复。Android 16 电视模拟器覆盖安装并通过七项专项，已核对同包 1080p 截图。Play 测试轨道待验。",
+        "en": "Play build 20261202080113 includes the TV Settings focus fix. The same bundle upgraded locally and passed seven Android TV emulator checks. Its 1080p screenshot is ready. Play track verification remains pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "released",
       "commit": "367b195",
       "title": {
