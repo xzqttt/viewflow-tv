@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="在 Android TV 和 Google TV 真机上逐项验收 ViewFlow。用手机记录测试结果，并复制或下载到本机。">
+  <title>ViewFlow TV 真机验收清单</title>
+  <link rel="canonical" href="https://xzqttt.github.io/viewflow-tv/tv-checklist.html">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="tv-checklist.css">
+  <script src="tv-checklist.js" defer></script>
+</head>
+<body class="tv-checklist">
+  <a class="skip" href="#main">跳至正文</a>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="./"><img src="assets/mark.svg" width="32" height="32" alt="">ViewFlow</a>
+      <a class="text-link return-home" href="./">返回官网</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="checklist-intro" aria-labelledby="checklist-title">
+      <div class="shell checklist-width">
+        <p class="platform">Android TV / Google TV</p>
+        <h1 id="checklist-title">真机验收清单</h1>
+        <p class="checklist-lead">在电视上按步骤操作，用手机记录结果。先测基础项，再按设备和权限补测。</p>
+        <a class="button primary" href="./#download">前往官网极速下载</a>
+      </div>
+    </section>
+    <div class="checklist-bar" id="checklist-bar" hidden>
+      <div class="shell checklist-width">
+        <p id="checklist-count">已测试 0 / 20 项</p>
+        <a href="#report" class="text-link">查看结果</a>
+      </div>
+    </div>
+    <div class="shell checklist-width checklist-main">
+      <nav class="checklist-jumps" aria-label="验收分组">
+        <a href="#setup">安装与遥控</a>
+        <a href="#media-data">浏览、播放与数据</a>
+        <a href="#optional">按设备与权限测试</a>
+      </nav>
+      <noscript><p class="checklist-note">开启 JavaScript 后可在这台设备记录和导出结果。也可以按下方步骤手动记下结果。</p></noscript>
+      <section class="device-sheet" id="device-sheet" aria-labelledby="device-title" hidden>
+        <h2 id="device-title">设备与版本</h2>
+        <p class="checklist-note">在 ViewFlow 的「设置 → 关于」查看实际安装版本和 WebView 详情。</p>
+        <form class="device-fields" id="device-fields" autocomplete="off">
+          <label>电视品牌和型号<input name="model" type="text" maxlength="120" placeholder="例如 TCL 55C845"></label>
+          <label>Android TV 系统版本<input name="system" type="text" maxlength="80" placeholder="例如 Android 12"></label>
+          <label>ViewFlow 版本<input name="build" type="text" maxlength="80" placeholder="填电视上的版本"></label>
+          <label>WebView 版本（选填）<input name="webview" type="text" maxlength="80" placeholder="例如 143.0"></label>
+          <label>安装来源<select name="source"><option value="">请选择</option><option>官网 APK</option><option>Google Play 测试轨道</option><option>其他</option></select></label>
+          <label>网络情况<input name="network" type="text" maxlength="120" placeholder="例如家庭 Wi-Fi"></label>
+        </form>
+      </section>
+      <section class="case-group" id="setup" aria-labelledby="setup-title">
+        <h2 id="setup-title">安装与遥控</h2>
+        <article class="test-case" id="tv-01" data-case="01">
+          <h3 id="tv-01-title"><span class="case-ref" aria-hidden="true">01</span><span class="case-title">官网下载与安装</span></h3>
+          <p><strong>怎么测</strong>在用于验收的网络上用手机或电脑打开官网，点「极速下载 APK」。把 APK 传到电视，用文件管理器打开，按系统提示安装。从电视应用列表启动 ViewFlow。</p>
+          <p><strong>通过标准</strong>下载完成，电视能安装，应用列表有图标，首次打开能进入应用。安装失败时记下系统提示和 APK 文件名。</p>
+        </article>
+        <article class="test-case" id="tv-02" data-case="02">
+          <h3 id="tv-02-title"><span class="case-ref" aria-hidden="true">02</span><span class="case-title">欢迎页和协议入口</span></h3>
+          <p><strong>怎么测</strong>首次启动时用遥控器进入「法律与隐私信息」，分别打开使用条款和隐私政策，再返回欢迎页，选择「开始」。已安装的电视也可在设置中打开两份正文。</p>
+          <p><strong>通过标准</strong>欢迎页的操作可用方向键完成。两份正文能打开、滚动和返回，关闭后可继续进入首页。</p>
+        </article>
+        <article class="test-case" id="tv-03" data-case="03">
+          <h3 id="tv-03-title"><span class="case-ref" aria-hidden="true">03</span><span class="case-title">首页焦点和退出</span></h3>
+          <p><strong>怎么测</strong>从侧栏切到「网站」再切回「首页」，观察焦点与键盘。从首页连续按遥控器返回键。看到退出提示时，先按确认选择默认「取消」。再试一次，在提示上继续按返回。</p>
+          <p><strong>通过标准</strong>切回首页时焦点落在首个内容项，键盘保持收起。默认取消会留在应用，继续按返回可回电视系统桌面。</p>
+        </article>
+        <article class="test-case" id="tv-04" data-case="04">
+          <h3 id="tv-04-title"><span class="case-ref" aria-hidden="true">04</span><span class="case-title">地址栏、建议和软键盘提交</span></h3>
+          <p><strong>怎么测</strong>访问过一个网址后回到首页。在地址栏观察历史建议，分别在建议展开、收起以及键盘显示、收起时尝试用方向键移出地址栏。输入 <code>https://example.com</code>，按软键盘「前往」。有外接键盘时也可测 Enter。</p>
+          <p><strong>通过标准</strong>能用方向键移到相邻控件。通过「前往」或 Enter 提交时，网址正常打开。</p>
+        </article>
+        <article class="test-case" id="tv-05" data-case="05">
+          <h3 id="tv-05-title"><span class="case-ref" aria-hidden="true">05</span><span class="case-title">错误页与重试</span></h3>
+          <p><strong>怎么测</strong>从地址栏打开 <code>https://viewflow-qa.invalid</code>，等错误页出现。用上下方向键在「重试」与「返回首页」之间来回移动，分别按确认试一次。</p>
+          <p><strong>通过标准</strong>焦点先落到错误页按钮，方向键可到两个按钮，背景控件不抢焦点。重试可再次发起加载，返回首页可恢复操作。</p>
+        </article>
+        <article class="test-case" id="tv-06" data-case="06">
+          <h3 id="tv-06-title"><span class="case-ref" aria-hidden="true">06</span><span class="case-title">检查更新和官网二维码</span></h3>
+          <p><strong>怎么测</strong>打开「设置 → 关于」，按确认检查更新。结果出现后观察焦点。接着找到「系统 WebView 详情」，按左键选中「官网与版本更新」，按确认，用手机扫二维码。</p>
+          <p><strong>通过标准</strong>检查完成后焦点留在原按钮。官网入口可用方向键选中，二维码打开 ViewFlow 官网。记录更新结果和 WebView 版本。</p>
+        </article>
+      </section>
+      <section class="case-group" id="media-data" aria-labelledby="media-data-title">
+        <h2 id="media-data-title">浏览、播放与数据</h2>
+        <article class="test-case" id="tv-07" data-case="07">
+          <h3 id="tv-07-title"><span class="case-ref" aria-hidden="true">07</span><span class="case-title">网页搜索和工具栏复位</span></h3>
+          <p><strong>怎么测</strong>网络可访问时，从「网站」打开 YouTube。收起浏览器工具栏，再尝试选中网页内的搜索。打开一个可访问网页，展开工具栏，用方向键移到缩放控件，收起后重开。</p>
+          <p><strong>通过标准</strong>工具栏收起后网页入口可操作。重新展开时默认焦点和地址栏完整可见，左右移动到控件时控件完整显示。站点打不开时记录网络和站点。</p>
+        </article>
+        <article class="test-case" id="tv-08" data-case="08">
+          <h3 id="tv-08-title"><span class="case-ref" aria-hidden="true">08</span><span class="case-title">网页全屏和边缘显示</span></h3>
+          <p><strong>怎么测</strong>播放一段可访问的网页视频，进入全屏，试播放／暂停键，再按返回退出全屏。观察首页、设置和工具栏靠近屏幕边缘的控件。</p>
+          <p><strong>通过标准</strong>视频能进出全屏，播放与暂停有反馈。退出全屏后可继续操作网页，关键控件和文字没有被屏幕边缘裁掉。记录视频网址和分辨率。</p>
+        </article>
+        <article class="test-case" id="tv-09" data-case="09">
+          <h3 id="tv-09-title"><span class="case-ref" aria-hidden="true">09</span><span class="case-title">播客播放和媒体键</span></h3>
+          <p><strong>怎么测</strong>进入「播客」，优先试 The Daily 的《Why A.I. Is Pitting Schools Against Google》。找不到时换一集可播放的节目，记下名称。播放约 20 秒，用遥控器媒体键暂停，再按一次恢复。</p>
+          <p><strong>通过标准</strong>声音、进度和按钮文字同步，暂停时进度停止。正常播放时旧的播放失败提示应消失。</p>
+        </article>
+        <article class="test-case" id="tv-10" data-case="10">
+          <h3 id="tv-10-title"><span class="case-ref" aria-hidden="true">10</span><span class="case-title">播客续播和回到电视桌面</span></h3>
+          <p><strong>怎么测</strong>播客播放一段后记下进度，通过系统 Home 回桌面，再重新进入应用，从「继续收听」选择同一集。</p>
+          <p><strong>通过标准</strong>回桌面后播放按预期暂停，重新打开可从接近上次的位置继续，进度和声音一致。</p>
+        </article>
+        <article class="test-case" id="tv-11" data-case="11">
+          <h3 id="tv-11-title"><span class="case-ref" aria-hidden="true">11</span><span class="case-title">最近访问按行操作</span></h3>
+          <p><strong>怎么测</strong>打开两三个不同测试网址。回首页找到「最近访问」，选中一条测试记录，连续按右，再用上下键换行。先取消删除，复查记录，再确认删除一条测试记录。</p>
+          <p><strong>通过标准</strong>向右聚焦同一行的删除按钮，上下可换行。取消时全部保留，确认时只删除当前测试记录。</p>
+        </article>
+        <article class="test-case" id="tv-12" data-case="12">
+          <h3 id="tv-12-title"><span class="case-ref" aria-hidden="true">12</span><span class="case-title">清除浏览与搜索历史</span></h3>
+          <p><strong>怎么测</strong>进入「设置 → 隐私与安全」，找到「清除浏览数据」并选择「管理」。选「浏览与搜索历史」，观察确认框，按确认选择默认项。可清空的独立测试环境才执行最后的主动清除。</p>
+          <p><strong>通过标准</strong>默认焦点在「取消」，直接确认后历史保留。主动选中清除并确认后，测试历史清空，书签仍在。</p>
+        </article>
+        <article class="test-case" id="tv-13" data-case="13">
+          <h3 id="tv-13-title"><span class="case-ref" aria-hidden="true">13</span><span class="case-title">PIN 锁定、退出与更换</span></h3>
+          <p><strong>怎么测</strong>在测试环境设置临时 PIN，退出并重新打开。用一次错误 PIN，再用正确 PIN。再次到 PIN 界面，连按返回回桌面并重开。确认后尝试更换 PIN，最后恢复测试前的设置。</p>
+          <p><strong>通过标准</strong>错误 PIN 无法解锁，正确 PIN 可进入。返回可退出且重开仍需 PIN。更换后旧 PIN 不再有效，新 PIN 可解锁。</p>
+        </article>
+      </section>
+      <section class="case-group" id="optional" aria-labelledby="optional-title">
+        <h2 id="optional-title">按设备与权限测试</h2>
+        <p class="checklist-note">先看每项条件。设备不提供该能力时可选「不适用」。缺少环境或账号时选「未测」，并记下原因。</p>
+        <article class="test-case" id="tv-14" data-case="14" data-optional>
+          <h3 id="tv-14-title"><span class="case-ref" aria-hidden="true">14</span><span class="case-title">隐私浏览</span></h3>
+          <p><strong>怎么测</strong>如果设备支持隐私浏览，打开首页的隐私浏览开关，访问一个此前未用过的测试地址，关闭隐私浏览后查看普通历史。</p>
+          <p><strong>通过标准</strong>开启后能看到隐私状态，测试网址不出现在普通历史。若入口提示当前 WebView 不支持，可记「不适用」，并记录 WebView 版本。</p>
+        </article>
+        <article class="test-case" id="tv-15" data-case="15" data-optional>
+          <h3 id="tv-15-title"><span class="case-ref" aria-hidden="true">15</span><span class="case-title">TalkBack 读屏</span></h3>
+          <p><strong>怎么测</strong>启用电视的 TalkBack。依次聚焦隐私浏览按钮和 PIN 键盘的删除键。切换隐私状态，输入一位测试数字再删除，听播报。</p>
+          <p><strong>通过标准</strong>能听出按钮名称、用途及相关状态变化。可附短录音，测试结束后恢复读屏设置。</p>
+        </article>
+        <article class="test-case" id="tv-16" data-case="16" data-optional>
+          <h3 id="tv-16-title"><span class="case-ref" aria-hidden="true">16</span><span class="case-title">从旧官网下载包覆盖升级</span></h3>
+          <p><strong>怎么测</strong>已有旧版官网包时，先创建一条测试书签并记录旧版本号，再从官网安装新版。在新版检查书签、历史和播客进度。遇到签名冲突时保留原安装并记录提示。</p>
+          <p><strong>通过标准</strong>新版能覆盖安装，且原测试书签与已经存在的历史、续播记录能打开。另记旧版与新版的版本号。</p>
+        </article>
+        <article class="test-case" id="tv-17" data-case="17" data-optional>
+          <h3 id="tv-17-title"><span class="case-ref" aria-hidden="true">17</span><span class="case-title">手机遥控配对</span></h3>
+          <p><strong>怎么测</strong>让 Android 手机和电视接入同一 Wi-Fi。在电视打开「手机遥控」，按界面提示用手机配对。分别测试输入文字、方向键和返回键。回到电视桌面后再打开应用。</p>
+          <p><strong>通过标准</strong>手机编辑的文字送达电视，方向与返回动作一致。重开后可按应用提示恢复或重新配对。</p>
+        </article>
+        <article class="test-case" id="tv-18" data-case="18" data-optional>
+          <h3 id="tv-18-title"><span class="case-ref" aria-hidden="true">18</span><span class="case-title">正式 TV-ME 内存测量</span></h3>
+          <p><strong>怎么测</strong>有 ADB 调试条件时，可用项目的 <code>tools/tv_memory_preflight.py</code> 留存版本和预检读数。正式测量选系统报告为低内存、且能完整报告图形内存的电视。用 Android Studio Profiler 记录前台的首页、打开网页、单路全屏视频、返回应用首页。</p>
+          <p><strong>通过标准</strong>记录匿名内存与交换、图形内存、文件内存三项及同步采样的总峰值。符合官方 1 GB 低内存条件的设备，总峰值应不超过 280 MB。计数不足时记「未测」。<br><a href="https://developer.android.com/training/tv/playback/memory">Android TV 内存测量规范</a></p>
+        </article>
+        <article class="test-case" id="tv-19" data-case="19" data-optional>
+          <h3 id="tv-19-title"><span class="case-ref" aria-hidden="true">19</span><span class="case-title">Google Play 测试轨道安装</span></h3>
+          <p><strong>怎么测</strong>收到测试邀请后，使用获准的 Google 账号加入测试，从电视的 Google Play 安装对应测试版本。记录 Play 中显示的版本，启动后核对「设置 → 关于」。</p>
+          <p><strong>通过标准</strong>商店可安装并从系统应用列表正常启动，实际版本与测试轨道相符。<br><a href="https://support.google.com/googleplay/android-developer/answer/9845334">Google Play 测试说明</a></p>
+        </article>
+        <article class="test-case" id="tv-20" data-case="20" data-optional>
+          <h3 id="tv-20-title"><span class="case-ref" aria-hidden="true">20</span><span class="case-title">Google Play 测试轨道更新</span></h3>
+          <p><strong>怎么测</strong>测试轨道有前后两个版本时，先在上一版建立一条测试书签，再通过 Google Play 更新，重开后核对版本及书签。</p>
+          <p><strong>通过标准</strong>商店能更新至目标版本，应用可以打开，测试书签仍可用。尚只有一个轨道版本时记「未测」。</p>
+        </article>
+      </section>
+      <section class="checklist-report" id="report" aria-labelledby="report-title" hidden>
+        <h2 id="report-title">验收结果</h2>
+        <p id="report-count" class="checklist-count"></p>
+        <p class="checklist-note">记录保存在当前浏览器。测完后复制或下载结果发给项目联系人。失败项请记下按键顺序、实际表现，有照片或短视频可一并发送。</p>
+        <div class="report-actions">
+          <button class="button primary" id="copy-report" type="button">复制结果</button>
+          <button class="button outline-button" id="save-report" type="button">下载 TXT</button>
+          <button class="plain-button" id="reset-report" type="button">新建验收</button>
+        </div>
+        <p id="storage-message" class="checklist-note" role="status" hidden>请在关闭页面前复制或下载记录。</p>
+        <p id="report-message" role="status" aria-live="polite"></p>
+        <label class="manual-copy" id="manual-copy" hidden>长按下方文字复制
+          <textarea id="manual-copy-text" rows="9" readonly></textarea>
+        </label>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="shell checklist-width footer-inner">
+      <span>ViewFlow TV Browser</span>
+      <div class="footer-links">
+        <a href="./#install">安装帮助</a>
+        <a href="https://viewflow-tv-browser.vercel.app/feedback.html?version=website">问题反馈</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

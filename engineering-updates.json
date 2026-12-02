@@ -3,6 +3,19 @@
   "entries": [
     {
       "date": "2026-12-02",
+      "status": "released",
+      "title": {
+        "zh": "官网上线真机验收清单",
+        "en": "Publish the TV acceptance checklist"
+      },
+      "detail": {
+        "zh": "首页可打开 20 项真机验收步骤。手机可逐项记录通过、失败和备注，自动保存草稿，再复制或下载验收结果。",
+        "en": "The homepage links to 20 TV acceptance checks. Testers can record outcomes and notes on a phone, resume their draft, and copy or download the results."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
       "status": "verified",
       "title": {
         "zh": "演练电视真机内存采集",
