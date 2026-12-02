@@ -140,3 +140,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .legal-content h2 { font-size: clamp(20px, 3.5vw, 26px); line-height: 1.35; }
 .legal-content h3 { margin-top: 18px; font-size: 17px; }
 .legal-content article p { margin-top: 5px; }
+
+.legal-page { scroll-behavior: auto; }
+.legal-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 12px 0; scroll-margin-top: 12px; }
+.legal-links a { padding-block: 6px; text-decoration: underline; }

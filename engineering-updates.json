@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "按地区查看使用条款和隐私政策",
+        "en": "Read terms and privacy policies by region"
+      },
+      "detail": {
+        "zh": "官网提供美国和美国以外两套使用条款，以及美国、欧洲经济区及英国、其他地区三套隐私政策。电视端按服务识别的国家或地区读取正文。",
+        "en": "The site now lists two editions of the terms and three privacy policies. The TV app requests the edition for the country detected by the service."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "真机清单接入反馈与复验",
         "en": "Connect TV acceptance reports and retests"
       },
