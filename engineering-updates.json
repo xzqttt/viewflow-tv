@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "verified",
       "title": {
+        "zh": "演练电视真机内存采集",
+        "en": "Rehearse TV memory collection"
+      },
+      "detail": {
+        "zh": "用官网签名包在 Android 12 和 16 电视模拟器验证只读采集。工具核对安装包和前台状态，记录低内存标志及图形计数。约 1 GB 环境通过网页打开和关闭采样，真机 TV-ME 待验。",
+        "en": "Read-only collection was checked with the signed website APK on Android 12 and 16 TV emulators. The tool verifies APK identity and foreground state and records RAM flags and graphics counters. Browsing samples were captured at around 1 GB. Physical TV-ME remains pending."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "verified",
+      "title": {
         "zh": "复核新版 Play 候选和电视截图",
         "en": "Verify the updated Play build and TV screenshot"
       },
