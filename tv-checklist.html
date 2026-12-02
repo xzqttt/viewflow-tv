@@ -1,8 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html data-service-origin="https://viewflow-tv-browser.vercel.app" lang="zh-CN">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#ffffff">
   <meta name="description" content="在 Android TV 和 Google TV 真机上逐项验收 ViewFlow。用手机记录测试结果，并复制或下载到本机。">
   <title>ViewFlow TV 真机验收清单</title>
@@ -27,6 +28,10 @@
         <h1 id="checklist-title">真机验收清单</h1>
         <p class="checklist-lead">在电视上按步骤操作，用手机记录结果。先测基础项，再按设备和权限补测。</p>
         <a class="button primary" href="./#download">前往官网极速下载</a>
+        <div id="retest-info" class="retest-info" hidden>
+          <p id="retest-list"></p>
+          <a id="retest-download" class="text-link" hidden>打开本轮修复版</a>
+        </div>
       </div>
     </section>
     <div class="checklist-bar" id="checklist-bar" hidden>
@@ -167,9 +172,20 @@
       <section class="checklist-report" id="report" aria-labelledby="report-title" hidden>
         <h2 id="report-title">验收结果</h2>
         <p id="report-count" class="checklist-count"></p>
-        <p class="checklist-note">记录保存在当前浏览器。测完后复制或下载结果发给项目联系人。失败项请记下按键顺序、实际表现，有照片或短视频可一并发送。</p>
+        <p class="checklist-note">记录保存在当前浏览器。提交后，团队会按版本和清单编号复核。有失败项或只测了部分项目，可提交反馈。</p>
+        <p class="checklist-note" id="pass-rule">基础项全部通过且本轮无失败项时，可提交通过。</p>
+        <label class="acceptance-consent">
+          <input id="acceptance-consent" type="checkbox">
+          <span>同意把本轮设备信息、测试结果和备注发送到 ViewFlow 私有反馈队列，用于验收和改进。请勿在备注填写 PIN、密码或个人资料。</span>
+        </label>
         <div class="report-actions">
-          <button class="button primary" id="copy-report" type="button">复制结果</button>
+          <button class="button primary" id="send-feedback" type="button">提交反馈</button>
+          <button class="button outline-button" id="send-pass" type="button">提交通过</button>
+        </div>
+        <p id="submission-message" role="status"></p>
+        <p id="acceptance-receipt" class="checklist-note" hidden><a id="acceptance-receipt-link" class="text-link">查看最近一次提交进度</a>。请保存这条私有链接，修复发布后可从这里开始复验。</p>
+        <div class="report-actions">
+          <button class="button outline-button" id="copy-report" type="button">复制结果</button>
           <button class="button outline-button" id="save-report" type="button">下载 TXT</button>
           <button class="plain-button" id="reset-report" type="button">新建验收</button>
         </div>

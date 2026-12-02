@@ -5,6 +5,19 @@
       "date": "2026-12-02",
       "status": "released",
       "title": {
+        "zh": "真机清单接入反馈与复验",
+        "en": "Connect TV acceptance reports and retests"
+      },
+      "detail": {
+        "zh": "手机可提交通过、失败或部分已测的记录，并获取私有回执。修复发布后可从原回执返回失败项目复验，新结果会关联原记录。",
+        "en": "The TV checklist saves passed, failed and partial runs to the private feedback queue. After a fix ships, its original receipt links back to the failed checks and connects the retest to the original run."
+      },
+      "releasedApk": false
+    },
+    {
+      "date": "2026-12-02",
+      "status": "released",
+      "title": {
         "zh": "官网上线真机验收清单",
         "en": "Publish the TV acceptance checklist"
       },
